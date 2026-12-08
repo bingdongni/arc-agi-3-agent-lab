@@ -1,0 +1,4923 @@
+{
+  "summary": {
+    "games_total": 25,
+    "games_mined": 25,
+    "determinism_verified_match": 25,
+    "determinism_failures": [],
+    "multiframe_games": [
+      "bp35-0a0ad940",
+      "cd82-fb555c5d",
+      "ft09-0d8bbf25",
+      "g50t-5849a774",
+      "lf52-271a04aa",
+      "ls20-9607627b",
+      "r11l-495a7899",
+      "sb26-7fbdac44",
+      "sc25-635fd71a",
+      "sk48-d8078629",
+      "sp80-589a99af",
+      "su15-1944f8ab",
+      "tn36-ef4dde99",
+      "tu93-0768757b"
+    ],
+    "multiframe_expected_but_not_observed": [
+      "ar25-0c556536",
+      "dc22-fdcac232",
+      "ka59-38d34dbb",
+      "m0r0-492f87ba",
+      "re86-8af5384d",
+      "s5i5-18d95033",
+      "tr87-cd924810",
+      "vc33-5430563c"
+    ],
+    "action6_non_display_coord_space": [
+      "bp35-0a0ad940",
+      "lf52-271a04aa",
+      "sb26-7fbdac44",
+      "sk48-d8078629"
+    ],
+    "failures": [],
+    "notes_unknown": [
+      "ACTION6 的键名在所有 25 局中一致为 'x'/'y'：未发现任何游戏使用 'row'/'col' 键名（脚本用正则扫描 self.action.data.get(...)/self.action.data[...]，全库无 row/col）。",
+      "坐标原点方向：arcengine Camera.render 把 sprite.y 映射到输出行索引(向下为正)，display_to_grid 直接取行/列，故原点在左上、y 向下；25 局未发现原点在别处的实现。",
+      "是否为 1-based：所有使用 display_to_grid 的游戏其内部 get_sprite_at 用 0-based 网格坐标；ComplexAction 校验域为 ge=0, le=63，故为 0-based。个别游戏（如 sc25 的 3x3 槽用 (sprite.y-49)//5 之类）在游戏内部自行做偏移，但传入的仍是 0..63 的显示坐标。",
+      "缩放因子：是否需要乘以 scale 取决于相机尺寸。使用 display_to_grid 的游戏由引擎统一处理；sk48/sb26 相机与网格均为 64x64(scale=1,无留白) 故其「原始网格坐标」与显示坐标数值一致；lf52/bp35 使用自定义相机(带相机偏移)，引擎的 display_to_grid 不适用。",
+      "bp35 与 lf52 的内部相机几何(视差/缩放/偏移)只能从源码近似判断，未逐帧数值验证其坐标往返一致性 → 标为 partially_unknown。",
+      "各局「每关」动作集合：所有 25 局的 obs.available_actions 都来自构造时传入的 _available_actions，脚本确认全库无任何 `_available_actions =` 的再赋值，故每关动作集合为常量=游戏级集合；但 sk48/cn04/cd82/sp80 覆写了 _get_valid_actions，其「合法动作子集」会随状态变化（该子集仅用于内部图搜索，不体现在 obs.available_actions）→ 已单独标注 valid_action_variation。",
+      "胜利条件的确切逻辑对部分游戏(如 sc25 法术、ka59 蛇、su15 状态机)只能从大量分支代码推断，未做「实际打通一关」的闭环验证 → 机制类型给出，但精确判定公式标为 source_inferred。"
+    ]
+  },
+  "games": {
+    "ar25-0c556536": {
+      "game_id": "ar25-0c556536",
+      "base_id": "ar25",
+      "hash": "0c556536",
+      "title": "AR25",
+      "tags": [
+        "keyboard_click"
+      ],
+      "baseline_actions": [
+        32,
+        50,
+        75,
+        37,
+        89,
+        159,
+        233,
+        73
+      ],
+      "win_levels": 8,
+      "available_actions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "有：覆写了 _get_valid_actions，合法动作子集会随状态变化（仅内部图搜索使用）",
+      "action6": {
+        "used": true,
+        "keys": [
+          "x",
+          "y"
+        ],
+        "coord_space": "display",
+        "uses_arcengine_display_to_grid": true,
+        "evidence_lines": {
+          "key_access": [
+            {
+              "line": 1771,
+              "text": "dxdxjflgizm = self.action.data.get(\"x\", 0)"
+            },
+            {
+              "line": 1772,
+              "text": "aompynohjev = self.action.data.get(\"y\", 0)"
+            }
+          ],
+          "display_to_grid": [
+            {
+              "line": 1773,
+              "text": "ulsvacskri = self.camera.display_to_grid(dxdxjflgizm, aompynohjev)"
+            }
+          ],
+          "action6_branch": [
+            {
+              "line": 1770,
+              "text": "if self.action.id == GameAction.ACTION6:"
+            }
+          ]
+        }
+      },
+      "win_condition": {
+        "category": "action_avatar_cover_targets",
+        "summary": "方向键移动/切换角色，使所有目标标记落到非负像素上；达成后 next_level。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 1691,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": []
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 8,
+        "grid_sizes": [
+          [
+            21,
+            21
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            21,
+            21
+          ],
+          [
+            21,
+            21
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "8 关共享机制；grid 21x21；StepCounter 64/128/320 逐关递增。",
+        "camera_at_reset": [
+          21,
+          21
+        ],
+        "level_data_keys": [
+          "StepCounter"
+        ]
+      },
+      "partial_observability": {
+        "has_hidden_state_override": false,
+        "hidden_state_evidence_lines": [],
+        "step_counter_evidence_lines": [
+          1073,
+          1085,
+          1088,
+          1089,
+          1090,
+          1093
+        ],
+        "description": "Action/步数上限倒数（lelsvjlwneo.current_steps），以顶栏条渲染进帧。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 1,
+        "produces_multiframes_observed": false,
+        "produces_multiframes_expected_from_source": true,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "有：换角时 8 帧闪烁过场（hsiusrsrdkswnt 分支）。"
+      },
+      "probe": {
+        "sequence_len": 350,
+        "click_points_used": [
+          [
+            18,
+            15
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "f98fe2947eae98f7",
+        "hash_run2": "f98fe2947eae98f7",
+        "final_state": "GAME_OVER"
+      },
+      "static": {
+        "used_game_actions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 1751,
+            "text": "self.lose()"
+          },
+          {
+            "line": 1767,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": [
+          "x",
+          "y"
+        ]
+      }
+    },
+    "bp35-0a0ad940": {
+      "game_id": "bp35-0a0ad940",
+      "base_id": "bp35",
+      "hash": "0a0ad940",
+      "title": "BP35",
+      "tags": [
+        "keyboard_click"
+      ],
+      "baseline_actions": [
+        21,
+        48,
+        44,
+        38,
+        33,
+        87,
+        86,
+        131,
+        163
+      ],
+      "win_levels": 9,
+      "available_actions": [
+        3,
+        4,
+        6,
+        7
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "有：覆写了 _get_valid_actions，合法动作子集会随状态变化（仅内部图搜索使用）",
+      "action6": {
+        "used": true,
+        "keys": [
+          "x",
+          "y"
+        ],
+        "coord_space": "screen_with_camera_offset",
+        "uses_arcengine_display_to_grid": false,
+        "evidence_lines": {
+          "key_access": [
+            {
+              "line": 4522,
+              "text": "self.oztjzzyqoek.gwfodrkvzx(self.action.data[\"x\"], self.action.data[\"y\"])"
+            }
+          ],
+          "display_to_grid": [],
+          "action6_branch": [
+            {
+              "line": 4519,
+              "text": "case GameAction.ACTION6:"
+            },
+            {
+              "line": 4571,
+              "text": "id=GameAction.ACTION6.value,"
+            }
+          ]
+        }
+      },
+      "win_condition": {
+        "category": "platformer_switch_reach",
+        "summary": "3/4 左右移动、6 点击切换机关方块、7 撤销；抵达终点宝石 next_level，踩尖刺 lose。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 4476,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": [
+            {
+              "line": 4076,
+              "text": "self.wryqzerswl(urkteguwnke.zbumogozsz([urkteguwnke.ibogvfjvpy(10), urkteguwnke.zziytpcrcm(lambda: self.win())]))"
+            },
+            {
+              "line": 4168,
+              "text": "urkteguwnke.zziytpcrcm(lambda: (self.win() if landed_on_gem else self.lose() if landed_on_spike else None)),"
+            },
+            {
+              "line": 4235,
+              "text": "self.win()"
+            }
+          ]
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 9,
+        "grid_sizes": [
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "9 关；逻辑网格 8x8 tile，相机滚动，关卡布局变化。",
+        "camera_at_reset": [
+          8,
+          8
+        ],
+        "level_data_keys": []
+      },
+      "partial_observability": {
+        "has_hidden_state_override": true,
+        "hidden_state_evidence_lines": [
+          4579
+        ],
+        "step_counter_evidence_lines": [],
+        "description": "自定义打包状态 wjidupyeoa（步数+进度），仅 _get_hidden_state 暴露。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 5,
+        "produces_multiframes_observed": true,
+        "produces_multiframes_expected_from_source": true,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "有：动作以帧队列 frames_to_render 回放。"
+      },
+      "probe": {
+        "sequence_len": 348,
+        "click_points_used": [
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "394aed41522a2b9f",
+        "hash_run2": "394aed41522a2b9f",
+        "final_state": "GAME_OVER"
+      },
+      "static": {
+        "used_game_actions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 4091,
+            "text": "self.lose()"
+          },
+          {
+            "line": 4168,
+            "text": "urkteguwnke.zziytpcrcm(lambda: (self.win() if landed_on_gem else self.lose() if landed_on_spike else None)),"
+          },
+          {
+            "line": 4187,
+            "text": "self.lose()"
+          },
+          {
+            "line": 4237,
+            "text": "self.lose()"
+          },
+          {
+            "line": 4478,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": [
+          "x",
+          "y"
+        ]
+      }
+    },
+    "cd82-fb555c5d": {
+      "game_id": "cd82-fb555c5d",
+      "base_id": "cd82",
+      "hash": "fb555c5d",
+      "title": "CD82",
+      "tags": [
+        "keyboard_click"
+      ],
+      "baseline_actions": [
+        55,
+        8,
+        41,
+        21,
+        23,
+        23
+      ],
+      "win_levels": 6,
+      "available_actions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "有：覆写了 _get_valid_actions，合法动作子集会随状态变化（仅内部图搜索使用）",
+      "action6": {
+        "used": true,
+        "keys": [
+          "x",
+          "y"
+        ],
+        "coord_space": "display",
+        "uses_arcengine_display_to_grid": true,
+        "evidence_lines": {
+          "key_access": [
+            {
+              "line": 644,
+              "text": "self.qbiojckwxl(data[\"x\"], data[\"y\"])"
+            }
+          ],
+          "display_to_grid": [
+            {
+              "line": 531,
+              "text": "jchtkpjfaz = self.camera.display_to_grid(x, y)"
+            }
+          ],
+          "action6_branch": [
+            {
+              "line": 641,
+              "text": "elif action == GameAction.ACTION6:"
+            },
+            {
+              "line": 761,
+              "text": "cpgfdkamq.append(ActionInput(id=GameAction.ACTION6, data={\"x\": lmyqevssm, \"y\": pbunevequ}))"
+            },
+            {
+              "line": 774,
+              "text": "rzneqbwdm.append(ActionInput(id=GameAction.ACTION6, data={\"x\": ezctonbxe, \"y\": mgsmztxze}))"
+            }
+          ]
+        }
+      },
+      "win_condition": {
+        "category": "rotate_reveal_pattern",
+        "summary": "方向键选篮筐、点击给篮筐设色、5 发球/回位，令隐藏线图案与目标一致后 next_level。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 731,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": []
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 6,
+        "grid_sizes": [
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "多关同机制；篮筐数量/图案参数变化。",
+        "camera_at_reset": [
+          64,
+          64
+        ],
+        "level_data_keys": []
+      },
+      "partial_observability": {
+        "has_hidden_state_override": true,
+        "hidden_state_evidence_lines": [
+          777
+        ],
+        "step_counter_evidence_lines": [
+          349,
+          352,
+          358,
+          780
+        ],
+        "description": "动作数上限倒数（qzgkhffci.current_steps）。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 15,
+        "produces_multiframes_observed": true,
+        "produces_multiframes_expected_from_source": true,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "有：篮筐发球/回位动画（jgclfnjrnk/hhjooisvrs）。"
+      },
+      "probe": {
+        "sequence_len": 348,
+        "click_points_used": [
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "1f926701b80b655f",
+        "hash_run2": "1f926701b80b655f",
+        "final_state": "GAME_OVER"
+      },
+      "static": {
+        "used_game_actions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 611,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": [
+          "x",
+          "y"
+        ]
+      }
+    },
+    "cn04-2fe56bfb": {
+      "game_id": "cn04-2fe56bfb",
+      "base_id": "cn04",
+      "hash": "2fe56bfb",
+      "title": "CN04",
+      "tags": [
+        "keyboard_click"
+      ],
+      "baseline_actions": [
+        29,
+        54,
+        85,
+        300,
+        208,
+        113
+      ],
+      "win_levels": 6,
+      "available_actions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "有：覆写了 _get_valid_actions，合法动作子集会随状态变化（仅内部图搜索使用）",
+      "action6": {
+        "used": true,
+        "keys": [
+          "x",
+          "y"
+        ],
+        "coord_space": "display",
+        "uses_arcengine_display_to_grid": true,
+        "evidence_lines": {
+          "key_access": [
+            {
+              "line": 1041,
+              "text": "hrabyvqhf = self.action.data[\"x\"]"
+            },
+            {
+              "line": 1042,
+              "text": "ddociqhfi = self.action.data[\"y\"]"
+            }
+          ],
+          "display_to_grid": [
+            {
+              "line": 1043,
+              "text": "xwmbrpwwuh = self.camera.display_to_grid(int(hrabyvqhf), int(ddociqhfi))"
+            }
+          ],
+          "action6_branch": [
+            {
+              "line": 1040,
+              "text": "if self.action.id == GameAction.ACTION6:"
+            }
+          ]
+        }
+      },
+      "win_condition": {
+        "category": "click_rotate_arrange",
+        "summary": "点击选择拼块、5 旋转/切换，使可见形状旋转组合后与目标一致 next_level。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 1031,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": []
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 6,
+        "grid_sizes": [
+          [
+            20,
+            20
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            20,
+            20
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "多关同机制；拼块与目标形状变化。",
+        "camera_at_reset": [
+          20,
+          20
+        ],
+        "level_data_keys": []
+      },
+      "partial_observability": {
+        "has_hidden_state_override": true,
+        "hidden_state_evidence_lines": [
+          1162
+        ],
+        "step_counter_evidence_lines": [
+          786,
+          792,
+          799,
+          1165
+        ],
+        "description": "动作数上限倒数（kpgnbcoir.current_steps）。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 1,
+        "produces_multiframes_observed": false,
+        "produces_multiframes_expected_from_source": false,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "基本单帧（旋转即时）。"
+      },
+      "probe": {
+        "sequence_len": 352,
+        "click_points_used": [
+          [
+            11,
+            11
+          ],
+          [
+            38,
+            29
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "8ac8c4c02e66db87",
+        "hash_run2": "8ac8c4c02e66db87",
+        "final_state": "GAME_OVER"
+      },
+      "static": {
+        "used_game_actions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 1037,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": [
+          "x",
+          "y"
+        ]
+      }
+    },
+    "dc22-fdcac232": {
+      "game_id": "dc22-fdcac232",
+      "base_id": "dc22",
+      "hash": "fdcac232",
+      "title": "DC22",
+      "tags": [
+        "keyboard_click"
+      ],
+      "baseline_actions": [
+        59,
+        102,
+        67,
+        98,
+        324,
+        578
+      ],
+      "win_levels": 6,
+      "available_actions": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "无",
+      "action6": {
+        "used": true,
+        "keys": [
+          "x",
+          "y"
+        ],
+        "coord_space": "display",
+        "uses_arcengine_display_to_grid": true,
+        "evidence_lines": {
+          "key_access": [
+            {
+              "line": 10647,
+              "text": "nzuqvvgnt = self.action.data.get(\"x\", 0)"
+            },
+            {
+              "line": 10648,
+              "text": "hhgcozgbb = self.action.data.get(\"y\", 0)"
+            }
+          ],
+          "display_to_grid": [
+            {
+              "line": 10649,
+              "text": "ddowbgsdjo = self.camera.display_to_grid(nzuqvvgnt, hhgcozgbb)"
+            }
+          ],
+          "action6_branch": [
+            {
+              "line": 10641,
+              "text": "elif self.action.id == GameAction.ACTION6:"
+            }
+          ]
+        }
+      },
+      "win_condition": {
+        "category": "platformer_puzzle",
+        "summary": "方向键移动、5 启用/通行、6 点击切换机关/桥梁，抵达目标 next_level。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 10860,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": []
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 6,
+        "grid_sizes": [
+          [
+            64,
+            44
+          ],
+          [
+            64,
+            48
+          ],
+          [
+            64,
+            48
+          ],
+          [
+            64,
+            48
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "多关同机制；布局与机关变化。",
+        "camera_at_reset": [
+          64,
+          44
+        ],
+        "level_data_keys": [
+          "StepCounter"
+        ]
+      },
+      "partial_observability": {
+        "has_hidden_state_override": true,
+        "hidden_state_evidence_lines": [
+          10872
+        ],
+        "step_counter_evidence_lines": [
+          9877,
+          9883,
+          9886,
+          9887,
+          9888,
+          9891
+        ],
+        "description": "步数上限倒数（ujotjblwn.current_steps）。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 1,
+        "produces_multiframes_observed": false,
+        "produces_multiframes_expected_from_source": true,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "有：桥梁/通行多段动画（fadccmsnb/fjiyimenq/guspipewt）。"
+      },
+      "probe": {
+        "sequence_len": 352,
+        "click_points_used": [
+          [
+            42,
+            34
+          ],
+          [
+            42,
+            17
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "ae1e92e6ad066a82",
+        "hash_run2": "ae1e92e6ad066a82",
+        "final_state": "GAME_OVER"
+      },
+      "static": {
+        "used_game_actions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 10563,
+            "text": "self.lose()"
+          },
+          {
+            "line": 10821,
+            "text": "self.lose()"
+          },
+          {
+            "line": 10833,
+            "text": "self.lose()"
+          },
+          {
+            "line": 10837,
+            "text": "self.lose()"
+          },
+          {
+            "line": 10865,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": [
+          "x",
+          "y"
+        ]
+      }
+    },
+    "ft09-0d8bbf25": {
+      "game_id": "ft09-0d8bbf25",
+      "base_id": "ft09",
+      "hash": "0d8bbf25",
+      "title": "FT09",
+      "tags": [],
+      "baseline_actions": [
+        43,
+        12,
+        23,
+        28,
+        65,
+        37
+      ],
+      "win_levels": 6,
+      "available_actions": [
+        6
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "有：覆写了 _get_valid_actions，合法动作子集会随状态变化（仅内部图搜索使用）",
+      "action6": {
+        "used": true,
+        "keys": [
+          "x",
+          "y"
+        ],
+        "coord_space": "display",
+        "uses_arcengine_display_to_grid": true,
+        "evidence_lines": {
+          "key_access": [
+            {
+              "line": 2348,
+              "text": "AfP = self.action.data.get(\"x\", 0)"
+            },
+            {
+              "line": 2349,
+              "text": "Ywt = self.action.data.get(\"y\", 0)"
+            }
+          ],
+          "display_to_grid": [
+            {
+              "line": 2351,
+              "text": "Hzf = self.camera.display_to_grid(AfP, Ywt)"
+            }
+          ],
+          "action6_branch": [
+            {
+              "line": 2515,
+              "text": "pal.append(ActionInput(id=GameAction.ACTION6, data={\"x\": mna, \"y\": pol}))"
+            }
+          ]
+        }
+      },
+      "win_condition": {
+        "category": "click_toggle_3x3",
+        "summary": "点击某格使 3x3 邻域循环换色，使颜色相邻关系满足约束（cgj）后 next_level。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 2405,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": []
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 6,
+        "grid_sizes": [
+          [
+            32,
+            32
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            32,
+            32
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "多关同机制；颜色集合与约束、尺寸(16x16 相机)变化。",
+        "camera_at_reset": [
+          32,
+          32
+        ],
+        "level_data_keys": []
+      },
+      "partial_observability": {
+        "has_hidden_state_override": true,
+        "hidden_state_evidence_lines": [
+          2500
+        ],
+        "step_counter_evidence_lines": [],
+        "description": "耐力/步数 lpw.dzy（RenderableUserDisplay 渲染为条）。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 5,
+        "produces_multiframes_observed": true,
+        "produces_multiframes_expected_from_source": true,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "基本单帧（点击即变色）。"
+      },
+      "probe": {
+        "sequence_len": 174,
+        "click_points_used": [
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "dd6f3f3bd0a27b77",
+        "hash_run2": "dd6f3f3bd0a27b77",
+        "final_state": "NOT_FINISHED"
+      },
+      "static": {
+        "used_game_actions": [
+          0,
+          6
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 2410,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": [
+          "x",
+          "y"
+        ]
+      }
+    },
+    "g50t-5849a774": {
+      "game_id": "g50t-5849a774",
+      "base_id": "g50t",
+      "hash": "5849a774",
+      "title": "G50T",
+      "tags": [
+        "keyboard"
+      ],
+      "baseline_actions": [
+        78,
+        175,
+        179,
+        230,
+        96,
+        54,
+        67
+      ],
+      "win_levels": 7,
+      "available_actions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "无",
+      "action6": {
+        "used": false,
+        "keys": [],
+        "coord_space": "n/a",
+        "uses_arcengine_display_to_grid": false,
+        "evidence_lines": {
+          "key_access": [
+            {
+              "line": 2830,
+              "text": "result = self.camera.display_to_grid(self.action.data[\"x\"], self.action.data[\"y\"])"
+            }
+          ],
+          "display_to_grid": [
+            {
+              "line": 2830,
+              "text": "result = self.camera.display_to_grid(self.action.data[\"x\"], self.action.data[\"y\"])"
+            }
+          ],
+          "action6_branch": []
+        }
+      },
+      "win_condition": {
+        "category": "platformer_jump_scroll",
+        "summary": "方向键移动、5 起跳/施力，平台与背景持续滚动；抵达目标 next_level，背景滚出 lose。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 2784,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": []
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 7,
+        "grid_sizes": [
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "多关；grid 64x64；滚动速度/布局变化。",
+        "camera_at_reset": [
+          64,
+          64
+        ],
+        "level_data_keys": []
+      },
+      "partial_observability": {
+        "has_hidden_state_override": true,
+        "hidden_state_evidence_lines": [
+          2835
+        ],
+        "step_counter_evidence_lines": [],
+        "description": "滚动计时 ucorwtereb%128（_get_hidden_state 暴露）。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 10,
+        "produces_multiframes_observed": true,
+        "produces_multiframes_expected_from_source": true,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "有：跳跃/落点动画帧。"
+      },
+      "probe": {
+        "sequence_len": 200,
+        "click_points_used": [
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "cc25f16eb5214a58",
+        "hash_run2": "cc25f16eb5214a58",
+        "final_state": "GAME_OVER"
+      },
+      "static": {
+        "used_game_actions": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 2788,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": [
+          "x",
+          "y"
+        ]
+      }
+    },
+    "ka59-38d34dbb": {
+      "game_id": "ka59-38d34dbb",
+      "base_id": "ka59",
+      "hash": "38d34dbb",
+      "title": "KA59",
+      "tags": [
+        "keyboard_click"
+      ],
+      "baseline_actions": [
+        28,
+        109,
+        51,
+        51,
+        33,
+        132,
+        326
+      ],
+      "win_levels": 7,
+      "available_actions": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "无",
+      "action6": {
+        "used": true,
+        "keys": [
+          "x",
+          "y"
+        ],
+        "coord_space": "display",
+        "uses_arcengine_display_to_grid": true,
+        "evidence_lines": {
+          "key_access": [
+            {
+              "line": 41433,
+              "text": "ckptxgfzyd = self.action.data.get(\"x\", 0)"
+            },
+            {
+              "line": 41434,
+              "text": "gvyipmqjvm = self.action.data.get(\"y\", 0)"
+            }
+          ],
+          "display_to_grid": [
+            {
+              "line": 41435,
+              "text": "sojyorijbr = self.camera.display_to_grid(ckptxgfzyd, gvyipmqjvm)"
+            }
+          ],
+          "action6_branch": [
+            {
+              "line": 41431,
+              "text": "elif self.action.id == GameAction.ACTION6:"
+            }
+          ]
+        }
+      },
+      "win_condition": {
+        "category": "move_select_click",
+        "summary": "方向键移动主体（推进/生长），6 点击切换选中精灵；关卡条件满足后 next_level。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 41443,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": []
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 7,
+        "grid_sizes": [
+          [
+            45,
+            45
+          ],
+          [
+            63,
+            63
+          ],
+          [
+            54,
+            54
+          ],
+          [
+            54,
+            54
+          ],
+          [
+            63,
+            63
+          ],
+          [
+            63,
+            63
+          ],
+          [
+            63,
+            63
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "多关同机制；布局/目标变化。",
+        "camera_at_reset": [
+          45,
+          45
+        ],
+        "level_data_keys": [
+          "StepCounter"
+        ]
+      },
+      "partial_observability": {
+        "has_hidden_state_override": true,
+        "hidden_state_evidence_lines": [
+          41114
+        ],
+        "step_counter_evidence_lines": [
+          41035,
+          41039,
+          41043,
+          41044,
+          41045,
+          41049
+        ],
+        "description": "步数上限倒数（urgssjskot.current_steps）。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 1,
+        "produces_multiframes_observed": false,
+        "produces_multiframes_expected_from_source": true,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "有：移动/生长拖尾动画。"
+      },
+      "probe": {
+        "sequence_len": 352,
+        "click_points_used": [
+          [
+            18,
+            30
+          ],
+          [
+            27,
+            30
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "f28efe2da7b8f54d",
+        "hash_run2": "f28efe2da7b8f54d",
+        "final_state": "GAME_OVER"
+      },
+      "static": {
+        "used_game_actions": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 41202,
+            "text": "self.lose()"
+          },
+          {
+            "line": 41445,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": [
+          "x",
+          "y"
+        ]
+      }
+    },
+    "lf52-271a04aa": {
+      "game_id": "lf52-271a04aa",
+      "base_id": "lf52",
+      "hash": "271a04aa",
+      "title": "LF52",
+      "tags": [
+        "click"
+      ],
+      "baseline_actions": [
+        32,
+        81,
+        60,
+        71,
+        205,
+        148,
+        244,
+        109,
+        164,
+        225
+      ],
+      "win_levels": 10,
+      "available_actions": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "有：覆写了 _get_valid_actions，合法动作子集会随状态变化（仅内部图搜索使用）",
+      "action6": {
+        "used": true,
+        "keys": [
+          "x",
+          "y"
+        ],
+        "coord_space": "screen_camera_relative",
+        "uses_arcengine_display_to_grid": false,
+        "evidence_lines": {
+          "key_access": [
+            {
+              "line": 5810,
+              "text": "if self.ikhhdzfmarl.zvcnglshzcx and self.action.data[\"x\"] < 16 and (self.action.data[\"y\"] > 64 - 16):"
+            },
+            {
+              "line": 5830,
+              "text": "self.ikhhdzfmarl.dghsidbuet(self.action.data[\"x\"], self.action.data[\"y\"])"
+            }
+          ],
+          "display_to_grid": [],
+          "action6_branch": [
+            {
+              "line": 5809,
+              "text": "case GameAction.ACTION6:"
+            },
+            {
+              "line": 5860,
+              "text": "nzqyffimap = [ActionInput(id=GameAction.ACTION6.value, data={\"x\": i[0], \"y\": i[1]}) for i in xkhfmttedd]"
+            }
+          ]
+        }
+      },
+      "win_condition": {
+        "category": "platformer_distance_budget",
+        "summary": "方向键移动、5 动作、6 点击(左下 16x16 区为特殊按钮)、7 撤销；抵达目标 next_level；距离预算耗尽 lose。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 5742,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": [
+            {
+              "line": 5624,
+              "text": "self.win()"
+            }
+          ]
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 10,
+        "grid_sizes": [
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            8
+          ],
+          [
+            8,
+            8
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "多关；每关距离预算 asqvqzpfdi 上限不同（与关卡序号相关）。",
+        "camera_at_reset": [
+          8,
+          8
+        ],
+        "level_data_keys": []
+      },
+      "partial_observability": {
+        "has_hidden_state_override": true,
+        "hidden_state_evidence_lines": [
+          5868
+        ],
+        "step_counter_evidence_lines": [],
+        "description": "已移动距离 asqvqzpfdi（_get_hidden_state 暴露）。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 16,
+        "produces_multiframes_observed": true,
+        "produces_multiframes_expected_from_source": true,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "有：过场/特效帧（jhgacfwhoa 等）。"
+      },
+      "probe": {
+        "sequence_len": 348,
+        "click_points_used": [
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "847840c305ee0be4",
+        "hash_run2": "847840c305ee0be4",
+        "final_state": "GAME_OVER"
+      },
+      "static": {
+        "used_game_actions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 5746,
+            "text": "self.lose()"
+          },
+          {
+            "line": 5750,
+            "text": "self.lose()"
+          },
+          {
+            "line": 5754,
+            "text": "self.lose()"
+          },
+          {
+            "line": 5758,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": [
+          "x",
+          "y"
+        ]
+      }
+    },
+    "lp85-305b61c3": {
+      "game_id": "lp85-305b61c3",
+      "base_id": "lp85",
+      "hash": "305b61c3",
+      "title": "LP85",
+      "tags": [
+        "click"
+      ],
+      "baseline_actions": [
+        17,
+        38,
+        31,
+        16,
+        41,
+        60,
+        26,
+        159
+      ],
+      "win_levels": 8,
+      "available_actions": [
+        6
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "无",
+      "action6": {
+        "used": true,
+        "keys": [
+          "x",
+          "y"
+        ],
+        "coord_space": "display",
+        "uses_arcengine_display_to_grid": true,
+        "evidence_lines": {
+          "key_access": [
+            {
+              "line": 21375,
+              "text": "x = self.action.data.get(\"x\", 0)"
+            },
+            {
+              "line": 21376,
+              "text": "y = self.action.data.get(\"y\", 0)"
+            }
+          ],
+          "display_to_grid": [
+            {
+              "line": 21377,
+              "text": "vshsqyfvro = self.camera.display_to_grid(x, y)"
+            }
+          ],
+          "action6_branch": [
+            {
+              "line": 21374,
+              "text": "if self.action.id == GameAction.ACTION6:"
+            }
+          ]
+        }
+      },
+      "win_condition": {
+        "category": "click_buttons_cover_goal",
+        "summary": "点击按钮把方块移动到 goal 标记上；全部覆盖后 next_level。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 21413,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": []
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 8,
+        "grid_sizes": [
+          [
+            32,
+            19
+          ],
+          [
+            41,
+            41
+          ],
+          [
+            39,
+            31
+          ],
+          [
+            57,
+            57
+          ],
+          [
+            27,
+            32
+          ],
+          [
+            60,
+            64
+          ],
+          [
+            48,
+            36
+          ],
+          [
+            63,
+            63
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "多关同机制；方块/目标数量与按钮布局变化。",
+        "camera_at_reset": [
+          32,
+          19
+        ],
+        "level_data_keys": [
+          "StepCounter",
+          "level_name"
+        ]
+      },
+      "partial_observability": {
+        "has_hidden_state_override": false,
+        "hidden_state_evidence_lines": [],
+        "step_counter_evidence_lines": [
+          21274,
+          21280,
+          21283,
+          21284,
+          21285,
+          21288
+        ],
+        "description": "步数上限倒数（toxpunyqe，来自 StepCounter）。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 1,
+        "produces_multiframes_observed": false,
+        "produces_multiframes_expected_from_source": false,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "有：方块移动动画。"
+      },
+      "probe": {
+        "sequence_len": 176,
+        "click_points_used": [
+          [
+            2,
+            29
+          ],
+          [
+            56,
+            29
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "09ca74e6e921937a",
+        "hash_run2": "09ca74e6e921937a",
+        "final_state": "NOT_FINISHED"
+      },
+      "static": {
+        "used_game_actions": [
+          6
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 21417,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": [
+          "x",
+          "y"
+        ]
+      }
+    },
+    "ls20-9607627b": {
+      "game_id": "ls20-9607627b",
+      "base_id": "ls20",
+      "hash": "9607627b",
+      "title": "LS20",
+      "tags": [
+        "keyboard"
+      ],
+      "baseline_actions": [
+        22,
+        123,
+        73,
+        84,
+        96,
+        192,
+        186
+      ],
+      "win_levels": 7,
+      "available_actions": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "无",
+      "action6": {
+        "used": false,
+        "keys": [],
+        "coord_space": "n/a",
+        "uses_arcengine_display_to_grid": false,
+        "evidence_lines": {
+          "key_access": [],
+          "display_to_grid": [],
+          "action6_branch": []
+        }
+      },
+      "win_condition": {
+        "category": "move_shape_match_targets",
+        "summary": "方向键移动形状到目标格，需形状/颜色/朝向三者匹配；全部匹配 next_level；步数耗尽 lose。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 1957,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": []
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 7,
+        "grid_sizes": [
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "多关；目标集合、可用变换变化（level>0 取消部分提示）。",
+        "camera_at_reset": [
+          64,
+          64
+        ],
+        "level_data_keys": [
+          "StartColor",
+          "StartRotation",
+          "StartShape",
+          "StepCounter"
+        ]
+      },
+      "partial_observability": {
+        "has_hidden_state_override": true,
+        "hidden_state_evidence_lines": [
+          2040
+        ],
+        "step_counter_evidence_lines": [
+          1478,
+          1482,
+          1488,
+          1489,
+          1490,
+          1493
+        ],
+        "description": "步数上限倒数（_step_counter_ui）；_get_hidden_state 返回默认。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 6,
+        "produces_multiframes_observed": true,
+        "produces_multiframes_expected_from_source": true,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "有：进入/完成动画（euemavvxz / ebfuxzbvn 分支）。"
+      },
+      "probe": {
+        "sequence_len": 200,
+        "click_points_used": [
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "bfcb49e53466585b",
+        "hash_run2": "bfcb49e53466585b",
+        "final_state": "GAME_OVER"
+      },
+      "static": {
+        "used_game_actions": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 1963,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": []
+      }
+    },
+    "m0r0-492f87ba": {
+      "game_id": "m0r0-492f87ba",
+      "base_id": "m0r0",
+      "hash": "492f87ba",
+      "title": "M0R0",
+      "tags": [
+        "keyboard_click"
+      ],
+      "baseline_actions": [
+        30,
+        111,
+        203,
+        26,
+        500,
+        237
+      ],
+      "win_levels": 6,
+      "available_actions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "无",
+      "action6": {
+        "used": true,
+        "keys": [
+          "x",
+          "y"
+        ],
+        "coord_space": "display",
+        "uses_arcengine_display_to_grid": true,
+        "evidence_lines": {
+          "key_access": [
+            {
+              "line": 715,
+              "text": "nuyjtkhbyuu = self.action.data[\"x\"]"
+            },
+            {
+              "line": 716,
+              "text": "hrzpyhhngsf = self.action.data[\"y\"]"
+            }
+          ],
+          "display_to_grid": [
+            {
+              "line": 717,
+              "text": "lonzrrktea = self.camera.display_to_grid(nuyjtkhbyuu, hrzpyhhngsf)"
+            }
+          ],
+          "action6_branch": [
+            {
+              "line": 714,
+              "text": "if self.action.id == GameAction.ACTION6:"
+            }
+          ]
+        }
+      },
+      "win_condition": {
+        "category": "click_pickup_pair_merge",
+        "summary": "先点击选中一块(变可放置)，再点击使其移动；把成对的两块并到一起；全部合并 next_level。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 849,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": []
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 6,
+        "grid_sizes": [
+          [
+            11,
+            11
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            13,
+            13
+          ],
+          [
+            11,
+            11
+          ],
+          [
+            15,
+            15
+          ],
+          [
+            13,
+            13
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "多关；11x11；对数/布局变化。",
+        "camera_at_reset": [
+          11,
+          11
+        ],
+        "level_data_keys": []
+      },
+      "partial_observability": {
+        "has_hidden_state_override": true,
+        "hidden_state_evidence_lines": [
+          688
+        ],
+        "step_counter_evidence_lines": [
+          567,
+          571,
+          577
+        ],
+        "description": "动作数 action_count（150 上限，_get_hidden_state 暴露）。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 1,
+        "produces_multiframes_observed": false,
+        "produces_multiframes_expected_from_source": true,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "有：成对闪烁动画（ukempikfmtm 分支）。"
+      },
+      "probe": {
+        "sequence_len": 352,
+        "click_points_used": [
+          [
+            19,
+            49
+          ],
+          [
+            39,
+            49
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "0d26f0813007f7b9",
+        "hash_run2": "0d26f0813007f7b9",
+        "final_state": "GAME_OVER"
+      },
+      "static": {
+        "used_game_actions": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 711,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": [
+          "x",
+          "y"
+        ]
+      }
+    },
+    "r11l-495a7899": {
+      "game_id": "r11l-495a7899",
+      "base_id": "r11l",
+      "hash": "495a7899",
+      "title": "R11L",
+      "tags": [
+        "click"
+      ],
+      "baseline_actions": [
+        22,
+        33,
+        51,
+        26,
+        52,
+        49
+      ],
+      "win_levels": 6,
+      "available_actions": [
+        6
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "有：覆写了 _get_valid_actions，合法动作子集会随状态变化（仅内部图搜索使用）",
+      "action6": {
+        "used": true,
+        "keys": [
+          "x",
+          "y"
+        ],
+        "coord_space": "display",
+        "uses_arcengine_display_to_grid": true,
+        "evidence_lines": {
+          "key_access": [],
+          "display_to_grid": [
+            {
+              "line": 1810,
+              "text": "xszukfqfur = self.camera.display_to_grid(shpscnkkub, hypfkfzmjk)"
+            }
+          ],
+          "action6_branch": [
+            {
+              "line": 1396,
+              "text": "rgktpamtctw = ActionInput(id=GameAction.ACTION6.value, data={\"x\": fcuuuylahgr, \"y\": lugjhyvbpda})"
+            },
+            {
+              "line": 1807,
+              "text": "if xqpshpiqtcq.id == GameAction.ACTION6:"
+            }
+          ]
+        }
+      },
+      "win_condition": {
+        "category": "click_sequence_clear",
+        "summary": "点击部件推进序列/状态（构件与目标配对），全部完成 next_level；动作数超上限 lose。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 1694,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": []
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 6,
+        "grid_sizes": [
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "多关；序列长度/构件变化。",
+        "camera_at_reset": [
+          64,
+          64
+        ],
+        "level_data_keys": []
+      },
+      "partial_observability": {
+        "has_hidden_state_override": true,
+        "hidden_state_evidence_lines": [
+          1420
+        ],
+        "step_counter_evidence_lines": [
+          1290,
+          1294,
+          1301
+        ],
+        "description": "动作数 + 内部进度状态（_get_hidden_state 暴露）。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 3,
+        "produces_multiframes_observed": true,
+        "produces_multiframes_expected_from_source": true,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "有：构件状态动画（ltkvhywjqa 分支）。"
+      },
+      "probe": {
+        "sequence_len": 176,
+        "click_points_used": [
+          [
+            5,
+            34
+          ],
+          [
+            25,
+            57
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "d049f7ce0c1f16ec",
+        "hash_run2": "d049f7ce0c1f16ec",
+        "final_state": "GAME_OVER"
+      },
+      "static": {
+        "used_game_actions": [
+          6
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 1738,
+            "text": "self.lose()"
+          },
+          {
+            "line": 1798,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": []
+      }
+    },
+    "re86-8af5384d": {
+      "game_id": "re86-8af5384d",
+      "base_id": "re86",
+      "hash": "8af5384d",
+      "title": "RE86",
+      "tags": [
+        "keyboard_click"
+      ],
+      "baseline_actions": [
+        26,
+        42,
+        86,
+        108,
+        189,
+        139,
+        424,
+        241
+      ],
+      "win_levels": 8,
+      "available_actions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "无",
+      "action6": {
+        "used": false,
+        "keys": [],
+        "coord_space": "n/a",
+        "uses_arcengine_display_to_grid": false,
+        "evidence_lines": {
+          "key_access": [],
+          "display_to_grid": [],
+          "action6_branch": []
+        }
+      },
+      "win_condition": {
+        "category": "move_paint",
+        "summary": "方向键移动笔刷、5 涂色；涂布满足条件（jeiavrvavi）后 next_level；步数耗尽 lose。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 2138,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": []
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 8,
+        "grid_sizes": [
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "多关；目标图案/颜色变化。",
+        "camera_at_reset": [
+          64,
+          64
+        ],
+        "level_data_keys": [
+          "StepCounter"
+        ]
+      },
+      "partial_observability": {
+        "has_hidden_state_override": true,
+        "hidden_state_evidence_lines": [
+          1861
+        ],
+        "step_counter_evidence_lines": [
+          1810,
+          1814,
+          1818,
+          1819,
+          1820,
+          1824
+        ],
+        "description": "步数上限倒数（xikvflgqgp.current_steps）。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 1,
+        "produces_multiframes_observed": false,
+        "produces_multiframes_expected_from_source": true,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "有：涂色扩散动画（ylzrmgmdyh/cptlsijjli 分支）。"
+      },
+      "probe": {
+        "sequence_len": 200,
+        "click_points_used": [
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "a437a0aa4c0011ce",
+        "hash_run2": "a437a0aa4c0011ce",
+        "final_state": "GAME_OVER"
+      },
+      "static": {
+        "used_game_actions": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 2140,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": []
+      }
+    },
+    "s5i5-18d95033": {
+      "game_id": "s5i5-18d95033",
+      "base_id": "s5i5",
+      "hash": "18d95033",
+      "title": "S5I5",
+      "tags": [
+        "click"
+      ],
+      "baseline_actions": [
+        20,
+        89,
+        106,
+        54,
+        162,
+        38,
+        86,
+        83
+      ],
+      "win_levels": 8,
+      "available_actions": [
+        6
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "有：覆写了 _get_valid_actions，合法动作子集会随状态变化（仅内部图搜索使用）",
+      "action6": {
+        "used": true,
+        "keys": [
+          "x",
+          "y"
+        ],
+        "coord_space": "display",
+        "uses_arcengine_display_to_grid": true,
+        "evidence_lines": {
+          "key_access": [
+            {
+              "line": 2195,
+              "text": "zackclumtb = self.action.data.get(\"x\", 0)"
+            },
+            {
+              "line": 2196,
+              "text": "pqtidnarzq = self.action.data.get(\"y\", 0)"
+            }
+          ],
+          "display_to_grid": [
+            {
+              "line": 2197,
+              "text": "hbfbhmggps = self.camera.display_to_grid(zackclumtb, pqtidnarzq)"
+            }
+          ],
+          "action6_branch": [
+            {
+              "line": 2033,
+              "text": "action = ActionInput(id=GameAction.ACTION6.value, data={\"x\": x, \"y\": y})"
+            },
+            {
+              "line": 2039,
+              "text": "action = ActionInput(id=GameAction.ACTION6.value, data={\"x\": x, \"y\": y})"
+            },
+            {
+              "line": 2045,
+              "text": "action = ActionInput(id=GameAction.ACTION6.value, data={\"x\": x, \"y\": y})"
+            },
+            {
+              "line": 2193,
+              "text": "elif self.action.id == GameAction.ACTION6:"
+            }
+          ]
+        }
+      },
+      "win_condition": {
+        "category": "click_rotate_recolor_match",
+        "summary": "点击/拖动滑块使各件的朝向与颜色与目标一致；全部匹配 next_level；步数耗尽 lose。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 2249,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": []
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 8,
+        "grid_sizes": [
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "多关；件数/目标变化。",
+        "camera_at_reset": [
+          64,
+          64
+        ],
+        "level_data_keys": [
+          "StepCounter"
+        ]
+      },
+      "partial_observability": {
+        "has_hidden_state_override": true,
+        "hidden_state_evidence_lines": [
+          2022
+        ],
+        "step_counter_evidence_lines": [
+          1936,
+          1940,
+          1944,
+          1945,
+          1946,
+          1950
+        ],
+        "description": "步数上限倒数（gwiuiwqizb.current_steps）。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 1,
+        "produces_multiframes_observed": false,
+        "produces_multiframes_expected_from_source": true,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "有：旋转/换色过渡帧（whoonmfbnp）。"
+      },
+      "probe": {
+        "sequence_len": 174,
+        "click_points_used": [
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "1fd0a85c1b4b794a",
+        "hash_run2": "1fd0a85c1b4b794a",
+        "final_state": "GAME_OVER"
+      },
+      "static": {
+        "used_game_actions": [
+          6
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 2251,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": [
+          "x",
+          "y"
+        ]
+      }
+    },
+    "sb26-7fbdac44": {
+      "game_id": "sb26-7fbdac44",
+      "base_id": "sb26",
+      "hash": "7fbdac44",
+      "title": "SB26",
+      "tags": [
+        "keyboard_click"
+      ],
+      "baseline_actions": [
+        18,
+        28,
+        18,
+        19,
+        31,
+        23,
+        58,
+        18
+      ],
+      "win_levels": 8,
+      "available_actions": [
+        5,
+        6,
+        7
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "有：覆写了 _get_valid_actions，合法动作子集会随状态变化（仅内部图搜索使用）",
+      "action6": {
+        "used": true,
+        "keys": [
+          "x",
+          "y"
+        ],
+        "coord_space": "grid",
+        "uses_arcengine_display_to_grid": false,
+        "evidence_lines": {
+          "key_access": [
+            {
+              "line": 883,
+              "text": "self.action.data.get(\"x\", -1),"
+            },
+            {
+              "line": 884,
+              "text": "self.action.data.get(\"y\", -1),"
+            }
+          ],
+          "display_to_grid": [],
+          "action6_branch": [
+            {
+              "line": 759,
+              "text": "GameAction.ACTION6,"
+            },
+            {
+              "line": 1139,
+              "text": "id=GameAction.ACTION6,"
+            },
+            {
+              "line": 1148,
+              "text": "id=GameAction.ACTION6,"
+            }
+          ]
+        }
+      },
+      "win_condition": {
+        "category": "click_route_energy",
+        "summary": "5 放置/连接、6 点击选择、7 撤销；在能量约束下让传导满足条件 next_level；能量 sjcuorclg 耗尽 lose。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 783,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": []
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 8,
+        "grid_sizes": [
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "多关；grid 64x64；布局变化。",
+        "camera_at_reset": [
+          64,
+          64
+        ],
+        "level_data_keys": []
+      },
+      "partial_observability": {
+        "has_hidden_state_override": true,
+        "hidden_state_evidence_lines": [
+          1126
+        ],
+        "step_counter_evidence_lines": [],
+        "description": "能量 sjcuorclg（渲染为条）+ 内部传导状态。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 42,
+        "produces_multiframes_observed": true,
+        "produces_multiframes_expected_from_source": true,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "有：传导/闪烁动画（多分支计数器）。"
+      },
+      "probe": {
+        "sequence_len": 364,
+        "click_points_used": [
+          [
+            17,
+            56
+          ],
+          [
+            25,
+            56
+          ],
+          [
+            33,
+            56
+          ],
+          [
+            41,
+            56
+          ],
+          [
+            20,
+            27
+          ],
+          [
+            26,
+            27
+          ],
+          [
+            32,
+            27
+          ],
+          [
+            38,
+            27
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "436736dc4e8544df",
+        "hash_run2": "436736dc4e8544df",
+        "final_state": "GAME_OVER"
+      },
+      "static": {
+        "used_game_actions": [
+          5,
+          6,
+          7
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 815,
+            "text": "self.lose()"
+          },
+          {
+            "line": 865,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": [
+          "x",
+          "y"
+        ]
+      }
+    },
+    "sc25-635fd71a": {
+      "game_id": "sc25-635fd71a",
+      "base_id": "sc25",
+      "hash": "635fd71a",
+      "title": "SC25",
+      "tags": [
+        "keyboard_click"
+      ],
+      "baseline_actions": [
+        36,
+        6,
+        32,
+        83,
+        143,
+        50
+      ],
+      "win_levels": 6,
+      "available_actions": [
+        1,
+        2,
+        3,
+        4,
+        6
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "有：覆写了 _get_valid_actions，合法动作子集会随状态变化（仅内部图搜索使用）",
+      "action6": {
+        "used": true,
+        "keys": [
+          "x",
+          "y"
+        ],
+        "coord_space": "display",
+        "uses_arcengine_display_to_grid": true,
+        "evidence_lines": {
+          "key_access": [
+            {
+              "line": 2608,
+              "text": "yuebmbcauu = data.get(\"x\")"
+            },
+            {
+              "line": 2609,
+              "text": "mrrsdhnvhx = data.get(\"y\")"
+            }
+          ],
+          "display_to_grid": [
+            {
+              "line": 2611,
+              "text": "mnomelszii = self.camera.display_to_grid(int(yuebmbcauu), int(mrrsdhnvhx))"
+            }
+          ],
+          "action6_branch": [
+            {
+              "line": 1728,
+              "text": "ActionInput(id=GameAction.ACTION6, data={\"x\": 25, \"y\": 50}),"
+            },
+            {
+              "line": 1729,
+              "text": "ActionInput(id=GameAction.ACTION6, data={\"x\": 30, \"y\": 50}),"
+            },
+            {
+              "line": 1730,
+              "text": "ActionInput(id=GameAction.ACTION6, data={\"x\": 35, \"y\": 50}),"
+            },
+            {
+              "line": 1731,
+              "text": "ActionInput(id=GameAction.ACTION6, data={\"x\": 25, \"y\": 55}),"
+            },
+            {
+              "line": 1732,
+              "text": "ActionInput(id=GameAction.ACTION6, data={\"x\": 30, \"y\": 55}),"
+            },
+            {
+              "line": 1733,
+              "text": "ActionInput(id=GameAction.ACTION6, data={\"x\": 35, \"y\": 55}),"
+            },
+            {
+              "line": 1734,
+              "text": "ActionInput(id=GameAction.ACTION6, data={\"x\": 25, \"y\": 60}),"
+            },
+            {
+              "line": 1735,
+              "text": "ActionInput(id=GameAction.ACTION6, data={\"x\": 30, \"y\": 60}),"
+            },
+            {
+              "line": 1736,
+              "text": "ActionInput(id=GameAction.ACTION6, data={\"x\": 35, \"y\": 60}),"
+            },
+            {
+              "line": 2606,
+              "text": "if self.action.id == GameAction.ACTION6:"
+            }
+          ]
+        }
+      },
+      "win_condition": {
+        "category": "click_wizard_spell",
+        "summary": "选择法术并在 3x3 槽位填图，按顺序施放以达到目标（gmznianfeg）后 next_level。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 1834,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": []
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 6,
+        "grid_sizes": [
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "多关；法术集合与目标变化。",
+        "camera_at_reset": [
+          64,
+          64
+        ],
+        "level_data_keys": []
+      },
+      "partial_observability": {
+        "has_hidden_state_override": true,
+        "hidden_state_evidence_lines": [
+          2532
+        ],
+        "step_counter_evidence_lines": [],
+        "description": "法术槽/选中法术/进度状态（_get_hidden_state 暴露）。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 22,
+        "produces_multiframes_observed": true,
+        "produces_multiframes_expected_from_source": true,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "有：施法演示动画（多状态分支）。"
+      },
+      "probe": {
+        "sequence_len": 366,
+        "click_points_used": [
+          [
+            24,
+            49
+          ],
+          [
+            29,
+            49
+          ],
+          [
+            34,
+            49
+          ],
+          [
+            24,
+            54
+          ],
+          [
+            29,
+            54
+          ],
+          [
+            34,
+            54
+          ],
+          [
+            24,
+            59
+          ],
+          [
+            29,
+            59
+          ],
+          [
+            34,
+            59
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "9b3a3a11ae8991d7",
+        "hash_run2": "9b3a3a11ae8991d7",
+        "final_state": "GAME_OVER"
+      },
+      "static": {
+        "used_game_actions": [
+          1,
+          2,
+          3,
+          4,
+          6
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 1874,
+            "text": "self.lose()"
+          },
+          {
+            "line": 2669,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": [
+          "x",
+          "y"
+        ]
+      }
+    },
+    "sk48-d8078629": {
+      "game_id": "sk48-d8078629",
+      "base_id": "sk48",
+      "hash": "d8078629",
+      "title": "SK48",
+      "tags": [
+        "keyboard_click"
+      ],
+      "baseline_actions": [
+        61,
+        177,
+        101,
+        103,
+        230,
+        181,
+        125,
+        92
+      ],
+      "win_levels": 8,
+      "available_actions": [
+        1,
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "有：覆写了 _get_valid_actions，合法动作子集会随状态变化（仅内部图搜索使用）",
+      "action6": {
+        "used": true,
+        "keys": [
+          "x",
+          "y"
+        ],
+        "coord_space": "grid",
+        "uses_arcengine_display_to_grid": false,
+        "evidence_lines": {
+          "key_access": [
+            {
+              "line": 726,
+              "text": "self.action.data.get(\"x\", -1),"
+            },
+            {
+              "line": 727,
+              "text": "self.action.data.get(\"y\", -1),"
+            }
+          ],
+          "display_to_grid": [],
+          "action6_branch": [
+            {
+              "line": 724,
+              "text": "if self.action.id == GameAction.ACTION6:"
+            },
+            {
+              "line": 982,
+              "text": "id=GameAction.ACTION6,"
+            }
+          ]
+        }
+      },
+      "win_condition": {
+        "category": "move_click_transform",
+        "summary": "方向键移动主角、6 点击切换方块、7 撤销；把方块堆变换到与目标一致后 next_level；移动预算 qiercdohl 耗尽 lose。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 694,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": []
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 8,
+        "grid_sizes": [
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "多关；grid 64x64；布局/预算变化。",
+        "camera_at_reset": [
+          64,
+          64
+        ],
+        "level_data_keys": []
+      },
+      "partial_observability": {
+        "has_hidden_state_override": true,
+        "hidden_state_evidence_lines": [
+          962
+        ],
+        "step_counter_evidence_lines": [],
+        "description": "[qiercdohl, xsoixcero]（_get_hidden_state 暴露）。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 2,
+        "produces_multiframes_observed": true,
+        "produces_multiframes_expected_from_source": true,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "有：变换/校验动画（lgdrixfno 分支）。"
+      },
+      "probe": {
+        "sequence_len": 352,
+        "click_points_used": [
+          [
+            11,
+            36
+          ],
+          [
+            20,
+            56
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "f49a517db0f990c5",
+        "hash_run2": "f49a517db0f990c5",
+        "final_state": "NOT_FINISHED"
+      },
+      "static": {
+        "used_game_actions": [
+          1,
+          2,
+          3,
+          4,
+          6,
+          7
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 722,
+            "text": "self.lose()"
+          },
+          {
+            "line": 743,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": [
+          "x",
+          "y"
+        ]
+      }
+    },
+    "sp80-589a99af": {
+      "game_id": "sp80-589a99af",
+      "base_id": "sp80",
+      "hash": "589a99af",
+      "title": "SP80",
+      "tags": [
+        "keyboard_click"
+      ],
+      "baseline_actions": [
+        39,
+        58,
+        25,
+        148,
+        96,
+        152
+      ],
+      "win_levels": 6,
+      "available_actions": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "有：覆写了 _get_valid_actions，合法动作子集会随状态变化（仅内部图搜索使用）",
+      "action6": {
+        "used": true,
+        "keys": [
+          "x",
+          "y"
+        ],
+        "coord_space": "display",
+        "uses_arcengine_display_to_grid": true,
+        "evidence_lines": {
+          "key_access": [
+            {
+              "line": 833,
+              "text": "hyutemwrji = data.get(\"x\", 0)"
+            },
+            {
+              "line": 834,
+              "text": "shkslvxwqs = data.get(\"y\", 0)"
+            },
+            {
+              "line": 868,
+              "text": "qxatjlxbsr = action.data.get(\"x\", 0)"
+            },
+            {
+              "line": 869,
+              "text": "mdktzafzgr = action.data.get(\"y\", 0)"
+            }
+          ],
+          "display_to_grid": [
+            {
+              "line": 660,
+              "text": "zvlpmllzzi = self.camera.display_to_grid(tkqedciqx, dqkivrvrc)"
+            }
+          ],
+          "action6_branch": [
+            {
+              "line": 657,
+              "text": "if action_id == GameAction.ACTION6:"
+            },
+            {
+              "line": 832,
+              "text": "if hwpdaniibf == GameAction.ACTION6:"
+            },
+            {
+              "line": 867,
+              "text": "elif action.id == GameAction.ACTION6:"
+            }
+          ]
+        }
+      },
+      "win_condition": {
+        "category": "click_move_pour",
+        "summary": "点击选块、方向键移动、5 倾倒液体；满足 spill 覆盖条件后 next_level；多种 lose 条件。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 725,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": []
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 6,
+        "grid_sizes": [
+          [
+            16,
+            16
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            16,
+            16
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            20,
+            20
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "多关；布局/液体量变化。",
+        "camera_at_reset": [
+          16,
+          16
+        ],
+        "level_data_keys": []
+      },
+      "partial_observability": {
+        "has_hidden_state_override": true,
+        "hidden_state_evidence_lines": [
+          848
+        ],
+        "step_counter_evidence_lines": [
+          398,
+          402,
+          407,
+          851
+        ],
+        "description": "步数上限 + 内部 spill 状态（_get_hidden_state 暴露部分）。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 22,
+        "produces_multiframes_observed": true,
+        "produces_multiframes_expected_from_source": true,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "有：液体动画（dkvpswzsjg='spill' 分支）。"
+      },
+      "probe": {
+        "sequence_len": 350,
+        "click_points_used": [
+          [
+            12,
+            16
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "225339a801c6a245",
+        "hash_run2": "225339a801c6a245",
+        "final_state": "GAME_OVER"
+      },
+      "static": {
+        "used_game_actions": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 696,
+            "text": "self.lose()"
+          },
+          {
+            "line": 721,
+            "text": "self.lose()"
+          },
+          {
+            "line": 844,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": [
+          "x",
+          "y"
+        ]
+      }
+    },
+    "su15-1944f8ab": {
+      "game_id": "su15-1944f8ab",
+      "base_id": "su15",
+      "hash": "1944f8ab",
+      "title": "SU15",
+      "tags": [
+        "click"
+      ],
+      "baseline_actions": [
+        22,
+        42,
+        26,
+        115,
+        36,
+        31,
+        8,
+        40,
+        41
+      ],
+      "win_levels": 9,
+      "available_actions": [
+        6,
+        7
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "有：覆写了 _get_valid_actions，合法动作子集会随状态变化（仅内部图搜索使用）",
+      "action6": {
+        "used": true,
+        "keys": [
+          "x",
+          "y"
+        ],
+        "coord_space": "display",
+        "uses_arcengine_display_to_grid": true,
+        "evidence_lines": {
+          "key_access": [
+            {
+              "line": 1092,
+              "text": "ocsjwrogtp = self.action.data.get(\"x\", 0)"
+            },
+            {
+              "line": 1093,
+              "text": "bmstufadsr = self.action.data.get(\"y\", 0)"
+            }
+          ],
+          "display_to_grid": [
+            {
+              "line": 1094,
+              "text": "wvckcaajnj = self.camera.display_to_grid(ocsjwrogtp, bmstufadsr)"
+            }
+          ],
+          "action6_branch": [
+            {
+              "line": 949,
+              "text": "self.actions.append(ActionInput(id=GameAction.ACTION6.value, data={\"x\": i * 4, \"y\": y}))"
+            },
+            {
+              "line": 1091,
+              "text": "if self.action.id == GameAction.ACTION6:"
+            }
+          ]
+        }
+      },
+      "win_condition": {
+        "category": "click_sequence_animate",
+        "summary": "点击交互 + 7 推进；完成动画后 next_level；多处失败条件 lose。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 1034,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": []
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 9,
+        "grid_sizes": [
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "多关；序列/布局变化。",
+        "camera_at_reset": [
+          64,
+          64
+        ],
+        "level_data_keys": []
+      },
+      "partial_observability": {
+        "has_hidden_state_override": false,
+        "hidden_state_evidence_lines": [],
+        "step_counter_evidence_lines": [
+          807,
+          812,
+          815,
+          816,
+          817,
+          820
+        ],
+        "description": "内部状态机 + step_counter_ui（无 _get_hidden_state 覆写）。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 5,
+        "produces_multiframes_observed": true,
+        "produces_multiframes_expected_from_source": true,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "有：过场/特效帧（qygchysnh 状态机）。"
+      },
+      "probe": {
+        "sequence_len": 348,
+        "click_points_used": [
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "79ed631e7ec34ec0",
+        "hash_run2": "79ed631e7ec34ec0",
+        "final_state": "GAME_OVER"
+      },
+      "static": {
+        "used_game_actions": [
+          6,
+          7
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 1069,
+            "text": "self.lose()"
+          },
+          {
+            "line": 1071,
+            "text": "self.lose()"
+          },
+          {
+            "line": 1081,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": [
+          "x",
+          "y"
+        ]
+      }
+    },
+    "tn36-ef4dde99": {
+      "game_id": "tn36-ef4dde99",
+      "base_id": "tn36",
+      "hash": "ef4dde99",
+      "title": "TN36",
+      "tags": [
+        "click"
+      ],
+      "baseline_actions": [
+        32,
+        72,
+        26,
+        40,
+        30,
+        55,
+        62
+      ],
+      "win_levels": 7,
+      "available_actions": [
+        6
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "无",
+      "action6": {
+        "used": true,
+        "keys": [
+          "x",
+          "y"
+        ],
+        "coord_space": "display",
+        "uses_arcengine_display_to_grid": true,
+        "evidence_lines": {
+          "key_access": [
+            {
+              "line": 2622,
+              "text": "result = self.camera.display_to_grid(self.action.data[\"x\"], self.action.data[\"y\"])"
+            }
+          ],
+          "display_to_grid": [
+            {
+              "line": 2622,
+              "text": "result = self.camera.display_to_grid(self.action.data[\"x\"], self.action.data[\"y\"])"
+            }
+          ],
+          "action6_branch": [
+            {
+              "line": 2601,
+              "text": "elif self.action.id == GameAction.ACTION6:"
+            }
+          ]
+        }
+      },
+      "win_condition": {
+        "category": "click_scroll_deadline",
+        "summary": "点击解谜；背景持续左移作为时限；解开（fdksqlmpki.vklyonlcrw）next_level，背景滚出 lose。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 2592,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": []
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 7,
+        "grid_sizes": [
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "多关；≥5 关时背景每 2 步才移一格。",
+        "camera_at_reset": [
+          64,
+          64
+        ],
+        "level_data_keys": []
+      },
+      "partial_observability": {
+        "has_hidden_state_override": false,
+        "hidden_state_evidence_lines": [],
+        "step_counter_evidence_lines": [],
+        "description": "背景位置/时限（无 _get_hidden_state 覆写，靠帧观察）。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 7,
+        "produces_multiframes_observed": true,
+        "produces_multiframes_expected_from_source": true,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "有：点击后的连锁移动动画。"
+      },
+      "probe": {
+        "sequence_len": 185,
+        "click_points_used": [
+          [
+            19,
+            41
+          ],
+          [
+            24,
+            41
+          ],
+          [
+            29,
+            41
+          ],
+          [
+            34,
+            41
+          ],
+          [
+            39,
+            41
+          ],
+          [
+            19,
+            44
+          ],
+          [
+            24,
+            44
+          ],
+          [
+            29,
+            44
+          ],
+          [
+            34,
+            44
+          ],
+          [
+            39,
+            44
+          ],
+          [
+            32,
+            51
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "62b4fe49e3ba5a3b",
+        "hash_run2": "62b4fe49e3ba5a3b",
+        "final_state": "GAME_OVER"
+      },
+      "static": {
+        "used_game_actions": [
+          6
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 2596,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": [
+          "x",
+          "y"
+        ]
+      }
+    },
+    "tr87-cd924810": {
+      "game_id": "tr87-cd924810",
+      "base_id": "tr87",
+      "hash": "cd924810",
+      "title": "TR87",
+      "tags": [
+        "keyboard"
+      ],
+      "baseline_actions": [
+        54,
+        58,
+        40,
+        45,
+        71,
+        146
+      ],
+      "win_levels": 6,
+      "available_actions": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "无",
+      "action6": {
+        "used": false,
+        "keys": [],
+        "coord_space": "n/a",
+        "uses_arcengine_display_to_grid": false,
+        "evidence_lines": {
+          "key_access": [],
+          "display_to_grid": [],
+          "action6_branch": []
+        }
+      },
+      "win_condition": {
+        "category": "keyboard_rotate_transform",
+        "summary": "3/4 切换索引，1/2 变换选中列；序列匹配后播放动画 next_level；变换预算 upmkivwyrxz 耗尽 lose。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 971,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": []
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 6,
+        "grid_sizes": [
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "多关；alter_rules/double_translation/tree_translation 改变规则。",
+        "camera_at_reset": [
+          64,
+          64
+        ],
+        "level_data_keys": [
+          "alter_rules",
+          "double_translation",
+          "tree_translation"
+        ]
+      },
+      "partial_observability": {
+        "has_hidden_state_override": true,
+        "hidden_state_evidence_lines": [
+          1101
+        ],
+        "step_counter_evidence_lines": [],
+        "description": "变换预算 upmkivwyrxz（_get_hidden_state 暴露）。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 1,
+        "produces_multiframes_observed": false,
+        "produces_multiframes_expected_from_source": true,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "有：匹配成功后的变换动画（yfetxjexviz 分支）。"
+      },
+      "probe": {
+        "sequence_len": 200,
+        "click_points_used": [
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "5f9516c25de08cf9",
+        "hash_run2": "5f9516c25de08cf9",
+        "final_state": "GAME_OVER"
+      },
+      "static": {
+        "used_game_actions": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 999,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": []
+      }
+    },
+    "tu93-0768757b": {
+      "game_id": "tu93-0768757b",
+      "base_id": "tu93",
+      "hash": "0768757b",
+      "title": "TU93",
+      "tags": [
+        "keyboard_click"
+      ],
+      "baseline_actions": [
+        19,
+        16,
+        34,
+        42,
+        123,
+        80,
+        14,
+        23,
+        111
+      ],
+      "win_levels": 9,
+      "available_actions": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "无",
+      "action6": {
+        "used": false,
+        "keys": [],
+        "coord_space": "n/a",
+        "uses_arcengine_display_to_grid": false,
+        "evidence_lines": {
+          "key_access": [],
+          "display_to_grid": [],
+          "action6_branch": []
+        }
+      },
+      "win_condition": {
+        "category": "keyboard_rotate_route",
+        "summary": "方向键尝试带动件转向：仅当目标像素==2 时旋转；分阶段状态机；全部件抵达出口 next_level。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 1242,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": []
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 9,
+        "grid_sizes": [
+          [
+            39,
+            39
+          ],
+          [
+            45,
+            45
+          ],
+          [
+            45,
+            45
+          ],
+          [
+            51,
+            51
+          ],
+          [
+            49,
+            49
+          ],
+          [
+            45,
+            45
+          ],
+          [
+            45,
+            45
+          ],
+          [
+            42,
+            42
+          ],
+          [
+            51,
+            51
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "9 关；grid 39..51，多阶段（kdkehgjrzq=0/1/2）。",
+        "camera_at_reset": [
+          39,
+          39
+        ],
+        "level_data_keys": [
+          "StepCounter"
+        ]
+      },
+      "partial_observability": {
+        "has_hidden_state_override": false,
+        "hidden_state_evidence_lines": [],
+        "step_counter_evidence_lines": [
+          935,
+          939,
+          943,
+          944,
+          945,
+          949
+        ],
+        "description": "步数上限倒数（ksulgrfyqx.current_steps，无 _get_hidden_state 覆写）。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 8,
+        "produces_multiframes_observed": true,
+        "produces_multiframes_expected_from_source": true,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "有：分阶段动画（kdkehgjrzq 状态机）。"
+      },
+      "probe": {
+        "sequence_len": 200,
+        "click_points_used": [
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "55e197db30285318",
+        "hash_run2": "55e197db30285318",
+        "final_state": "GAME_OVER"
+      },
+      "static": {
+        "used_game_actions": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 1244,
+            "text": "self.lose()"
+          },
+          {
+            "line": 1249,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": []
+      }
+    },
+    "vc33-5430563c": {
+      "game_id": "vc33-5430563c",
+      "base_id": "vc33",
+      "hash": "5430563c",
+      "title": "VC33",
+      "tags": [
+        "click"
+      ],
+      "baseline_actions": [
+        7,
+        18,
+        44,
+        61,
+        131,
+        34,
+        152
+      ],
+      "win_levels": 7,
+      "available_actions": [
+        6
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "无",
+      "action6": {
+        "used": true,
+        "keys": [
+          "x",
+          "y"
+        ],
+        "coord_space": "display",
+        "uses_arcengine_display_to_grid": true,
+        "evidence_lines": {
+          "key_access": [
+            {
+              "line": 2087,
+              "text": "wmatnlmsbs = self.action.data.get(\"x\", 0)"
+            },
+            {
+              "line": 2088,
+              "text": "iecizdiqxl = self.action.data.get(\"y\", 0)"
+            }
+          ],
+          "display_to_grid": [
+            {
+              "line": 2089,
+              "text": "rgadpfgsms = self.camera.display_to_grid(wmatnlmsbs, iecizdiqxl)"
+            }
+          ],
+          "action6_branch": [
+            {
+              "line": 2085,
+              "text": "elif self.action.id == GameAction.ACTION6:"
+            }
+          ]
+        }
+      },
+      "win_condition": {
+        "category": "click_gravity_push_fill",
+        "summary": "重力下点击方块使其滑动/合并以填补缺口；ielczunthe 判定 next_level；步数耗尽 lose。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 2104,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": []
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 7,
+        "grid_sizes": [
+          [
+            32,
+            32
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            52,
+            52
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            48,
+            48
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "7 关；重力向量 [2,0]/[-3,0]/[0,2]/[0,3]/[3,0]/[0,-2] 与尺寸 32..64 变化。",
+        "camera_at_reset": [
+          32,
+          32
+        ],
+        "level_data_keys": [
+          "Gravity",
+          "StepCounter"
+        ]
+      },
+      "partial_observability": {
+        "has_hidden_state_override": true,
+        "hidden_state_evidence_lines": [
+          1822
+        ],
+        "step_counter_evidence_lines": [
+          1776,
+          1780,
+          1784,
+          1785,
+          1786,
+          1790
+        ],
+        "description": "步数上限 StepCounter（_get_hidden_state 暴露 current_steps）。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 1,
+        "produces_multiframes_observed": false,
+        "produces_multiframes_expected_from_source": true,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "有：方块滑动动画（bnnqyrupir/wqemqapjce）。"
+      },
+      "probe": {
+        "sequence_len": 176,
+        "click_points_used": [
+          [
+            60,
+            24
+          ],
+          [
+            60,
+            32
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "0691da3fc5c6736b",
+        "hash_run2": "0691da3fc5c6736b",
+        "final_state": "GAME_OVER"
+      },
+      "static": {
+        "used_game_actions": [
+          6
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 2106,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": [
+          "x",
+          "y"
+        ]
+      }
+    },
+    "wa30-ee6fef47": {
+      "game_id": "wa30-ee6fef47",
+      "base_id": "wa30",
+      "hash": "ee6fef47",
+      "title": "WA30",
+      "tags": [
+        "keyboard"
+      ],
+      "baseline_actions": [
+        71,
+        119,
+        183,
+        98,
+        368,
+        68,
+        79,
+        442,
+        415
+      ],
+      "win_levels": 9,
+      "available_actions": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "per_level_action_set": "常量：全关卡均为 available_actions（脚本确认全库无 `_available_actions =` 再赋值）",
+      "valid_action_variation": "无",
+      "action6": {
+        "used": false,
+        "keys": [],
+        "coord_space": "n/a",
+        "uses_arcengine_display_to_grid": false,
+        "evidence_lines": {
+          "key_access": [],
+          "display_to_grid": [],
+          "action6_branch": []
+        }
+      },
+      "win_condition": {
+        "category": "move_interact",
+        "summary": "方向键移动、5 交互（推箱/收集/开门）；ymzfopzgbq 判定 next_level；步数耗尽 lose。",
+        "evidence_lines": {
+          "next_level": [
+            {
+              "line": 1234,
+              "text": "self.next_level()"
+            }
+          ],
+          "win_call": []
+        },
+        "certainty": "source_inferred"
+      },
+      "level_structure": {
+        "win_levels": 9,
+        "grid_sizes": [
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ],
+          [
+            64,
+            64
+          ]
+        ],
+        "same_mechanism_across_levels": true,
+        "varying_params": "9 关；grid 64x64；StepCounter 70..200 变化。",
+        "camera_at_reset": [
+          64,
+          64
+        ],
+        "level_data_keys": [
+          "StepCounter"
+        ]
+      },
+      "partial_observability": {
+        "has_hidden_state_override": true,
+        "hidden_state_evidence_lines": [
+          877
+        ],
+        "step_counter_evidence_lines": [
+          756,
+          760,
+          764,
+          765,
+          766,
+          770
+        ],
+        "description": "步数上限倒数（kuncbnslnm.current_steps，_get_hidden_state 暴露）。"
+      },
+      "multiframe": {
+        "observed_max_frames_per_action": 1,
+        "produces_multiframes_observed": false,
+        "produces_multiframes_expected_from_source": false,
+        "frames_are": "interaction_results（动画在动作内推进，期间输入被占用，非独立过场）",
+        "note": "有：交互动画。"
+      },
+      "probe": {
+        "sequence_len": 200,
+        "click_points_used": [
+          [
+            3,
+            3
+          ],
+          [
+            32,
+            32
+          ],
+          [
+            60,
+            60
+          ],
+          [
+            16,
+            48
+          ],
+          [
+            48,
+            16
+          ]
+        ]
+      },
+      "determinism": {
+        "verified": true,
+        "runs": 2,
+        "match": true,
+        "hash_run1": "9cc8a93f38bb3dc6",
+        "hash_run2": "9cc8a93f38bb3dc6",
+        "final_state": "GAME_OVER"
+      },
+      "static": {
+        "used_game_actions": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "lose_evidence_lines": [
+          {
+            "line": 1236,
+            "text": "self.lose()"
+          }
+        ],
+        "action6_key_values_found": []
+      }
+    }
+  }
+}

@@ -1,0 +1,63 @@
+TEMPLATE_PROVENANCE
+==================
+template: gold26/notebook-base (arc3-base-dfranzen.ipynb)
+arm:      AB - arm B's disclosure content + arm A's rate trigger
+base_sha256: db7d47edd1f657abf933856b4a3224256e22fecdaff157124d9c71f9153acafb
+notebook_sha256: 576036180cbb43e19ba001bf4586d2d70e2e0f1c803bd2545866e8b0e5524b64
+
+THE EXPERIMENTAL CONTROL
+------------------------
+Arm AB keeps arm B's disclosure templates byte for byte and changes
+only the gate. Asserted by make_arm_ab_notebook.py against
+arm-b.patch: 'Recorded fatal continuations from a board with this
+interior', 'A recorded continuation is fatal from a board with this
+interior' and 'Outcomes on this level from here: a continuation that
+ends ' must all appear in both patches. If a template moved, the
+comparison against arm B does not isolate the trigger.
+
+WHY THIS ARM
+------------
+Arm B (kernel arm-b-recovery, 2026-10-05) measured a treatment effect
+of -20.27 on the 7 games it injected into and +15.83 on the 18 games
+it never touched. The two worst regressions were the two most heavily
+injected: tu93 59 renders -> -47.22, sc25 14 renders -> -60.55.
+Fatality is not a stuck signal - tu93 died ten times while completing
+seven of nine levels. The gate must answer 'is this game failing NOW',
+which is arm A's rate form:
+
+    slip = ((N - lc) / max(lc, 1)) * (elapsed / max(time_left, 1.0))
+
+Arm E's stock work_frac/time_frac is bounded by 1/time_frac and is
+silent until 67% of the budget is gone.
+
+FROZEN CONSTANTS (not env-tunable, mirrored in preregister_arm_ab.py)
+----------------------------------------------------------------------
+    _ARM_AB_SLIP_T1 = 1.5     B-1 visibility
+    _ARM_AB_SLIP_T2 = 3.0     B-2 visibility
+    _ARM_AB_SLIP_CAP = 50.0   bound the divergence as time_left -> 0
+    _ARM_AB_MIN_SECONDS_LEFT = 60.0
+    _B_FATAL_ROUTE_MAX_SUFFIXES = 3    arm B's, unchanged
+    _B_FATAL_ROUTE_MAX_CHARS = 1200    arm B's, unchanged
+
+Master flag ARC3_ARM_AB only. Arm AB has NO sub-flags.
+ARC3_DEATH_LEDGER and ARC3_DEATH_REPEAT_GUARD are NOT set here
+(REPEAT_GUARD blocks actions - the arm-T failure shape).
+
+Everything else is byte-identical to arm C: the `bm` customization
+cell (including the whole `if TRUE_SUBMISSION:` competition branch),
+the demo budget formula round(532*60*25/110) == 7255, n_passes=1, the
+serving stack, the model sources, the startup guard.
+
+Machine    : machine_shape = NvidiaRtxPro6000 (RULE 4 - verify the
+             GRANTED GPU from the kernel log launcher line after every
+             upload and record it in GPU_ATTESTATION.md)
+Internet   : enable_internet = false (no internet at eval time)
+Pre-reg    : preregister_arm_ab.py (MECHANISM -> GUARD -> SCORE),
+             frozen BEFORE any arm-AB run exists; C3 is a HARD bar
+             (zero disclosure on a control winner) and retrodiction
+             must REJECT arm B on arm B's own data
+Patch test : test_arm_ab.py + test_arm_invariants.py
+Pre-reg test: test_preregister_arm_ab.py
+
+Cells changed from base: exactly one (the setup cell), and only in the
+apply block and the env block. Asserted by the builder.

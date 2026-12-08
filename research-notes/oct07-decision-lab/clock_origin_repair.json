@@ -1,0 +1,20 @@
+[
+  {
+    "path": "E:\\Kaggle\\gold26\\notebook-fable\\arc3-fable.ipynb",
+    "before_sha256": "2fd3947092c5dca8674d8e1d10f02516274fc6adfa0068ab9ddd575ec5070094",
+    "after_sha256": "c4b24548ac5ad88c23ad6056007af00f8db089be7232d7f92fc12e14f1f2c979",
+    "origin": "first executable cell before patch writes, mount wait and git apply",
+    "later_setup_does_not_reset_epoch": true,
+    "uploaded": false,
+    "platform_pre_cell_overhead_measured": false
+  },
+  {
+    "path": "E:\\Kaggle\\gold26\\notebook-a-schedule\\arc3-a-schedule.ipynb",
+    "before_sha256": "5d6d03a65810c4a0a391e5477e698798e11adab106052069dde295c9df44d5cc",
+    "after_sha256": "f85103dc4800f084e0ee64c8c92e376f24c5923c8fc60c98d2f9634fbc103454",
+    "origin": "first executable cell before patch writes, mount wait and git apply",
+    "later_setup_does_not_reset_epoch": true,
+    "uploaded": false,
+    "platform_pre_cell_overhead_measured": false
+  }
+]

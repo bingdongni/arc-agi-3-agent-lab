@@ -1,0 +1,7 @@
+template      : gold26/notebook-temp10 (arc3-temp10.ipynb)
+base_sha256   : e46171676fd2370241a84d091b306ba15bcd073da0b09737b7591bf8aef12e23
+notebook_sha256: 22de2d3aaeb6bdf9b8f9a79b0b9b949abde430325d633edd59be91e96b6ddc32
+single variable: presence_penalty 1.5 via LOCAL_ANALYZER_PRESENCE_PENALTY
+  (one inserted treatment cell; openai_compat.py vllm-branch patch is
+  env-gated - dormant until the var is set; anchor fail-loud)
+inherited     : temp 1.0 from the temp10 template

@@ -1,0 +1,3 @@
+# Preserve the exact bytes bound by source/notebook/test SHA256 manifests.
+# Automatic checkout line-ending conversion would invalidate sealed releases.
+* -text

@@ -1,0 +1,40 @@
+template_owner: dfranzen
+template_kernel: dfranzen/arc-agi-3-milestone-2-solution
+template_version_id: 354090904
+template_source: https://www.kaggle.com/code/dfranzen/arc-agi-3-milestone-2-solution?scriptVersionId=354090904
+template_github: https://github.com/da-fr/arc-agi-3-solution
+template_license: competition Milestone-2 open release (public write-up + public notebook + public GitHub)
+notebook_sha256: 22129382ffe7420f1bfc12152554c001f411400f06a232aee8150a9e1f3e849f
+adopted_utc: 2026-10-03
+modifications: |
+  Single experimental variable only, relative to notebook-base (sha
+  db7d47edd1f657abf933856b4a3224256e22fecdaff157124d9c71f9153acafb):
+    setup_env: 'ARC3_MEMORY_SECTIONS': 'off'  ->  'ARC3_MEMORY_SECTIONS': 'full'
+  Exactly one raw substitution in the single-line JSON; size delta +1 byte.
+  No patch cell touched, no other flag touched, no working-state patch.
+
+  The shared demo-measurement fix documented in
+  notebook-base/TEMPLATE_PROVENANCE.txt and MEASUREMENT_PROTOCOL.md section 7.2
+  is applied identically here, so ARC3_MEMORY_SECTIONS remains the only difference
+  between C and G.
+
+  Verified byte-level (test_arm_invariants.py, pure CPU):
+    * cell 16 is byte-identical to arm C's cell 16
+    * the cell-4 startup guard is byte-identical to arm C's
+    * the if TRUE_SUBMISSION: branch is byte-identical to the pre-fix notebook
+    * ARC3_WORKING_STATE is absent (this arm must not carry the treatment)
+role: compliance control arm G - reproduces Daniel's "structured memory is worse" negative result
+control: bingdongni/arc3-base-dfranzen
+protocol: MEASUREMENT_PROTOCOL.md section 3.3 - if G > C the measurement pipeline is broken
+value_semantics_verified: |
+  'full' is the correct compliance value, verified against the patched source
+  (pc5/.../tool_agent.py):
+    _memory_sections_disabled()  -> True only for the exact string "off"
+    _memory_section_labels()     -> special-cases only "slim" and "medium";
+                                    every other value (including "full") returns
+                                    None, which means "all sections advertised
+                                    and carried".
+  So C(off) = mechanic fully removed, G(full) = mechanic fully present with every
+  label. The comparison isolates exactly the structured-memory mechanic.
+prior_sha256: 0ab6649c17b6faa112fa8ea89f7553d9d59e73af60e4943da6424d7882c97924
+prior_note: pre-fix notebook; never run. Superseded together with the base arm.

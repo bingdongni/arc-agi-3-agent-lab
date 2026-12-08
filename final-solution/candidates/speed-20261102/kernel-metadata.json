@@ -1,0 +1,28 @@
+{
+ "code_file": "arc3-final-20261030.ipynb",
+ "competition_sources": [
+  "arc-prize-2026-arc-agi-3"
+ ],
+ "dataset_sources": [
+  "dfranzen/pennyroyal-v253",
+  "dfranzen/taaf-kaggle-source-bundle-copy"
+ ],
+ "docker_image": "gcr.io/kaggle-private-byod/python@sha256:57e612b484cf3df5026ee4dcc3cb176974b22b2bc0937fb1e16132a8be4cb13c",
+ "enable_gpu": true,
+ "enable_internet": false,
+ "enable_tpu": false,
+ "id": "bingdongni/arc3-speed-final-20261102",
+ "is_private": true,
+ "kernel_sources": [],
+ "kernel_type": "notebook",
+ "keywords": [
+  "gpu"
+ ],
+ "language": "python",
+ "machine_shape": "NvidiaRtxPro6000",
+ "model_sources": [
+  "dfranzen/albucino-qwen3-8-flash-next-drafter/Transformers/default/1",
+  "dfranzen/intel-qwen3.8-flash-next-w4a16-autoround/Transformers/default/1"
+ ],
+ "title": "arc3-speed-final-20261102"
+}

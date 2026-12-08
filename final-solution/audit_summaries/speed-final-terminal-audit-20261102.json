@@ -1,0 +1,102 @@
+{
+  "kind": "official_formal_submission_terminal_audit",
+  "recorded_at_utc": "2026-11-02T20:29:14.845003+00:00",
+  "submission_id": 57906422,
+  "reference": "bingdongni/arc3-speed-final-20261102/1",
+  "kernelId": 142270015,
+  "scriptVersionId": 364841078,
+  "first_terminal_observation": {
+    "checked_at_utc": "2026-11-02T20:25:36.518608+00:00",
+    "submission_id": 57906422,
+    "reference": "bingdongni/arc3-speed-final-20261102/1",
+    "status": "COMPLETE",
+    "public_score": "28.12",
+    "api_record": {
+      "ref": 57906422,
+      "totalBytes": 3865,
+      "date": "2026-11-02T11:17:46.877Z",
+      "description": "ARC3 verified offline release 396a899bd4f4 version 1: bounded observed evidence and checked scoring execution",
+      "fileName": "submission.parquet",
+      "publicScore": "28.12",
+      "status": "COMPLETE",
+      "submittedBy": "bingdongni",
+      "submittedByRef": "bingdongni",
+      "teamName": "Ni123456&",
+      "url": "/code/bingdongni/arc3-speed-final-20261102?scriptVersionId=364841078"
+    },
+    "request_at_utc": "2026-11-02T11:17:43.721660+00:00",
+    "competition_submission_requested": true,
+    "accepted_claim_id": "1174d50f0b374501b4ad214d01e3d989"
+  },
+  "last_observed_pending_at_utc": "2026-11-02T20:15:46.878280+00:00",
+  "independent_official_api_confirmation_at_utc": "2026-11-02T20:26:14.720150+00:00",
+  "official_comparison_records_observed_at_confirmation": [
+    {
+      "submission_id": 57906422,
+      "status": "COMPLETE",
+      "public_score": "28.12",
+      "reference": "bingdongni/arc3-speed-final-20261102/1",
+      "scriptVersionId": 364841078,
+      "totalBytes": 3865
+    },
+    {
+      "submission_id": 57854828,
+      "status": "COMPLETE",
+      "public_score": "27.20",
+      "reference": "bingdongni/arc3-recovery-20261031/1",
+      "scriptVersionId": 364382954,
+      "totalBytes": 3782
+    },
+    {
+      "submission_id": 56886523,
+      "status": "COMPLETE",
+      "public_score": "26.66",
+      "reference": "bingdongni/arc3-e-slip/1",
+      "scriptVersionId": 355350342,
+      "totalBytes": 3889
+    }
+  ],
+  "confirmation_source": "Official Kaggle API competition_submissions(arc-prize-2026-arc-agi-3, page_size=20), each record matched by exact ref; the confirmation records above transcribe the observed API fields.",
+  "public_score_differences": {
+    "versus_27_20": "0.92",
+    "versus_26_66": "1.46"
+  },
+  "official_accepted_date_utc": "2026-11-02T11:17:46.877Z",
+  "formal_request_at_utc": "2026-11-02T11:17:43.721660+00:00",
+  "formal_request_target_met": true,
+  "exact_scoring_start_or_completion_timestamp_available": false,
+  "final_selection_verification": {
+    "path": "D:\\Kaggle\\arc3-final-speed-20261102\\reports\\speed-final-selection-audit-20261102.json",
+    "sha256": "3b2258f33138d288e9ce94d056c7cfd997b59a1f4d39b3d86a62ed52dd5310fd",
+    "manual_selection_count": 0,
+    "maximum": 2,
+    "displayed_automatic_candidates": [
+      57906422,
+      57854828
+    ],
+    "selection_changed": false
+  },
+  "protected_evidence_sha256": {
+    "D:\\Kaggle\\arc3-final-20261030\\reports\\submission-claims.sqlite": "6aa24f3cfa976ff198da33590b870e588e6de5044eb6864bb16ee7c90257748e",
+    "D:\\Kaggle\\arc3-final-20261030\\dist\\publication-receipt.json": "26ee05c0dbf4c73582fb00cf0ff96be4e601afd1b494aa7885f90dfa5a0dd21d",
+    "D:\\Kaggle\\arc3-final-20261030\\candidates\\recovery-20261031\\publication-receipt.json": "943b4b42da32e0c207550b95bb041249fde9c4cb81274de80785840f70e42a27",
+    "D:\\Kaggle\\arc3-final-20261030\\candidates\\recovery-20261031\\startup-qualification.json": "528e88c8139f568e7e4047dfcf0933d50bcbbe4062cf6cae35b594a637e2f867",
+    "D:\\Kaggle\\arc3-final-speed-20261102\\reports\\speed-final-user-approval-20261102.json": "b2f14c0ad287a767cb2de0f52361b1714189d292da261f420f6d21ea432971f2",
+    "D:\\Kaggle\\arc3-final-speed-20261102\\reports\\speed-production-original-push-receipt-20261102.json": "ddd9593d52dbed7a97d6ab186a2ffbbaec0ef3ea6db09fcfffe9bebda5ef3ec1",
+    "D:\\Kaggle\\arc3-final-speed-20261102\\candidates\\speed-20261102\\arc3-final-20261030.ipynb": "396a899bd4f41deb5d9200c118b40d6f8d4f304b8c5fe54acf2173d9dca234b8",
+    "D:\\Kaggle\\arc3-final-speed-20261102\\candidates\\speed-20261102\\startup-qualification.json": "7628e7daf2f02e2289c650050ab5f533b71c0048cc698bc9933b63d13f063bda",
+    "D:\\Kaggle\\arc3-final-speed-20261102\\candidates\\speed-20261102\\publication-receipt.json": "9da4869727c8d45f90eb98e38800984955618ed1d1c43342de1f038e4fc2475c"
+  },
+  "protected_expected_hashes_verified_before_recording": true,
+  "accepted_receipt_state": "submitted",
+  "formal_request_count_total": 1,
+  "further_submission_push_qualification_approval_candidate_change_or_gpu_launch_performed": false,
+  "large_artifacts_or_parquet_downloaded": false,
+  "limits": [
+    "28.12 is the real official public score for exact formal submission 57906422, not an ordinary Notebook COMMIT placeholder.",
+    "One formal score does not establish private leaderboard generalization, an end-to-end speed multiplier, a bug-free solver or a known cause of prior results.",
+    "The diagnostic startup limitations and earlier raw FAIL evidence remain unchanged. No evaluation setting or nine-hour runtime was shortened.",
+    "No exact formal scoring-start or completion time is exposed by these observations. The official date is the acceptance date."
+  ],
+  "monitor_action_after_terminal_and_selection_verification": "Delete arc3-2 using automation_update; retain deletion tool receipt separately."
+}

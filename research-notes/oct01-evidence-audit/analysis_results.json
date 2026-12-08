@@ -1,0 +1,1872 @@
+{
+  "generated_at_utc": "2026-10-01T16:01:22.957333+00:00",
+  "history": [
+    {
+      "competition": "arc-prize-2024",
+      "public_team_count": 1427,
+      "unranked_csv_rows_excluded": 1,
+      "private_rows_available": 200,
+      "excluded": true,
+      "exclusion_reasons": [
+        "public and private API rows identical; archive ambiguity not resolved"
+      ]
+    },
+    {
+      "competition": "ashrae-energy-prediction",
+      "public_team_count": 3591,
+      "unranked_csv_rows_excluded": 1,
+      "private_rows_available": 200,
+      "excluded": false,
+      "exclusion_reasons": [],
+      "top20_retention": {
+        "k": 20,
+        "retained": 4,
+        "retained_fraction": 0.2,
+        "public_boundary_tie": true,
+        "private_boundary_tie": true
+      },
+      "top100_retention": {
+        "k": 100,
+        "retained": 58,
+        "retained_fraction": 0.58,
+        "public_boundary_tie": true,
+        "private_boundary_tie": true
+      },
+      "gold_formula_proxy_retention": {
+        "k": 17,
+        "retained": 4,
+        "retained_fraction": 0.23529411764705882,
+        "public_boundary_tie": false,
+        "private_boundary_tie": true
+      },
+      "private_winner_public_rank": 14,
+      "private_top20_public_ranks": [
+        14,
+        12,
+        48,
+        44,
+        23,
+        70,
+        325,
+        59,
+        53,
+        28,
+        128,
+        362,
+        7,
+        67,
+        4,
+        52,
+        29,
+        87,
+        43,
+        42
+      ],
+      "scope": "Exact top-k set overlap at retrieved cutoffs; no full-board rank correlation or population prevalence."
+    },
+    {
+      "competition": "home-credit-default-risk",
+      "public_team_count": 7176,
+      "unranked_csv_rows_excluded": 4,
+      "private_rows_available": 200,
+      "excluded": false,
+      "exclusion_reasons": [],
+      "top20_retention": {
+        "k": 20,
+        "retained": 13,
+        "retained_fraction": 0.65,
+        "public_boundary_tie": false,
+        "private_boundary_tie": false
+      },
+      "top100_retention": {
+        "k": 100,
+        "retained": 56,
+        "retained_fraction": 0.56,
+        "public_boundary_tie": true,
+        "private_boundary_tie": false
+      },
+      "gold_formula_proxy_retention": {
+        "k": 24,
+        "retained": 15,
+        "retained_fraction": 0.625,
+        "public_boundary_tie": false,
+        "private_boundary_tie": false
+      },
+      "private_winner_public_rank": 11,
+      "private_top20_public_ranks": [
+        11,
+        2,
+        4,
+        10,
+        1,
+        14,
+        17,
+        6,
+        51,
+        29,
+        3,
+        8,
+        23,
+        79,
+        15,
+        93,
+        19,
+        20,
+        40,
+        38
+      ],
+      "scope": "Exact top-k set overlap at retrieved cutoffs; no full-board rank correlation or population prevalence."
+    },
+    {
+      "competition": "optiver-trading-at-the-close",
+      "public_team_count": 3225,
+      "unranked_csv_rows_excluded": 0,
+      "private_rows_available": 200,
+      "excluded": true,
+      "exclusion_reasons": [
+        "public scores are constant; ordering cannot measure shake-up"
+      ]
+    },
+    {
+      "competition": "santander-customer-transaction-prediction",
+      "public_team_count": 8751,
+      "unranked_csv_rows_excluded": 1,
+      "private_rows_available": 200,
+      "excluded": false,
+      "exclusion_reasons": [],
+      "top20_retention": {
+        "k": 20,
+        "retained": 18,
+        "retained_fraction": 0.9,
+        "public_boundary_tie": false,
+        "private_boundary_tie": false
+      },
+      "top100_retention": {
+        "k": 100,
+        "retained": 98,
+        "retained_fraction": 0.98,
+        "public_boundary_tie": false,
+        "private_boundary_tie": false
+      },
+      "gold_formula_proxy_retention": {
+        "k": 27,
+        "retained": 24,
+        "retained_fraction": 0.8888888888888888,
+        "public_boundary_tie": false,
+        "private_boundary_tie": false
+      },
+      "private_winner_public_rank": 1,
+      "private_top20_public_ranks": [
+        1,
+        2,
+        3,
+        6,
+        4,
+        7,
+        5,
+        8,
+        14,
+        11,
+        9,
+        12,
+        17,
+        16,
+        10,
+        18,
+        13,
+        24,
+        15,
+        29
+      ],
+      "scope": "Exact top-k set overlap at retrieved cutoffs; no full-board rank correlation or population prevalence."
+    },
+    {
+      "competition": "siim-isic-melanoma-classification",
+      "public_team_count": 3308,
+      "unranked_csv_rows_excluded": 0,
+      "private_rows_available": 200,
+      "excluded": false,
+      "exclusion_reasons": [],
+      "top20_retention": {
+        "k": 20,
+        "retained": 0,
+        "retained_fraction": 0.0,
+        "public_boundary_tie": true,
+        "private_boundary_tie": true
+      },
+      "top100_retention": {
+        "k": 100,
+        "retained": 18,
+        "retained_fraction": 0.18,
+        "public_boundary_tie": true,
+        "private_boundary_tie": true
+      },
+      "gold_formula_proxy_retention": {
+        "k": 16,
+        "retained": 0,
+        "retained_fraction": 0.0,
+        "public_boundary_tie": false,
+        "private_boundary_tie": true
+      },
+      "private_winner_public_rank": 881,
+      "private_top20_public_ranks": [
+        881,
+        57,
+        265,
+        214,
+        728,
+        161,
+        509,
+        226,
+        252,
+        273,
+        32,
+        409,
+        463,
+        447,
+        434,
+        58,
+        475,
+        573,
+        451,
+        767
+      ],
+      "scope": "Exact top-k set overlap at retrieved cutoffs; no full-board rank correlation or population prevalence."
+    }
+  ],
+  "runs": [
+    {
+      "label": "taaf-arc3-c-conc25",
+      "source_path": "E:\\Kaggle\\arc3-gold\\runs\\taaf-arc3-c-conc25\\kaggle_output\\benchmark.json",
+      "source_sha256": "ba16c4946749d0574da4be601917825810a28ddae7aedadaca077f69f231ec3e",
+      "games": 25,
+      "states": {
+        "cancelled": 25
+      },
+      "score_mismatches": [],
+      "mean_score": 2.380666346232521,
+      "completion_ceiling_mean": 2.9362193362193363,
+      "efficiency_gap_below_completion_ceiling": 0.5555529899868152,
+      "zero_score_games": 9,
+      "fully_completed_games": 0,
+      "levels_completed": 19,
+      "total_levels": 183,
+      "top5_score_share": 0.6800817013311473,
+      "outer_elapsed_seconds": 7357.010671,
+      "recorded_generated_tokens": 2279347,
+      "zero_score_token_fraction": 0.34491852271725193,
+      "limitations": [
+        "Different configurations and time budgets; not independent repetitions of one policy.",
+        "Cancellation metadata cannot by itself distinguish an error from budget expiry.",
+        "Token totals may omit no-action reasoning; waiting times are not GPU compute times.",
+        "Zero-score token fractions are hindsight descriptions, not an early stopping predictor.",
+        "Public demonstration-set outcomes do not identify hidden-set performance."
+      ],
+      "per_game": [
+        {
+          "game_id": "tn36-ef4dde99",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 7,
+          "actions": 32,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 99297,
+          "history_records": 32,
+          "elapsed_game_seconds": 7356.754930377
+        },
+        {
+          "game_id": "lf52-271a04aa",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 10,
+          "actions": 52,
+          "score": 1.8181818181818181,
+          "completion_ceiling": 1.8181818181818181,
+          "recorded_generated_tokens": 76812,
+          "history_records": 52,
+          "elapsed_game_seconds": 7356.493026294
+        },
+        {
+          "game_id": "cn04-2fe56bfb",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 6,
+          "actions": 40,
+          "score": 4.761904761904762,
+          "completion_ceiling": 4.761904761904762,
+          "recorded_generated_tokens": 101122,
+          "history_records": 40,
+          "elapsed_game_seconds": 7356.420396566001
+        },
+        {
+          "game_id": "bp35-0a0ad940",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 9,
+          "actions": 51,
+          "score": 0.6125,
+          "completion_ceiling": 2.2222222222222223,
+          "recorded_generated_tokens": 67961,
+          "history_records": 51,
+          "elapsed_game_seconds": 7356.442983432999
+        },
+        {
+          "game_id": "wa30-ee6fef47",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 9,
+          "actions": 88,
+          "score": 2.2222222222222223,
+          "completion_ceiling": 2.2222222222222223,
+          "recorded_generated_tokens": 84228,
+          "history_records": 88,
+          "elapsed_game_seconds": 7356.585671093
+        },
+        {
+          "game_id": "lp85-305b61c3",
+          "state": "cancelled",
+          "levels_completed": 2,
+          "total_levels": 8,
+          "actions": 45,
+          "score": 8.333333333333334,
+          "completion_ceiling": 8.333333333333334,
+          "recorded_generated_tokens": 107435,
+          "history_records": 45,
+          "elapsed_game_seconds": 7356.465786520001
+        },
+        {
+          "game_id": "r11l-495a7899",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 6,
+          "actions": 21,
+          "score": 4.761904761904762,
+          "completion_ceiling": 4.761904761904762,
+          "recorded_generated_tokens": 92997,
+          "history_records": 21,
+          "elapsed_game_seconds": 7356.327743962
+        },
+        {
+          "game_id": "tu93-0768757b",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 9,
+          "actions": 82,
+          "score": 0.163718820861678,
+          "completion_ceiling": 2.2222222222222223,
+          "recorded_generated_tokens": 104830,
+          "history_records": 82,
+          "elapsed_game_seconds": 7356.3380744159995
+        },
+        {
+          "game_id": "sp80-589a99af",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 6,
+          "actions": 30,
+          "score": 4.761904761904762,
+          "completion_ceiling": 4.761904761904762,
+          "recorded_generated_tokens": 99220,
+          "history_records": 30,
+          "elapsed_game_seconds": 7356.20620263
+        },
+        {
+          "game_id": "m0r0-492f87ba",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 6,
+          "actions": 84,
+          "score": 0.6867031382333418,
+          "completion_ceiling": 4.761904761904762,
+          "recorded_generated_tokens": 100265,
+          "history_records": 84,
+          "elapsed_game_seconds": 7356.241049706
+        },
+        {
+          "game_id": "vc33-5430563c",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 7,
+          "actions": 21,
+          "score": 1.4462809917355373,
+          "completion_ceiling": 3.5714285714285716,
+          "recorded_generated_tokens": 64341,
+          "history_records": 21,
+          "elapsed_game_seconds": 7356.271891566001
+        },
+        {
+          "game_id": "ar25-0c556536",
+          "state": "cancelled",
+          "levels_completed": 2,
+          "total_levels": 8,
+          "actions": 96,
+          "score": 8.333333333333334,
+          "completion_ceiling": 8.333333333333334,
+          "recorded_generated_tokens": 92464,
+          "history_records": 96,
+          "elapsed_game_seconds": 7356.32430567
+        },
+        {
+          "game_id": "ka59-38d34dbb",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 7,
+          "actions": 32,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 75253,
+          "history_records": 32,
+          "elapsed_game_seconds": 7356.145646229
+        },
+        {
+          "game_id": "sc25-635fd71a",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 6,
+          "actions": 18,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 82287,
+          "history_records": 18,
+          "elapsed_game_seconds": 7356.1270668100005
+        },
+        {
+          "game_id": "sk48-d8078629",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 8,
+          "actions": 9,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 48382,
+          "history_records": 9,
+          "elapsed_game_seconds": 7356.032610538001
+        },
+        {
+          "game_id": "dc22-fdcac232",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 6,
+          "actions": 20,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 104030,
+          "history_records": 20,
+          "elapsed_game_seconds": 7355.991975609
+        },
+        {
+          "game_id": "cd82-fb555c5d",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 6,
+          "actions": 19,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 107095,
+          "history_records": 19,
+          "elapsed_game_seconds": 7356.228790092
+        },
+        {
+          "game_id": "ft09-0d8bbf25",
+          "state": "cancelled",
+          "levels_completed": 2,
+          "total_levels": 6,
+          "actions": 46,
+          "score": 14.285714285714286,
+          "completion_ceiling": 14.285714285714286,
+          "recorded_generated_tokens": 105951,
+          "history_records": 46,
+          "elapsed_game_seconds": 7356.0027928029995
+        },
+        {
+          "game_id": "g50t-5849a774",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 7,
+          "actions": 73,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 103757,
+          "history_records": 73,
+          "elapsed_game_seconds": 7356.112516927999
+        },
+        {
+          "game_id": "ls20-9607627b",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 7,
+          "actions": 76,
+          "score": 3.5714285714285716,
+          "completion_ceiling": 3.5714285714285716,
+          "recorded_generated_tokens": 96651,
+          "history_records": 76,
+          "elapsed_game_seconds": 7356.049209305
+        },
+        {
+          "game_id": "re86-8af5384d",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 8,
+          "actions": 174,
+          "score": 0.5987811791383221,
+          "completion_ceiling": 2.7777777777777777,
+          "recorded_generated_tokens": 100292,
+          "history_records": 174,
+          "elapsed_game_seconds": 7356.14778116
+        },
+        {
+          "game_id": "s5i5-18d95033",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 8,
+          "actions": 66,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 75865,
+          "history_records": 66,
+          "elapsed_game_seconds": 7355.925084369
+        },
+        {
+          "game_id": "sb26-7fbdac44",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 8,
+          "actions": 133,
+          "score": 0.9365244536940688,
+          "completion_ceiling": 2.7777777777777777,
+          "recorded_generated_tokens": 91988,
+          "history_records": 133,
+          "elapsed_game_seconds": 7356.185023657
+        },
+        {
+          "game_id": "su15-1944f8ab",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 9,
+          "actions": 70,
+          "score": 2.2222222222222223,
+          "completion_ceiling": 2.2222222222222223,
+          "recorded_generated_tokens": 106601,
+          "history_records": 70,
+          "elapsed_game_seconds": 7355.99766495
+        },
+        {
+          "game_id": "tr87-cd924810",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 6,
+          "actions": 78,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 90223,
+          "history_records": 78,
+          "elapsed_game_seconds": 7355.961948156
+        }
+      ]
+    },
+    {
+      "label": "taaf-arc3-e-full",
+      "source_path": "E:\\Kaggle\\arc3-gold\\runs\\taaf-arc3-e-full\\kaggle_output\\benchmark.json",
+      "source_sha256": "0ec2db5d5b8768bd02cea1fd8caf3c46ec6bd30e8e99163d09a78f63d152a10b",
+      "games": 25,
+      "states": {
+        "cancelled": 25
+      },
+      "score_mismatches": [],
+      "mean_score": 5.259675599530068,
+      "completion_ceiling_mean": 6.184126984126984,
+      "efficiency_gap_below_completion_ceiling": 0.9244513845969164,
+      "zero_score_games": 11,
+      "fully_completed_games": 0,
+      "levels_completed": 26,
+      "total_levels": 183,
+      "top5_score_share": 0.7862767314605306,
+      "outer_elapsed_seconds": 29665.056285,
+      "recorded_generated_tokens": 7250478,
+      "zero_score_token_fraction": 0.4055529856100522,
+      "limitations": [
+        "Different configurations and time budgets; not independent repetitions of one policy.",
+        "Cancellation metadata cannot by itself distinguish an error from budget expiry.",
+        "Token totals may omit no-action reasoning; waiting times are not GPU compute times.",
+        "Zero-score token fractions are hindsight descriptions, not an early stopping predictor.",
+        "Public demonstration-set outcomes do not identify hidden-set performance."
+      ],
+      "per_game": [
+        {
+          "game_id": "tn36-ef4dde99",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 7,
+          "actions": 37,
+          "score": 3.5714285714285716,
+          "completion_ceiling": 3.5714285714285716,
+          "recorded_generated_tokens": 172995,
+          "history_records": 37,
+          "elapsed_game_seconds": 29664.547266727
+        },
+        {
+          "game_id": "lf52-271a04aa",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 10,
+          "actions": 292,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 381360,
+          "history_records": 292,
+          "elapsed_game_seconds": 29664.064705758
+        },
+        {
+          "game_id": "cn04-2fe56bfb",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 6,
+          "actions": 35,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 178997,
+          "history_records": 35,
+          "elapsed_game_seconds": 29663.656737990997
+        },
+        {
+          "game_id": "bp35-0a0ad940",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 9,
+          "actions": 33,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 180432,
+          "history_records": 33,
+          "elapsed_game_seconds": 29663.703359474
+        },
+        {
+          "game_id": "wa30-ee6fef47",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 9,
+          "actions": 254,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 353456,
+          "history_records": 254,
+          "elapsed_game_seconds": 29664.486479249
+        },
+        {
+          "game_id": "lp85-305b61c3",
+          "state": "cancelled",
+          "levels_completed": 4,
+          "total_levels": 8,
+          "actions": 168,
+          "score": 19.434782836375824,
+          "completion_ceiling": 27.77777777777778,
+          "recorded_generated_tokens": 348967,
+          "history_records": 168,
+          "elapsed_game_seconds": 29664.475042678998
+        },
+        {
+          "game_id": "r11l-495a7899",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 6,
+          "actions": 60,
+          "score": 4.761904761904762,
+          "completion_ceiling": 4.761904761904762,
+          "recorded_generated_tokens": 386108,
+          "history_records": 60,
+          "elapsed_game_seconds": 29663.706707395
+        },
+        {
+          "game_id": "tu93-0768757b",
+          "state": "cancelled",
+          "levels_completed": 2,
+          "total_levels": 9,
+          "actions": 53,
+          "score": 6.573278256202012,
+          "completion_ceiling": 6.666666666666667,
+          "recorded_generated_tokens": 236861,
+          "history_records": 53,
+          "elapsed_game_seconds": 29664.44802722
+        },
+        {
+          "game_id": "sp80-589a99af",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 6,
+          "actions": 28,
+          "score": 4.761904761904762,
+          "completion_ceiling": 4.761904761904762,
+          "recorded_generated_tokens": 317267,
+          "history_records": 28,
+          "elapsed_game_seconds": 29663.608754854
+        },
+        {
+          "game_id": "m0r0-492f87ba",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 6,
+          "actions": 51,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 371538,
+          "history_records": 51,
+          "elapsed_game_seconds": 29663.641788281002
+        },
+        {
+          "game_id": "vc33-5430563c",
+          "state": "cancelled",
+          "levels_completed": 3,
+          "total_levels": 7,
+          "actions": 59,
+          "score": 21.428571428571427,
+          "completion_ceiling": 21.428571428571427,
+          "recorded_generated_tokens": 235033,
+          "history_records": 59,
+          "elapsed_game_seconds": 29663.564560979
+        },
+        {
+          "game_id": "ar25-0c556536",
+          "state": "cancelled",
+          "levels_completed": 2,
+          "total_levels": 8,
+          "actions": 162,
+          "score": 8.333333333333334,
+          "completion_ceiling": 8.333333333333334,
+          "recorded_generated_tokens": 350830,
+          "history_records": 162,
+          "elapsed_game_seconds": 29664.419319121
+        },
+        {
+          "game_id": "ka59-38d34dbb",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 7,
+          "actions": 121,
+          "score": 2.422145328719723,
+          "completion_ceiling": 3.5714285714285716,
+          "recorded_generated_tokens": 386644,
+          "history_records": 121,
+          "elapsed_game_seconds": 29663.577703882
+        },
+        {
+          "game_id": "sc25-635fd71a",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 6,
+          "actions": 221,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 295801,
+          "history_records": 221,
+          "elapsed_game_seconds": 29663.617567709
+        },
+        {
+          "game_id": "sk48-d8078629",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 8,
+          "actions": 13,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 321884,
+          "history_records": 13,
+          "elapsed_game_seconds": 29663.429356199
+        },
+        {
+          "game_id": "dc22-fdcac232",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 6,
+          "actions": 576,
+          "score": 0.1300613616128057,
+          "completion_ceiling": 4.761904761904762,
+          "recorded_generated_tokens": 350861,
+          "history_records": 576,
+          "elapsed_game_seconds": 29664.272809759
+        },
+        {
+          "game_id": "cd82-fb555c5d",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 6,
+          "actions": 31,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 194503,
+          "history_records": 31,
+          "elapsed_game_seconds": 29663.540653893
+        },
+        {
+          "game_id": "ft09-0d8bbf25",
+          "state": "cancelled",
+          "levels_completed": 4,
+          "total_levels": 6,
+          "actions": 73,
+          "score": 47.61904761904762,
+          "completion_ceiling": 47.61904761904762,
+          "recorded_generated_tokens": 211725,
+          "history_records": 73,
+          "elapsed_game_seconds": 29664.274631102002
+        },
+        {
+          "game_id": "g50t-5849a774",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 7,
+          "actions": 40,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 366092,
+          "history_records": 40,
+          "elapsed_game_seconds": 29663.39447991
+        },
+        {
+          "game_id": "ls20-9607627b",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 7,
+          "actions": 299,
+          "score": 0.15098012303008373,
+          "completion_ceiling": 3.5714285714285716,
+          "recorded_generated_tokens": 382869,
+          "history_records": 299,
+          "elapsed_game_seconds": 29663.481001683
+        },
+        {
+          "game_id": "re86-8af5384d",
+          "state": "cancelled",
+          "levels_completed": 2,
+          "total_levels": 8,
+          "actions": 362,
+          "score": 6.515049717817791,
+          "completion_ceiling": 8.333333333333334,
+          "recorded_generated_tokens": 270649,
+          "history_records": 362,
+          "elapsed_game_seconds": 29663.563345532
+        },
+        {
+          "game_id": "s5i5-18d95033",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 8,
+          "actions": 39,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 145171,
+          "history_records": 39,
+          "elapsed_game_seconds": 29663.952209066
+        },
+        {
+          "game_id": "sb26-7fbdac44",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 8,
+          "actions": 329,
+          "score": 2.7777777777777777,
+          "completion_ceiling": 2.7777777777777777,
+          "recorded_generated_tokens": 382149,
+          "history_records": 329,
+          "elapsed_game_seconds": 29663.999308576
+        },
+        {
+          "game_id": "su15-1944f8ab",
+          "state": "cancelled",
+          "levels_completed": 2,
+          "total_levels": 9,
+          "actions": 183,
+          "score": 3.0116241105252093,
+          "completion_ceiling": 6.666666666666667,
+          "recorded_generated_tokens": 277067,
+          "history_records": 183,
+          "elapsed_game_seconds": 29663.302776875
+        },
+        {
+          "game_id": "tr87-cd924810",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 6,
+          "actions": 250,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 151219,
+          "history_records": 250,
+          "elapsed_game_seconds": 29663.443042271
+        }
+      ]
+    },
+    {
+      "label": "taaf-arc3-f-verify",
+      "source_path": "E:\\Kaggle\\arc3-gold\\runs\\taaf-arc3-f-verify\\kaggle_output\\benchmark.json",
+      "source_sha256": "c99d8af4e4f1fe53dd6751d430fa5a39ad22917a08aebe4eade884aba1307e1a",
+      "games": 25,
+      "states": {
+        "cancelled": 25
+      },
+      "score_mismatches": [],
+      "mean_score": 1.1904799665169397,
+      "completion_ceiling_mean": 1.3904761904761904,
+      "efficiency_gap_below_completion_ceiling": 0.19999622395925076,
+      "zero_score_games": 17,
+      "fully_completed_games": 0,
+      "levels_completed": 9,
+      "total_levels": 183,
+      "top5_score_share": 0.8799972087595319,
+      "outer_elapsed_seconds": 6339.288516,
+      "recorded_generated_tokens": 1433447,
+      "zero_score_token_fraction": 0.6423634776870021,
+      "limitations": [
+        "Different configurations and time budgets; not independent repetitions of one policy.",
+        "Cancellation metadata cannot by itself distinguish an error from budget expiry.",
+        "Token totals may omit no-action reasoning; waiting times are not GPU compute times.",
+        "Zero-score token fractions are hindsight descriptions, not an early stopping predictor.",
+        "Public demonstration-set outcomes do not identify hidden-set performance."
+      ],
+      "per_game": [
+        {
+          "game_id": "tn36-ef4dde99",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 7,
+          "actions": 15,
+          "score": 3.5714285714285716,
+          "completion_ceiling": 3.5714285714285716,
+          "recorded_generated_tokens": 66561,
+          "history_records": 15,
+          "elapsed_game_seconds": 6338.72138561
+        },
+        {
+          "game_id": "lf52-271a04aa",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 10,
+          "actions": 5,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 32733,
+          "history_records": 5,
+          "elapsed_game_seconds": 6338.595118777
+        },
+        {
+          "game_id": "cn04-2fe56bfb",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 6,
+          "actions": 21,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 55675,
+          "history_records": 21,
+          "elapsed_game_seconds": 6338.5986372570005
+        },
+        {
+          "game_id": "bp35-0a0ad940",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 9,
+          "actions": 9,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 37243,
+          "history_records": 9,
+          "elapsed_game_seconds": 6338.687397275
+        },
+        {
+          "game_id": "wa30-ee6fef47",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 9,
+          "actions": 31,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 56626,
+          "history_records": 31,
+          "elapsed_game_seconds": 6338.590231567
+        },
+        {
+          "game_id": "lp85-305b61c3",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 8,
+          "actions": 13,
+          "score": 2.7777777777777777,
+          "completion_ceiling": 2.7777777777777777,
+          "recorded_generated_tokens": 60710,
+          "history_records": 13,
+          "elapsed_game_seconds": 6338.60375925
+        },
+        {
+          "game_id": "r11l-495a7899",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 6,
+          "actions": 5,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 44911,
+          "history_records": 5,
+          "elapsed_game_seconds": 6338.556933762
+        },
+        {
+          "game_id": "tu93-0768757b",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 9,
+          "actions": 78,
+          "score": 0.15913950054001627,
+          "completion_ceiling": 2.2222222222222223,
+          "recorded_generated_tokens": 66042,
+          "history_records": 78,
+          "elapsed_game_seconds": 6338.6729127240005
+        },
+        {
+          "game_id": "sp80-589a99af",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 6,
+          "actions": 28,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 70966,
+          "history_records": 28,
+          "elapsed_game_seconds": 6338.601608691
+        },
+        {
+          "game_id": "m0r0-492f87ba",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 6,
+          "actions": 30,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 61000,
+          "history_records": 30,
+          "elapsed_game_seconds": 6338.460861044
+        },
+        {
+          "game_id": "vc33-5430563c",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 7,
+          "actions": 23,
+          "score": 0.8928571428571429,
+          "completion_ceiling": 3.5714285714285716,
+          "recorded_generated_tokens": 68196,
+          "history_records": 23,
+          "elapsed_game_seconds": 6338.6430150099995
+        },
+        {
+          "game_id": "ar25-0c556536",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 8,
+          "actions": 37,
+          "score": 2.7777777777777777,
+          "completion_ceiling": 2.7777777777777777,
+          "recorded_generated_tokens": 50334,
+          "history_records": 37,
+          "elapsed_game_seconds": 6338.574395077
+        },
+        {
+          "game_id": "ka59-38d34dbb",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 7,
+          "actions": 9,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 41695,
+          "history_records": 9,
+          "elapsed_game_seconds": 6338.512006646
+        },
+        {
+          "game_id": "sc25-635fd71a",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 6,
+          "actions": 51,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 69328,
+          "history_records": 51,
+          "elapsed_game_seconds": 6338.446985095
+        },
+        {
+          "game_id": "sk48-d8078629",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 8,
+          "actions": 13,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 68187,
+          "history_records": 13,
+          "elapsed_game_seconds": 6338.30795452
+        },
+        {
+          "game_id": "dc22-fdcac232",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 6,
+          "actions": 31,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 66473,
+          "history_records": 31,
+          "elapsed_game_seconds": 6338.348636478
+        },
+        {
+          "game_id": "cd82-fb555c5d",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 6,
+          "actions": 13,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 55982,
+          "history_records": 13,
+          "elapsed_game_seconds": 6338.239899218
+        },
+        {
+          "game_id": "ft09-0d8bbf25",
+          "state": "cancelled",
+          "levels_completed": 2,
+          "total_levels": 6,
+          "actions": 53,
+          "score": 14.285714285714286,
+          "completion_ceiling": 14.285714285714286,
+          "recorded_generated_tokens": 63742,
+          "history_records": 53,
+          "elapsed_game_seconds": 6338.296271509
+        },
+        {
+          "game_id": "g50t-5849a774",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 7,
+          "actions": 13,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 63947,
+          "history_records": 13,
+          "elapsed_game_seconds": 6338.154404782
+        },
+        {
+          "game_id": "ls20-9607627b",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 7,
+          "actions": 10,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 46404,
+          "history_records": 10,
+          "elapsed_game_seconds": 6338.172524037
+        },
+        {
+          "game_id": "re86-8af5384d",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 8,
+          "actions": 13,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 67532,
+          "history_records": 13,
+          "elapsed_game_seconds": 6338.190374201
+        },
+        {
+          "game_id": "s5i5-18d95033",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 8,
+          "actions": 38,
+          "score": 2.5195263290501386,
+          "completion_ceiling": 2.7777777777777777,
+          "recorded_generated_tokens": 69471,
+          "history_records": 38,
+          "elapsed_game_seconds": 6338.195431883
+        },
+        {
+          "game_id": "sb26-7fbdac44",
+          "state": "cancelled",
+          "levels_completed": 1,
+          "total_levels": 8,
+          "actions": 11,
+          "score": 2.7777777777777777,
+          "completion_ceiling": 2.7777777777777777,
+          "recorded_generated_tokens": 67597,
+          "history_records": 11,
+          "elapsed_game_seconds": 6338.068379559
+        },
+        {
+          "game_id": "su15-1944f8ab",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 9,
+          "actions": 1,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 13664,
+          "history_records": 1,
+          "elapsed_game_seconds": 6338.083545752
+        },
+        {
+          "game_id": "tr87-cd924810",
+          "state": "cancelled",
+          "levels_completed": 0,
+          "total_levels": 6,
+          "actions": 126,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "recorded_generated_tokens": 68428,
+          "history_records": 126,
+          "elapsed_game_seconds": 6338.206886735
+        }
+      ]
+    }
+  ],
+  "inventory": {
+    "snapshots": 91,
+    "invalid_hashes": [],
+    "sources": [
+      {
+        "file": "actions.json",
+        "source_url": "https://docs.arcprize.org/actions.md",
+        "retrieved_at_utc": "2026-10-01T14:45:03.733546+00:00",
+        "payload_sha256": "efe631f7c6c4edc06237280d16a7d0d6866241183de377e6e6669a2d5e35de35",
+        "hash_matches": true
+      },
+      {
+        "file": "arc3_official.json",
+        "source_url": "https://arcprize.org/arc-agi/3/",
+        "retrieved_at_utc": "2026-10-01T14:45:08.315072+00:00",
+        "payload_sha256": "5903a6f517f27f17e11e2d930bf77b158370b39ee1aa30568d11614388bbc68f",
+        "hash_matches": true
+      },
+      {
+        "file": "arc3_technical_report.json",
+        "source_url": "https://arcprize.org/media/ARC_AGI_3_Technical_Report.pdf",
+        "retrieved_at_utc": "2026-10-01T14:54:00.643813+00:00",
+        "payload_sha256": "8d24b427c8b8763f44778500d5c0cd27f83d5b739720679cb592380e5bdd319d",
+        "hash_matches": true
+      },
+      {
+        "file": "astra_official.json",
+        "source_url": "https://arcprize.org/blog/astra",
+        "retrieved_at_utc": "2026-10-01T14:55:24.399659+00:00",
+        "payload_sha256": "8fec76a5a678838dbfa46238a60f992806690e6a8c2392ef9a21734eaec18cdb",
+        "hash_matches": true
+      },
+      {
+        "file": "competition_mode.json",
+        "source_url": "https://docs.arcprize.org/toolkit/competition_mode.md",
+        "retrieved_at_utc": "2026-10-01T14:45:00.803142+00:00",
+        "payload_sha256": "ca9bddd3894df6cfbc3465c18cd3da3067d4b21fafe3fe7799a2d48b21f85a33",
+        "hash_matches": true
+      },
+      {
+        "file": "daniel_agent_source.json",
+        "source_url": "https://raw.githubusercontent.com/da-fr/arc-agi-3-solution/10882e332d883af3e61616df8c8a17d03a328a75/ARC3-Inference/inference/agent/tool_agent.py",
+        "retrieved_at_utc": "2026-10-01T15:32:04.246399+00:00",
+        "payload_sha256": "66ca78f0f136802b1ebc428b6865557b546937b1c14bf5d38e4bc0379bf08695",
+        "hash_matches": true
+      },
+      {
+        "file": "daniel_writeup.json",
+        "source_url": "https://raw.githubusercontent.com/da-fr/arc-agi-3-solution/main/WRITEUP.md",
+        "retrieved_at_utc": "2026-10-01T14:42:40.104559+00:00",
+        "payload_sha256": "b2bfee225e749426db6af44b60f4010eb5ece36ef29ca323f149496d62dd2a3c",
+        "hash_matches": true
+      },
+      {
+        "file": "ewm_full.json",
+        "source_url": "https://arxiv.org/html/2605.05138v2",
+        "retrieved_at_utc": "2026-10-01T14:55:19.114164+00:00",
+        "payload_sha256": "9a5ddb0e3d39ed088adaacbc9055fd87472a25459ef7bf8af14578ba9f854194",
+        "hash_matches": true
+      },
+      {
+        "file": "file_manifest.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/data",
+        "retrieved_at_utc": "2026-10-01T14:41:57.000745+00:00",
+        "payload_sha256": "8808c41d7885182ca9d509696a8068dca28f8e8866838df450314a5fa87d1659",
+        "hash_matches": true
+      },
+      {
+        "file": "game_schema.json",
+        "source_url": "https://docs.arcprize.org/game-schema.md",
+        "retrieved_at_utc": "2026-10-01T14:45:06.524749+00:00",
+        "payload_sha256": "5ed0121a2961e669e3adfac30a4908b5404287972a7ec67f35f3b70caee1870d",
+        "hash_matches": true
+      },
+      {
+        "file": "groupdro_full.json",
+        "source_url": "https://arxiv.org/html/1911.08731v2",
+        "retrieved_at_utc": "2026-10-01T14:55:22.335043+00:00",
+        "payload_sha256": "9d3b9cec0aea015343cec9d2ea6b325d0c8b481c4a74ecbc7ed5a40d285ff70c",
+        "hash_matches": true
+      },
+      {
+        "file": "history_arc-prize-2024.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2024/leaderboard",
+        "retrieved_at_utc": "2026-10-01T14:55:14.979715+00:00",
+        "payload_sha256": "9c75742c1fd9f8bcf5d2203607686b973ded35fe9941cd483daab2aea9b7f80f",
+        "hash_matches": true
+      },
+      {
+        "file": "history_ashrae-energy-prediction.json",
+        "source_url": "https://www.kaggle.com/competitions/ashrae-energy-prediction/leaderboard",
+        "retrieved_at_utc": "2026-10-01T14:55:09.205070+00:00",
+        "payload_sha256": "cf974bf60fcb80e9635cfd9b6a3edd8e6543863969a4be9a46493e91c2b3a8a9",
+        "hash_matches": true
+      },
+      {
+        "file": "history_home-credit-default-risk.json",
+        "source_url": "https://www.kaggle.com/competitions/home-credit-default-risk/leaderboard",
+        "retrieved_at_utc": "2026-10-01T14:55:07.344296+00:00",
+        "payload_sha256": "6eabd2fc6f0ceaad8f0c2579aad0378f7284dc0023266a4738ef4ed3c74bcc41",
+        "hash_matches": true
+      },
+      {
+        "file": "history_optiver-trading-at-the-close.json",
+        "source_url": "https://www.kaggle.com/competitions/optiver-trading-at-the-close/leaderboard",
+        "retrieved_at_utc": "2026-10-01T14:55:13.061048+00:00",
+        "payload_sha256": "4cc90b0964a49ea89bd272056e3ea0c3b8b1b54c7d4c7276d61f124ebaefb61b",
+        "hash_matches": true
+      },
+      {
+        "file": "history_santander-customer-transaction-prediction.json",
+        "source_url": "https://www.kaggle.com/competitions/santander-customer-transaction-prediction/leaderboard",
+        "retrieved_at_utc": "2026-10-01T14:53:53.091775+00:00",
+        "payload_sha256": "92dc4396b8e08ebfb892b0fd96fb763134ed0d647e8947e2f1f97ba1345f240b",
+        "hash_matches": true
+      },
+      {
+        "file": "history_siim-isic-melanoma-classification.json",
+        "source_url": "https://www.kaggle.com/competitions/siim-isic-melanoma-classification/leaderboard",
+        "retrieved_at_utc": "2026-10-01T14:55:11.124788+00:00",
+        "payload_sha256": "4247392c9febd9512716c674a78dec7280822bdb810602dd0361a662156ae424",
+        "hash_matches": true
+      },
+      {
+        "file": "kaggle_pages.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/overview",
+        "retrieved_at_utc": "2026-10-01T14:48:04.519627+00:00",
+        "payload_sha256": "2b3b4c3d87844631abb3bd032a9e0a900418a24fd21e98f73dd6ab3920666103",
+        "hash_matches": true
+      },
+      {
+        "file": "kaggle_starter.json",
+        "source_url": "https://docs.arcprize.org/arc-prize-2026.md",
+        "retrieved_at_utc": "2026-10-01T14:45:05.136788+00:00",
+        "payload_sha256": "ff0cccaa1080b2c751337318a1f8e0d48a3b220c0aa35597a251d6be28c7e578",
+        "hash_matches": true
+      },
+      {
+        "file": "leaderboard_top100.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/leaderboard",
+        "retrieved_at_utc": "2026-10-01T15:32:06.413480+00:00",
+        "payload_sha256": "a851fcbb27ad0186c800ff2666523c5603b7057894475fe93b278cb921e5ac2a",
+        "hash_matches": true
+      },
+      {
+        "file": "lohit_memory_source.json",
+        "source_url": "https://raw.githubusercontent.com/LohitSiriki/arc-agi-3-milestone2-solution/af105202327dcf35bd670a50b2558adab12e8dd3/cells/42_patch_cell_v16_8_m85_solved_level_memory.py",
+        "retrieved_at_utc": "2026-10-01T15:32:04.118781+00:00",
+        "payload_sha256": "1b527f3f5e990bdc205962001c68da9af4cae4a0cb674ecc2e3b13088115e76c",
+        "hash_matches": true
+      },
+      {
+        "file": "lohit_writeup.json",
+        "source_url": "https://raw.githubusercontent.com/LohitSiriki/arc-agi-3-milestone2-solution/main/WRITEUP.md",
+        "retrieved_at_utc": "2026-10-01T14:42:42.180374+00:00",
+        "payload_sha256": "fd8732543847ca1f9e831e339db76fa3997daf574516109d72fd4fad552a62b4",
+        "hash_matches": true
+      },
+      {
+        "file": "metareasoning_full.json",
+        "source_url": "https://arxiv.org/pdf/1207.5879",
+        "retrieved_at_utc": "2026-10-01T15:32:05.183532+00:00",
+        "payload_sha256": "0955d1b78e5ce4dd9bdb1b74fdb0d561aba89eca3ecb306a5529c5939d09b915",
+        "hash_matches": true
+      },
+      {
+        "file": "methodology.json",
+        "source_url": "https://docs.arcprize.org/methodology.md",
+        "retrieved_at_utc": "2026-10-01T14:45:02.258426+00:00",
+        "payload_sha256": "c3cfc9d7b913a7553e3a0c339cfc7fbdf5d1fa1b1517181dc88491abf6de2371",
+        "hash_matches": true
+      },
+      {
+        "file": "official_policy.json",
+        "source_url": "https://arcprize.org/policy",
+        "retrieved_at_utc": "2026-10-01T14:45:09.506007+00:00",
+        "payload_sha256": "d659362df8f7b59023065a66dd97b331111455d6d6856dbf162fbdd654554065",
+        "hash_matches": true
+      },
+      {
+        "file": "official_score_source.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/data",
+        "retrieved_at_utc": "2026-10-01T15:25:52.599656+00:00",
+        "payload_sha256": "ad6f091757d3222ab9329bce10859d9e06b7406a8f7cd02a7af7866d55d0ff21",
+        "hash_matches": true
+      },
+      {
+        "file": "paper_anytime.json",
+        "source_url": "https://arxiv.org/abs/2210.01948",
+        "retrieved_at_utc": "2026-10-01T14:51:12.342050+00:00",
+        "payload_sha256": "2ee558d89769a48cb46b47d0f82f1370bcd51332950861af5c2ae524860c7ca5",
+        "hash_matches": true
+      },
+      {
+        "file": "paper_bayesian_design.json",
+        "source_url": "https://arxiv.org/abs/1903.05480",
+        "retrieved_at_utc": "2026-10-01T15:17:50.494480+00:00",
+        "payload_sha256": "2c6bb9662c80cfc8e89e52b6ae0f3be3f83ad548eedf90a13377463c7c4f1ce6",
+        "hash_matches": true
+      },
+      {
+        "file": "paper_bisimulation.json",
+        "source_url": "https://arxiv.org/abs/2006.10742",
+        "retrieved_at_utc": "2026-10-01T14:51:17.615617+00:00",
+        "payload_sha256": "dd2220253a2f6f1a6cb04802e14f8a6543e3b0e4ec72bc628ceb0f8bec9ee2c1",
+        "hash_matches": true
+      },
+      {
+        "file": "paper_deepmdp.json",
+        "source_url": "https://arxiv.org/abs/1906.02736",
+        "retrieved_at_utc": "2026-10-01T14:51:16.214112+00:00",
+        "payload_sha256": "f918a843746ce98b69d079145b13e17fc20d1b5490503ebd694ba0ac369fb0d9",
+        "hash_matches": true
+      },
+      {
+        "file": "paper_domain_randomization.json",
+        "source_url": "https://arxiv.org/abs/1703.06907",
+        "retrieved_at_utc": "2026-10-01T14:51:18.842314+00:00",
+        "payload_sha256": "da884ea7950eb1f90a46e27053c6809db8379e069ecb2898d9f142d5c6975549",
+        "hash_matches": true
+      },
+      {
+        "file": "paper_dreamerv3.json",
+        "source_url": "https://arxiv.org/abs/2301.04104",
+        "retrieved_at_utc": "2026-10-01T14:51:14.944334+00:00",
+        "payload_sha256": "7aa3af4435d0474979b3142373205fba148595123efd15fc7f05c5a86efa9b75",
+        "hash_matches": true
+      },
+      {
+        "file": "paper_executable_world.json",
+        "source_url": "https://arxiv.org/abs/2605.05138",
+        "retrieved_at_utc": "2026-10-01T14:51:08.506802+00:00",
+        "payload_sha256": "a3312366ec6781a404a535d2d7887054a175feb1542f0a0106707fdfff72e25e",
+        "hash_matches": true
+      },
+      {
+        "file": "paper_frontier.json",
+        "source_url": "https://arxiv.org/abs/2512.24156",
+        "retrieved_at_utc": "2026-10-01T14:51:09.730794+00:00",
+        "payload_sha256": "be0a18685b2ca695a9c99a9902f267a2de8b6b8c87a8234afcb89ce8a126cb9d",
+        "hash_matches": true
+      },
+      {
+        "file": "paper_groupdro.json",
+        "source_url": "https://arxiv.org/abs/1911.08731",
+        "retrieved_at_utc": "2026-10-01T14:51:20.079519+00:00",
+        "payload_sha256": "93c2412fa75d495e3b9f1bd9cec803095b1b83c851ae4e18ae3ff23510b858dc",
+        "hash_matches": true
+      },
+      {
+        "file": "paper_ids.json",
+        "source_url": "https://arxiv.org/abs/1403.5556",
+        "retrieved_at_utc": "2026-10-01T14:51:21.975951+00:00",
+        "payload_sha256": "dea2f09ee21533afc0a368d85f158211a67fc5c897af19eeb796a9c0f9245c53",
+        "hash_matches": true
+      },
+      {
+        "file": "paper_ladder.json",
+        "source_url": "https://arxiv.org/abs/1502.04585",
+        "retrieved_at_utc": "2026-10-01T14:51:23.266270+00:00",
+        "payload_sha256": "d9fea0f5baaed50d2e0385e03bc12ac185c4bffe761e5b24df378b5b0b7b98ca",
+        "hash_matches": true
+      },
+      {
+        "file": "paper_metareasoning.json",
+        "source_url": "https://arxiv.org/abs/1207.5879",
+        "retrieved_at_utc": "2026-10-01T15:17:50.485341+00:00",
+        "payload_sha256": "3edebfff229c455d70af4d7f27316a96cb1a07d67b0dc47b9a18e0bd4c92021f",
+        "hash_matches": true
+      },
+      {
+        "file": "paper_plan2explore.json",
+        "source_url": "https://arxiv.org/abs/2005.05960",
+        "retrieved_at_utc": "2026-10-01T14:51:13.698886+00:00",
+        "payload_sha256": "8d1cc4b67d7c6df4091b7331baa1009ba981c78e30956e5c7579f98aa0d6938e",
+        "hash_matches": true
+      },
+      {
+        "file": "paper_predictive_state.json",
+        "source_url": "https://arxiv.org/abs/1207.4167",
+        "retrieved_at_utc": "2026-10-01T15:17:50.567988+00:00",
+        "payload_sha256": "119b7d7be3bffe917c6a83696a7ea7c3401d9429f8ce9dd0f519d7fc072d8fb6",
+        "hash_matches": true
+      },
+      {
+        "file": "paper_procgen.json",
+        "source_url": "https://arxiv.org/abs/1912.01588",
+        "retrieved_at_utc": "2026-10-01T15:17:50.486340+00:00",
+        "payload_sha256": "2ae849dd318d215f3c79fc9784a4cd1ccb39d6cd8e7f0c0d9c72da64f92dc89f",
+        "hash_matches": true
+      },
+      {
+        "file": "paper_syntra.json",
+        "source_url": "https://arxiv.org/abs/2509.17393",
+        "retrieved_at_utc": "2026-10-01T14:51:11.068450+00:00",
+        "payload_sha256": "c79a45926659487592cc94cb6ad4a8584db1d2953deb7bb0723606a28de263d7",
+        "hash_matches": true
+      },
+      {
+        "file": "paper_worldcoder.json",
+        "source_url": "https://arxiv.org/abs/2402.12275",
+        "retrieved_at_utc": "2026-10-01T14:51:07.245472+00:00",
+        "payload_sha256": "e833f78559ae6989156e59f43ff429a5b8c36765fbcbc08bf87d9a4bbe14fa11",
+        "hash_matches": true
+      },
+      {
+        "file": "predictive_state_full.json",
+        "source_url": "https://arxiv.org/pdf/1207.4167",
+        "retrieved_at_utc": "2026-10-01T15:32:05.177469+00:00",
+        "payload_sha256": "fc5d36eca0ac49c5420cfb244ce00caebedd0916fe58e9e8d00a508ae3a2b987",
+        "hash_matches": true
+      },
+      {
+        "file": "progression.json",
+        "source_url": "https://www.kaggle.com/progression",
+        "retrieved_at_utc": "2026-10-01T15:19:54.536463+00:00",
+        "payload_sha256": "fabc1507f1f6ca728d7dfe9fd24e31596e93ceed5b8f2c87fa4dda9d5757c888",
+        "hash_matches": true
+      },
+      {
+        "file": "search_automata.json",
+        "source_url": "https://api.openalex.org/works?search=Learning+regular+sets+from+queries+and+counterexamples&per-page=10",
+        "retrieved_at_utc": "2026-10-01T15:14:34.067103+00:00",
+        "payload_sha256": "bf718e92acf42541967676eac267e692cc654d2302b73457355f56cd0334c353",
+        "hash_matches": true
+      },
+      {
+        "file": "search_bayesian_design.json",
+        "source_url": "https://api.openalex.org/works?search=Variational+Bayesian+Optimal+Experimental+Design&per-page=10",
+        "retrieved_at_utc": "2026-10-01T15:14:34.231939+00:00",
+        "payload_sha256": "6aa396ad36abc914e30d98c46b4bc915db131aff5d672d1c6150215d3a71d7de",
+        "hash_matches": true
+      },
+      {
+        "file": "search_cegis.json",
+        "source_url": "https://api.openalex.org/works?search=Combinatorial+Sketching+for+Finite+Programs&per-page=10",
+        "retrieved_at_utc": "2026-10-01T15:15:10.001343+00:00",
+        "payload_sha256": "da37a7274f0da3ce257c78633f307f56afef267752e3179a2dc3d719b9099410",
+        "hash_matches": true
+      },
+      {
+        "file": "search_metareasoning.json",
+        "source_url": "https://api.openalex.org/works?search=Selecting+Computations+Theory+and+Applications&per-page=10",
+        "retrieved_at_utc": "2026-10-01T15:14:34.338898+00:00",
+        "payload_sha256": "43aa5d3066d325968b5a54d11eb183eff75d4f608e8a26b5336fb5983f33afe7",
+        "hash_matches": true
+      },
+      {
+        "file": "search_oracle_synthesis.json",
+        "source_url": "https://api.openalex.org/works?search=Oracle+Guided+Component+Based+Program+Synthesis&per-page=10",
+        "retrieved_at_utc": "2026-10-01T15:15:10.472980+00:00",
+        "payload_sha256": "af631cdcd2bb88c353bc47c40eb6cbb34daf58ae709ccac71b8a7536ff6253cc",
+        "hash_matches": true
+      },
+      {
+        "file": "search_predictive_state.json",
+        "source_url": "https://api.openalex.org/works?search=Predictive+State+Representations+A+New+Theory+for+Modeling+Dynamical+Systems&per-page=10",
+        "retrieved_at_utc": "2026-10-01T15:14:34.338898+00:00",
+        "payload_sha256": "44a5c1c907d1849f82048735f71f771b867a4f2ae8e5746ae0279361133cf418",
+        "hash_matches": true
+      },
+      {
+        "file": "search_procgen.json",
+        "source_url": "https://api.openalex.org/works?search=Leveraging+Procedural+Generation+to+Benchmark+Reinforcement+Learning&per-page=10",
+        "retrieved_at_utc": "2026-10-01T15:15:10.162002+00:00",
+        "payload_sha256": "cd3b76727a33d702d8cb7b88cd188d737d5bfc731978a695e36dfddc488ab916",
+        "hash_matches": true
+      },
+      {
+        "file": "search_shortcut.json",
+        "source_url": "https://api.openalex.org/works?search=Shortcut+learning+in+deep+neural+networks&per-page=10",
+        "retrieved_at_utc": "2026-10-01T15:15:11.087221+00:00",
+        "payload_sha256": "f20a4469c7019bfdb93ae9a2951d3c1c88a1c6fa2262e03725d195bc1c60ecf3",
+        "hash_matches": true
+      },
+      {
+        "file": "syntra_full.json",
+        "source_url": "https://arxiv.org/html/2509.17393v1",
+        "retrieved_at_utc": "2026-10-01T14:55:20.690678+00:00",
+        "payload_sha256": "858ec74ac0827bf5095d25cc1db66d75df4531dab290bf02d22c5b86b0c5e1e4",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_687655.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/687655",
+        "retrieved_at_utc": "2026-10-01T15:07:07.071876+00:00",
+        "payload_sha256": "68feeeebc2530d75a985a3f40d0f28a6b17c67c4e8304f24f0d445840be1ef72",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_687950.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/687950",
+        "retrieved_at_utc": "2026-10-01T14:41:31.389957+00:00",
+        "payload_sha256": "6b661beff6e04ad1c1c656350f6d4d26b575b460e7ef92b143289e0b132e7313",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_697720.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/697720",
+        "retrieved_at_utc": "2026-10-01T14:41:18.762251+00:00",
+        "payload_sha256": "cf55807eb43be38bae2df958e0656a2e429a05af48bebc960ecc5bdad8b3fff1",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_697944.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/697944",
+        "retrieved_at_utc": "2026-10-01T14:41:17.416450+00:00",
+        "payload_sha256": "5f4280f5ad644b243af4ba2e513157c8dd22332a8d382223f4e8c87f1bf3f1d2",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_705405.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/705405",
+        "retrieved_at_utc": "2026-10-01T14:45:15.326263+00:00",
+        "payload_sha256": "61cb78362b4e54526d5b5e5e1965e0eae24cf18d6275330c5ddf45f04ee3f613",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_707925.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/707925",
+        "retrieved_at_utc": "2026-10-01T14:45:12.249120+00:00",
+        "payload_sha256": "050c8355092344e9089ec1f3e70a5994b4286d9e06f97e5557e56d227ea7d3f0",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_709355.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/709355",
+        "retrieved_at_utc": "2026-10-01T15:07:08.627529+00:00",
+        "payload_sha256": "7e17c2a5f1bc49b6b109234d8605393fe694bfe8e8006ba72c590fde604d4047",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_713634.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/713634",
+        "retrieved_at_utc": "2026-10-01T14:45:13.641758+00:00",
+        "payload_sha256": "af6c7dc7baaba8c7bd8277e2999c001d7b5a83041617f22c13e90f49af96efc1",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_713921.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/713921",
+        "retrieved_at_utc": "2026-10-01T14:41:20.116500+00:00",
+        "payload_sha256": "4ba19ee13f77c4e4068b1a9674a3cc60fecd693e0f125ea71527fd2cff0650cc",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_717133.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/717133",
+        "retrieved_at_utc": "2026-10-01T15:07:01.519701+00:00",
+        "payload_sha256": "2963a3bf82af1274d3a02f458d529bb317e2caed921759dc43c09fc6ef423ce7",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_723752.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/723752",
+        "retrieved_at_utc": "2026-10-01T14:41:21.732261+00:00",
+        "payload_sha256": "488c167b8ea16d77acfb4f2994b4a607ee3a114c81bb4bafbd5bdd8bd7f81887",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_727119.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/727119",
+        "retrieved_at_utc": "2026-10-01T15:07:02.872397+00:00",
+        "payload_sha256": "96e05ead9d8da102939ab90affa6545fd9815de3cff3893a4c09a85ba8a98515",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_729985.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/729985",
+        "retrieved_at_utc": "2026-10-01T14:41:16.065989+00:00",
+        "payload_sha256": "289d888da991a619ff119f5ad84cfe08a273b6dcc2adbbcd23c2da91ede8bf78",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_732854.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/732854",
+        "retrieved_at_utc": "2026-10-01T15:07:10.071707+00:00",
+        "payload_sha256": "1ea5888b739c2e8371765071581bf0ef92d05fb9f9fb3db0b1c589d573460b6d",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_734369.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/734369",
+        "retrieved_at_utc": "2026-10-01T15:07:05.706901+00:00",
+        "payload_sha256": "2be28e6961ebe30683402c06b8d9aeb5e181a6d35df067c26bf3904f59e61aa8",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_734677.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/734677",
+        "retrieved_at_utc": "2026-10-01T14:41:30.044123+00:00",
+        "payload_sha256": "45db6538adc028f4368a4a6d70c74d3e9f3c9fea042488f7c70211fea47e1495",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_738762.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/738762",
+        "retrieved_at_utc": "2026-10-01T14:41:32.900086+00:00",
+        "payload_sha256": "f284e527cd80d20e905fcaf89832deda7dfb43ec351c4c2de5ad45800f8e2a9e",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_739047.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/739047",
+        "retrieved_at_utc": "2026-10-01T14:41:23.091744+00:00",
+        "payload_sha256": "5347ba3f203a63c988adecdb4206ccd6149bd675b4cc1bb3b550ac4b0ae5d7e0",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_739938.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/739938",
+        "retrieved_at_utc": "2026-10-01T15:07:04.221375+00:00",
+        "payload_sha256": "0422a7f2ec3cd8cd27f16b2565d3549e57cb5105295bd367db50e7d584dd8616",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_742148.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/742148",
+        "retrieved_at_utc": "2026-10-01T15:07:11.489024+00:00",
+        "payload_sha256": "ae41f917fcb0a4a844c41f1c11eff47b19722f57eb9dc05fb102ebe89def54dc",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_742477.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/742477",
+        "retrieved_at_utc": "2026-10-01T14:45:19.833265+00:00",
+        "payload_sha256": "6d995f059a3717fd5698c71c6abd090eb6e02eb596e9aebd1039f824da2d3a23",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_742801.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/742801",
+        "retrieved_at_utc": "2026-10-01T14:45:18.284189+00:00",
+        "payload_sha256": "27f9541db2000fbae06d799cc7d3f3efa0384c9882b5964851dd8c9990a7066e",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_742940.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/742940",
+        "retrieved_at_utc": "2026-10-01T14:45:16.739956+00:00",
+        "payload_sha256": "8389ec6f523a70a1af2bcc5c5b73c794ee3c38079b9435329fe078fb8b2be67c",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_743060.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/743060",
+        "retrieved_at_utc": "2026-10-01T14:45:21.413419+00:00",
+        "payload_sha256": "9ddca28cc181fb6084e87455758534c1e8eb9d219d64a06cfaa1df676ec897e8",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_743319.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/743319",
+        "retrieved_at_utc": "2026-10-01T14:41:26.041348+00:00",
+        "payload_sha256": "e837268bbe71340c7e93bf6ba8c976f2cf9f6283c45344b3a49b1b4b3efec586",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_743723.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/743723",
+        "retrieved_at_utc": "2026-10-01T14:41:24.622229+00:00",
+        "payload_sha256": "f1380381d6cddac5ff121dcf19196cadce5e7ab770d8bf2dc08990f5a15d6159",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_743753.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/743753",
+        "retrieved_at_utc": "2026-10-01T14:41:27.404646+00:00",
+        "payload_sha256": "4634a1631653d56b00c50d2c518ba17ab7f0b4a894da7060538acd62f18d313a",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_744365.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/744365",
+        "retrieved_at_utc": "2026-10-01T14:41:28.754371+00:00",
+        "payload_sha256": "b8a8cfd83652bc1137e129220ba88ebccad5e8630df0134c05e7224a20bcf741",
+        "hash_matches": true
+      },
+      {
+        "file": "topic_744792.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/744792",
+        "retrieved_at_utc": "2026-10-01T14:41:14.490447+00:00",
+        "payload_sha256": "4f58386b8efba0ca15aa66458e28c362d463c21e09173684d9bd4872041d8999",
+        "hash_matches": true
+      },
+      {
+        "file": "topics.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion",
+        "retrieved_at_utc": "2026-10-01T14:40:33.724973+00:00",
+        "payload_sha256": "8091223bb16e7f5b32b6c643e03cd0e3563db734d7bf64480244b9317ce4980d",
+        "hash_matches": true
+      },
+      {
+        "file": "verify_arc-prize-2024.json",
+        "source_url": "https://www.kaggle.com/competitions/arc-prize-2024/leaderboard",
+        "retrieved_at_utc": "2026-10-01T15:06:12.038970+00:00",
+        "payload_sha256": "5e5471681ef7c52e2b947bb977c8dbf6c107883bb64099ccdfab15819774564e",
+        "hash_matches": true
+      },
+      {
+        "file": "verify_ashrae-energy-prediction.json",
+        "source_url": "https://www.kaggle.com/competitions/ashrae-energy-prediction/leaderboard",
+        "retrieved_at_utc": "2026-10-01T15:06:09.035456+00:00",
+        "payload_sha256": "4f49ebce2e1697484dbe276035f576717c9107bd808b18f668d32b2e2aed7593",
+        "hash_matches": true
+      },
+      {
+        "file": "verify_home-credit-default-risk.json",
+        "source_url": "https://www.kaggle.com/competitions/home-credit-default-risk/leaderboard",
+        "retrieved_at_utc": "2026-10-01T15:06:08.001936+00:00",
+        "payload_sha256": "b0d5393b8bf9c1451fab1ba4cd870bfff6723c1bd4d7a4eb4da362d6dd80721c",
+        "hash_matches": true
+      },
+      {
+        "file": "verify_optiver-trading-at-the-close.json",
+        "source_url": "https://www.kaggle.com/competitions/optiver-trading-at-the-close/leaderboard",
+        "retrieved_at_utc": "2026-10-01T15:06:11.054788+00:00",
+        "payload_sha256": "70aefc76325776b7292c78e69287c45960efb7dc90d26e0ce516074b4301a882",
+        "hash_matches": true
+      },
+      {
+        "file": "verify_santander-customer-transaction-prediction.json",
+        "source_url": "https://www.kaggle.com/competitions/santander-customer-transaction-prediction/leaderboard",
+        "retrieved_at_utc": "2026-10-01T15:06:06.634545+00:00",
+        "payload_sha256": "ddc4522ddbb26a05ef0261343c5ccccbd1151d9f8095da2668c1b81455952f59",
+        "hash_matches": true
+      },
+      {
+        "file": "verify_siim-isic-melanoma-classification.json",
+        "source_url": "https://www.kaggle.com/competitions/siim-isic-melanoma-classification/leaderboard",
+        "retrieved_at_utc": "2026-10-01T15:06:10.178074+00:00",
+        "payload_sha256": "937eab1d9da0440fe50f79d3510e53e5803b17b6e69e8022fd4d893b1afff4a0",
+        "hash_matches": true
+      },
+      {
+        "file": "worldcoder_full.json",
+        "source_url": "https://arxiv.org/html/2402.12275v3",
+        "retrieved_at_utc": "2026-10-01T14:55:17.772847+00:00",
+        "payload_sha256": "0ad645195906f665809d1560bf2ec9dd202a2629baf6b7b0d0c781deba548692",
+        "hash_matches": true
+      }
+    ]
+  }
+}

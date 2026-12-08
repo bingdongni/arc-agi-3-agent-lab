@@ -1,0 +1,36 @@
+{
+  "assumptions": [
+    "No other account GPU session is launched during this plan.",
+    "10h floor budgets 9h evaluation plus 1h publication margin conservatively; it does not assert hidden reruns consume weekly quota.",
+    "Official scheduling and resource availability are outside this calculation."
+  ],
+  "available_gpu_hours": 11.851685277777777,
+  "checked_at_utc": "2026-11-02T10:19:41.330798+00:00",
+  "final_reserve_hours": 10.0,
+  "purpose": "publication",
+  "raw_gpu_quota": {
+    "hasEverRun": true,
+    "isPayToScaleEnabled": false,
+    "minimumTimeAllowed": {
+      "nanos": 0,
+      "seconds": 108000
+    },
+    "timeReserved": {
+      "nanos": 0,
+      "seconds": 0
+    },
+    "timeUsed": {
+      "nanos": 933000000,
+      "seconds": 65333
+    },
+    "totalTimeAllowed": {
+      "nanos": 0,
+      "seconds": 108000
+    }
+  },
+  "required_gpu_hours": 10.0,
+  "research_reference": "bingdongni/arc3-data-workspace-research-20261101/1",
+  "research_status": "COMPLETE",
+  "scope": "resource_gate_only_not_qualification_or_submission_approval",
+  "startup_session_cap_seconds": 5400
+}

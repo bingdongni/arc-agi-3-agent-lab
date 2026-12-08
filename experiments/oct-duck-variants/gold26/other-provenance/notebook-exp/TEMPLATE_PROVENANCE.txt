@@ -1,0 +1,30 @@
+template_owner: dfranzen
+template_kernel: dfranzen/arc-agi-3-milestone-2-solution
+template_version_id: 354090904
+template_source: https://www.kaggle.com/code/dfranzen/arc-agi-3-milestone-2-solution?scriptVersionId=354090904
+template_github: https://github.com/da-fr/arc-agi-3-solution
+template_license: competition Milestone-2 open release (public write-up + public notebook + public GitHub)
+notebook_sha256: 38f467520abf18ace741038c256d5d443f16f6b440fafe7bf33f5323994c5b69
+adopted_utc: 2026-10-03
+modifications: |
+  Single experimental variable only, relative to notebook-base (sha
+  db7d47edd1f657abf933856b4a3224256e22fecdaff157124d9c71f9153acafb):
+    (1) extra cell writes /kaggle/working-state.patch (git-format diff vs post-harness
+        tool_agent.py; 6 hunks, 113 lines);
+    (2) setup cell applies that patch after the harness patch;
+    (3) setup cell sets ARC3_WORKING_STATE=on;
+    (4) setup cell normalizes both patches to end with a newline (no-op when already so).
+  Everything else is byte-identical to the base arm, INCLUDING the shared
+  demo-measurement fix documented in notebook-base/TEMPLATE_PROVENANCE.txt and
+  MEASUREMENT_PROTOCOL.md section 7.2. That fix is applied identically here so
+  ARC3_WORKING_STATE remains the only difference between C and T.
+
+  Verified byte-level (test_arm_invariants.py, pure CPU):
+    * cell 16 is byte-identical to arm C's cell 16
+    * the cell-4 startup guard is byte-identical to arm C's
+    * the if TRUE_SUBMISSION: branch is byte-identical to the pre-fix notebook
+    * ARC3_MEMORY_SECTIONS is still 'off' (the only changed flag is ARC3_WORKING_STATE)
+role: DR-JMGI opaque working-state A/B treatment arm
+control: bingdongni/arc3-base-dfranzen
+prior_sha256: ba6c3dbc516fdfdf277837d5ef82b0d7b46e4865eed524ce98b206d7e95d65cb
+prior_note: pre-fix notebook; never run. Superseded together with the base arm.

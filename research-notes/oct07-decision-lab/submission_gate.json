@@ -1,0 +1,537 @@
+{
+  "schema_version": 1,
+  "candidate_id": "arc3-evidence-adaptation-research-v1",
+  "created_at_utc": "2026-10-06T19:00:21.012241+00:00",
+  "candidate_stage": "RESEARCH_SPEC_WITH_UNVALIDATED_REFERENCE_NOTEBOOKS",
+  "not_uploaded": true,
+  "no_new_gpu_job": true,
+  "not_submitted": true,
+  "frozen_inputs": [
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\astra_official.json",
+      "sha256": "96c6dc27c8a2264c429ec41fdcc197eba1c810a0171d31775a0783d00a2050cb"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\avo.json",
+      "sha256": "309d1c4859e89150f8a3c95499d6a9e6dfa441dcf5663f95710fe49b2fce478d"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\code_cmechevalier_face-of-agi-arc-agi-3-rtx6000.json",
+      "sha256": "05b243a971855c22ba3d190be6d412febf6401b63efa30b5a78ea7ebd6dee55a"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\code_lordhansolo_built-on-tufa-labs-duck-harness-milestone-2.json",
+      "sha256": "7de3b16f3c908457cc306efb945eb1d3d2b4097c400503bd1aa7f092c3b4bf4e"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\code_richardcsaky_arc-agi-3-milestone-2-submission.json",
+      "sha256": "5abc0ac268208ee9136f29a17414df6fdd2085b77e3e9e833c49b515b38d7dc6"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\competition_mode.json",
+      "sha256": "d960a8960f59a057b11d6fd06dd9c213edc229b7ecabe0d769367e5acbc8c69b"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\daniel_writeup.json",
+      "sha256": "23f913c047aef01558b0d5d4f064f083bccf136b6b9f386e8895093a782f66e8"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\dual_control_diffusion.json",
+      "sha256": "69b9a64fa280319d8082b9fcfc9270ee1605bcdbdf0400ad0efd23fd15632336"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\ewm.json",
+      "sha256": "e554e5dff56f7caeb779eb669a681c24777ef6ddc795231da5e95ec50349d0cb"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\hardware.json",
+      "sha256": "718411c365ef63916a1973d113480b7d9b965ee3d2b6a4a7bd261b47b62badb9"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\ids.json",
+      "sha256": "c250795c0ec795320cb8c8225fbfcea56fb0697b842ee46d12f6be22e18791f8"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\kepler.json",
+      "sha256": "2a97b6a740dac4b8279824d76991aeeee6e418038ffdf2c4abd9b116f262c1b6"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\kepler_full.json",
+      "sha256": "1cf3ec7a8106b92fb062e5aabba47cc509f677f900f015eb14faac3d4a39efae"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\leaderboard_top100.json",
+      "sha256": "c45da046056dae5c523c951cb6078df016d218ffd1472fdad4ec7a099b516409"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\lohit_writeup.json",
+      "sha256": "30668796fd093fd07ce43b00ad92a26d678f450ef6a4beb2d9b084a2aaf1d569"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\lord_writeup.json",
+      "sha256": "5ee8e05056757679ef78a14bb82f3e6eeeeea947a54f035d3caefe7f83bd1aeb"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\metareasoning.json",
+      "sha256": "aab4b871175119429d992fccbaf17cae91d0400300fa8368d8796a0522551ba2"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\methodology.json",
+      "sha256": "5e66f615a44a1c3dbc70f6560be51d882d6677ce767fbd1b6bd08d878c298c01"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\output_arc3-a-schedule.json",
+      "sha256": "da40cebbeb587911681aeaeb5ea6baa9477c450a5794d0d53d7224a21e3f1ec1"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\output_arc3-fable.json",
+      "sha256": "981fb112a8d05334d5cba86644f607f4ce1bf15ca005267e3ba1d17395c8e4fb"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\predictive_state.json",
+      "sha256": "71e8c678c0456e62234eea89c7b5875c796ce89a69fadac62e2568172f8b123c"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\public_kernels.json",
+      "sha256": "f108ccac146c29f18da42bf248323781efd2e0f3a3bd3504aa8fa566a6339c30"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\run_arc3-a-schedule.json",
+      "sha256": "81817f0ca9534bee0ff810f4692219ed67d461c5b2eb2f67b4b869b543844016"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\shakeup_atlas_table.json",
+      "sha256": "01c863f01b29657a7cbe46bbf6faccec62cfdefeb39aeea0da65aba5dcf7336c"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\syntra.json",
+      "sha256": "e5ca1cabfe833914d91f1ab63e85392b7ca59fade451990cac66e707b56010f4"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\task_oriented_control.json",
+      "sha256": "aa3ef496f76fc6f19006a8f68adccd1c2a2cedcb3f31f5516de5b02e90052675"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\task_oriented_full.json",
+      "sha256": "bde42bfad1ff877341007bf5fc82033d744580c3952f2d8f7afdd960ef6a755c"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\topic_687655.json",
+      "sha256": "cb182c6bbf03a1a23805cbcc825ab613b277b1d761aaec7b2f477fac138737e3"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\topic_697944.json",
+      "sha256": "602ed236eb28eaf826678fb67e41b8a0d46393bdaacd0f083e6e262564ef6597"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\topic_717133.json",
+      "sha256": "0397bc85907348ace665f92ebc1d660f9015999fdd3c69746d899ddc43d80ee9"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\topic_727119.json",
+      "sha256": "4e4b38418b19caae9f2fd1db0a9f1a87a756ca971d2d86becffbd71b211c9155"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\topic_729985.json",
+      "sha256": "fa0a09e5da1a902cc5f125f66e88a47e709a5ff1d0f8ef9b2eeda5327c16dd5b"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\topic_732854.json",
+      "sha256": "aa26a2d1e8136bdce3bbc00a16402bf94c19924252e904361aabcd099850618c"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\topic_738762.json",
+      "sha256": "fd61ad4ce7f73db9862eb50f819fd77c40025226c62b00ef683f0da2807d25ca"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\topic_739047.json",
+      "sha256": "2d03d39b0bf68f51b2e11e20fc189d41a124917f2c4c4b53d42e4aa000da134a"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\topic_742801.json",
+      "sha256": "3d6df50af9b535f789676327e2b7adf435e913acbc9b9a2b013a37d3b9971db8"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\topic_743319.json",
+      "sha256": "809e7eda5b8d9b60c4cdecfb8a339edd3c8b05d4f13dcf8c65fedfef09b8e26f"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\topic_743723.json",
+      "sha256": "a8796608c003a7c8c92a1ef9f1224fa62d328ac7a8961f667de2830a99a7937a"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\topic_744792.json",
+      "sha256": "2f0e1e165ed171ff8e086839727ac065c935a2e36a15fc0964005c29b4fbcf7a"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\topic_744995.json",
+      "sha256": "b3f98bbfce44f3c0b52a4a76d7278bc2c73ea2f61214290463ed7ef541558011"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\topic_745062.json",
+      "sha256": "5606ea854375d0049f740c58b607c26c4491ddab65dd6378b42afb782170b20b"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\topic_745654.json",
+      "sha256": "56bb1515c1c2282a1e3011dd20150b93533b9d507a291d7968bbbdfaf739bb24"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\topic_745692.json",
+      "sha256": "7005b33976c04ea92e13d1ad0f0ddc32daf985ffb9fec8a71669df202a4bfac9"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\topic_745951.json",
+      "sha256": "51e71dedb2230a747c5d36be24f513f09c2980841dcb45156aa517dbc90a0b22"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\topic_746010.json",
+      "sha256": "bf3921443198438caae870aadcb896aa19f6cc4b3e56e9c67773c531e6d2c86d"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\topics.json",
+      "sha256": "43c812f2246e731cd7a0a340b1c68e2b400637ecf8c870f57c44739d9734be59"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\tycho.json",
+      "sha256": "1d290216047eaf3d87b0036d03879288877b6859b800789af9c2a026460b9e62"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\value_equivalence_abstract.json",
+      "sha256": "db98ccb7bf5d66cde8f8e76d48246d7ee629ec3584ce6c59f940dc0c18021193"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\value_equivalence_full.json",
+      "sha256": "cf4c0f96c473681ff19d23d19cda5429a6b215d2211d3ed26e9ceec809d5934e"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\vista.json",
+      "sha256": "a09214be21d0adc8d0439f9ddb308ecf9703c4911fba6292e42ced3e69d234d7"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\vista_abstract.json",
+      "sha256": "44608b0c49871a57c1cda34a668d197e25839b7eb5853aa0eedf24aeccda0d4e"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\vista_code.json",
+      "sha256": "ba1f39ebbd1abe3f6fa204a57e2eb61414109444325576282793695f9d5444b2"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\vista_controller.json",
+      "sha256": "43e5966989aca0a2674ed729f447726a92e1d32da8197baeb0a93eda39bd38dc"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\vista_repo.json",
+      "sha256": "a1999336af830df3caf81164b460950bb31545d58cb84e371bfe043fa69def39"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\vista_runtime.json",
+      "sha256": "cc0dc96d5510410eabae5d8bc6cce6714521a12747379c41fdc7c705bbc90176"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\vista_tree.json",
+      "sha256": "261296386b320d3ece36d5e6f77da97bccd22228376f4ca124e813ae97cbe4eb"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\worldcoder_abstract.json",
+      "sha256": "5a108cf1a91881ff031c1c43a12bcbdad4b4f9b9c4c46ba808dd083ed55f4c52"
+    },
+    {
+      "path": "E:\\Kaggle\\gold26\\notebook-fable\\arc3-fable.ipynb",
+      "sha256": "e2c84928b3a1edbef2f1b19033f68853378917f3562c93898c895fb1b4cbead9"
+    },
+    {
+      "path": "E:\\Kaggle\\gold26\\notebook-a-schedule\\arc3-a-schedule.ipynb",
+      "sha256": "0b4e2729517e5362121b691bde6ff2798ba45b299f1dea38ea731e3787306aaa"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\source_manifest.json",
+      "sha256": "aacda3a1083cd6949dfb253f9639af47e5f4b81ba425eac694a23a38d15e8c3d"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\audit_results.json",
+      "sha256": "18916eb45f80767d7237bf87a2bc2a04eb83e94ef2643a3a739250e56e08928b"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\decision_counterexamples.json",
+      "sha256": "529adbd04980ebfca419a17c1f0512e47e7ba6c3f7728d1dc1098420e35984fc"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\fable_probe_results.json",
+      "sha256": "f1389f113c09722e3bbfea913b334b29f923f385627d3eb334b5a58346e51547"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\clock_origin_repair.json",
+      "sha256": "ffc70c57d843ab7263fd8f914ec37ec1667225eafc4d94e95347924ddea64e4a"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\clock_cell_schema_repair.json",
+      "sha256": "2781ee6cead8141203960a1cdffdd13da1b0b61a3419474cbfa37ba714e2a7d2"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\runtime_repair.json",
+      "sha256": "3b528ea4db9402d8c5f6d78ef33cab911a65dc8df13b9266d924f6da50fce139"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\fable_repair.json",
+      "sha256": "7616c2795ceea4dfddf0979211c85c87d0ace76a19834221dcd50d5a2ea44ed7"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\collect.py",
+      "sha256": "983bfb69cec7b7a7ebd10a01b63ef0d155b19163d4e24e95c9e992dd4a9e4ce3"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\audit.py",
+      "sha256": "c3128ba38ca79209436d24943d8b5d380630f8b118cc0b7311330dc420c765e6"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\decision_lab.py",
+      "sha256": "6db30f9d651cfab761bb7127d9db104c0282ca65d882e3119d9a242d74f60381"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\fable_probe.py",
+      "sha256": "c7625bd223b99a42303a395fffe0ca8d0eed64e92f8755789791fbff33f06abc"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\manifest.py",
+      "sha256": "532964e603c2d384d6b11f6778c04bf3b2d810ef38476ff0cbb3d6b861dc25c4"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\gate.py",
+      "sha256": "f9b07bb2e24082310789b028576ea19f7d6e1ed5b05bede35e43607c80161300"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\test_audit.py",
+      "sha256": "f7280fc3411862c7801a441d8c3df06692b8463352c54056feab7ec79b5350dc"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\test_decision_lab.py",
+      "sha256": "b53b918a3a9a7480c1cec3b23f6c1e5fe552b613e670f0b66e8d49d8d12356e0"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\test_gate.py",
+      "sha256": "2935b2adac10174d3a319512bdfc884d3673cbd8116fe53c3dfd186fb8287c02"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\README.md",
+      "sha256": "6fc31ab67f977edf7a3286e2a9df584fa0b50c6faaecab82a6138a54fc32705b"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\RESEARCH_REPORT.md",
+      "sha256": "44d8a45d2f51ca7c06dc0e4b68cdaed3757b495edb3eb0e00e9ab6db2e3a13b9"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\INNOVATION_SPEC.md",
+      "sha256": "565d802e8391c2cb968a6a50d8e23b03d0fcf795757a5775e056cf2156000bf3"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\RULES_REVIEW.md",
+      "sha256": "11e8411395da7fa2c1aab8471a60fdf7ab8e20a5315e3acc5e2f0e466e46b0b3"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\BROWSER_NOTES.md",
+      "sha256": "97efd1b833e21a99083782c5eca11005b3dc3f21a9b2411c944fd5cdab0c5c72"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\VALIDATION_PROTOCOL.md",
+      "sha256": "30ca8e4773c3ac32cfe8e8186d6a9c973a1ce7d29929315faf49b90e96588c9d"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-research-20261007\\RESEARCH_CONSTRAINTS.md",
+      "sha256": "69d54bd82466cd21616b4b4f208abeece04190c8c3235b8a37dfb6eb0a73e050"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-oct6\\taaf\\src\\ARC3-Inference\\inference\\agent\\tool_agent.py",
+      "sha256": "053556f4a2d19bbb0f04d3ecde14bad2d76abfe91e89254740b763136a5a8e82"
+    },
+    {
+      "path": "E:\\Kaggle\\arc-prize-2026-arc-agi-3\\arc_agi_3_wheels\\arc_agi-0.9.8-py3-none-any.whl",
+      "sha256": "aeca1663db342e91cb8fc96cf0c83e2fa39db1640bc1298e80a8d522e3af70f3"
+    },
+    {
+      "path": "E:\\Kaggle\\arc3-oct6\\out\\base\\benchmark.json",
+      "sha256": "90723726c48fc901e069459ed527302ab7c50415f92a93f0d0a1c3e7a7e93042"
+    }
+  ],
+  "checks": [
+    {
+      "id": "current_source_integrity",
+      "status": "PASS",
+      "description": "Collected current-source payloads and frozen artifacts match their hashes.",
+      "note": "",
+      "evidence": [
+        {
+          "path": "E:\\Kaggle\\arc3-research-20261007\\source_manifest.json",
+          "sha256": "aacda3a1083cd6949dfb253f9639af47e5f4b81ba425eac694a23a38d15e8c3d"
+        }
+      ]
+    },
+    {
+      "id": "official_rules_review",
+      "status": "PASS",
+      "description": "Official rules and host clarifications have been reviewed.",
+      "note": "",
+      "evidence": [
+        {
+          "path": "E:\\Kaggle\\arc3-research-20261007\\RULES_REVIEW.md",
+          "sha256": "11e8411395da7fa2c1aab8471a60fdf7ab8e20a5315e3acc5e2f0e466e46b0b3"
+        },
+        {
+          "path": "E:\\Kaggle\\arc3-research-20261007\\BROWSER_NOTES.md",
+          "sha256": "97efd1b833e21a99083782c5eca11005b3dc3f21a9b2411c944fd5cdab0c5c72"
+        }
+      ]
+    },
+    {
+      "id": "score_oracle",
+      "status": "PASS",
+      "description": "Scoring agrees with the reviewed official wheel.",
+      "note": "",
+      "evidence": [
+        {
+          "path": "E:\\Kaggle\\arc3-research-20261007\\audit_results.json",
+          "sha256": "18916eb45f80767d7237bf87a2bc2a04eb83e94ef2643a3a739250e56e08928b"
+        }
+      ]
+    },
+    {
+      "id": "cpu_diagnostics",
+      "status": "PASS",
+      "description": "Exact decision and isolated installation diagnostics actually ran.",
+      "note": "",
+      "evidence": [
+        {
+          "path": "E:\\Kaggle\\arc3-research-20261007\\fable_probe_results.json",
+          "sha256": "f1389f113c09722e3bbfea913b334b29f923f385627d3eb334b5a58346e51547"
+        },
+        {
+          "path": "E:\\Kaggle\\arc3-research-20261007\\decision_counterexamples.json",
+          "sha256": "529adbd04980ebfca419a17c1f0512e47e7ba6c3f7728d1dc1098420e35984fc"
+        }
+      ]
+    },
+    {
+      "id": "notebook_static_and_clock",
+      "status": "PASS",
+      "description": "Reference Notebooks parse and use an early global budget origin.",
+      "note": "",
+      "evidence": [
+        {
+          "path": "E:\\Kaggle\\arc3-research-20261007\\audit_results.json",
+          "sha256": "18916eb45f80767d7237bf87a2bc2a04eb83e94ef2643a3a739250e56e08928b"
+        },
+        {
+          "path": "E:\\Kaggle\\arc3-research-20261007\\clock_origin_repair.json",
+          "sha256": "ffc70c57d843ab7263fd8f914ec37ec1667225eafc4d94e95347924ddea64e4a"
+        },
+        {
+          "path": "E:\\Kaggle\\arc3-research-20261007\\clock_cell_schema_repair.json",
+          "sha256": "2781ee6cead8141203960a1cdffdd13da1b0b61a3419474cbfa37ba714e2a7d2"
+        }
+      ]
+    },
+    {
+      "id": "full_candidate_implementation",
+      "status": "UNVERIFIED",
+      "description": "Selected candidate is fully implemented and versioned.",
+      "note": "",
+      "evidence": []
+    },
+    {
+      "id": "truthful_evidence_semantics",
+      "status": "FAIL",
+      "description": "Selected candidate does not turn heuristic misses into facts or mix attempts.",
+      "note": "Reference Fable has reproduced semantic and reset-cache counterexamples; any selected implementation must address them.",
+      "evidence": [
+        {
+          "path": "E:\\Kaggle\\arc3-research-20261007\\fable_probe_results.json",
+          "sha256": "f1389f113c09722e3bbfea913b334b29f923f385627d3eb334b5a58346e51547"
+        }
+      ]
+    },
+    {
+      "id": "full_path_module_coverage",
+      "status": "UNVERIFIED",
+      "description": "Module predictions, retrieval, counterexamples and recovery activate in the actual controller.",
+      "note": "Isolated hooks are tested, but the complete live candidate/model path is not.",
+      "evidence": []
+    },
+    {
+      "id": "independent_mechanism_roster_frozen",
+      "status": "UNVERIFIED",
+      "description": "Independent mechanism environments and selection protocol are frozen.",
+      "note": "The protocol exists; an independent environment roster has not been implemented and frozen.",
+      "evidence": []
+    },
+    {
+      "id": "bounded_gpu_research_plan",
+      "status": "UNVERIFIED",
+      "description": "Any GPU experiment addresses a specific uncertainty with a declared budget.",
+      "note": "",
+      "evidence": []
+    },
+    {
+      "id": "asset_compliance",
+      "status": "UNVERIFIED",
+      "description": "Actual selected code, models, weights and external assets meet the rules.",
+      "note": "",
+      "evidence": []
+    },
+    {
+      "id": "same_budget_repeated_ablation",
+      "status": "UNVERIFIED",
+      "description": "Repeated paired comparisons support a material benefit at the same total budget.",
+      "note": "",
+      "evidence": []
+    },
+    {
+      "id": "independent_generalization_evidence",
+      "status": "UNVERIFIED",
+      "description": "Independent mechanism results support generalization; demo scores alone do not.",
+      "note": "",
+      "evidence": []
+    },
+    {
+      "id": "gold_confidence_evidence",
+      "status": "UNVERIFIED",
+      "description": "There is defensible evidence for the user's gold objective, without claiming certainty.",
+      "note": "No defensible numerical final-gold probability or guarantee can be inferred from current data.",
+      "evidence": []
+    },
+    {
+      "id": "target_config_and_offline_assets",
+      "status": "UNVERIFIED",
+      "description": "Exact target machine and all offline mounts/configuration are frozen.",
+      "note": "",
+      "evidence": []
+    },
+    {
+      "id": "long_run_110_and_cleanup",
+      "status": "UNVERIFIED",
+      "description": "Long-run load, cold start, cancellation and output costs fit the official deadline.",
+      "note": "",
+      "evidence": []
+    },
+    {
+      "id": "fresh_release_review",
+      "status": "UNVERIFIED",
+      "description": "Rules, assets and release hashes were rechecked for this specific upload.",
+      "note": "",
+      "evidence": []
+    },
+    {
+      "id": "actual_uploaded_gpu",
+      "status": "UNVERIFIED",
+      "description": "Uploaded machine metadata and actual GPU logs agree with the selected target.",
+      "note": "Existing historical RTX logs do not validate a new upload; this turn has no new upload.",
+      "evidence": []
+    },
+    {
+      "id": "official_submission_artifact",
+      "status": "UNVERIFIED",
+      "description": "The actual official artifact is valid; a demo placeholder is insufficient.",
+      "note": "",
+      "evidence": []
+    }
+  ],
+  "interpretation": "CPU diagnostics are complete within their scope. Generalization, full implementation and release validation remain missing. This is not a gold certificate."
+}

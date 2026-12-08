@@ -1,0 +1,19 @@
+diff --git a/ARC3-Inference/inference/agent/tool_agent.py b/ARC3-Inference/inference/agent/tool_agent.py
+index 84a9cdd..af4dfbb 100644
+--- a/ARC3-Inference/inference/agent/tool_agent.py
++++ b/ARC3-Inference/inference/agent/tool_agent.py
+@@ -5209,6 +5209,14 @@ class ToolAgent:
+         preserve_thinking = _preserve_thinking_kwarg()
+         if preserve_thinking is not None:
+             kwargs["preserve_thinking"] = preserve_thinking
++        # Base reasoning effort for EVERY request (Qwen3.8 template: xhigh | medium | low).
++        # The template only injects text for xhigh and low; medium adds none. A reduced rung
++        # of the ladder below still overrides this base while it is active.
++        base_effort = os.environ.get("ARC3_REASONING_EFFORT_BASE", "").strip()
++        if base_effort:
++            if base_effort not in ("xhigh", "medium", "low"):
++                raise ValueError(f"ARC3_REASONING_EFFORT_BASE must be xhigh|medium|low, got {base_effort!r}")
++            kwargs["reasoning_effort"] = base_effort
+         ladder = _reasoning_effort_ladder()
+         rung = getattr(self, "_reasoning_effort_rung", -1)
+         if ladder and 0 <= rung < len(ladder):

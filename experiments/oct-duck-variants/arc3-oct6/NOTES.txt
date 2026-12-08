@@ -1,0 +1,74 @@
+ARC-AGI-3 (arc-prize-2026-arc-agi-3) -- working notes, written 2026-10-06 (UTC+8) / 2026-10-05 UTC
+==========================================================================================
+(Kaggle token is NOT stored anywhere; export KAGGLE_API_TOKEN in the shell before using ops.py.)
+
+STATE OF THE FIELD (public LB 2026-10-05 18:11 UTC, 3794 teams)
+- gold slots = 10 + floor(3794/500) = 17 ; rank-17 public line ~34.0 ; rank 1 Tufa 55.9 ; rank 2 Yi-Chia Chen 48.6 ; rank 3 39.3
+- >=30: 184 teams, >=32: 54, >=34: 17, >=36: 9, >=38: 4.
+- Our account (bingdongni): best public 21.49 (2026-10-04 Franzen M2 byte-identical measurement). Lifetime subs 23.
+- Deconvolution Monte-Carlo (sim_cutoff.py): private rank-17 line ~33 now (public ~34.6). Expect 35-38 by Nov 2.
+  Needed TRUE mean ~34-36 for a real gold chance (P(gold)~25% at 33.5, ~50% at ~36, ~85% at ~40). Franzen baseline true mean ~26 (SD of one run 3.9).
+- Per-run SD 3.9 is irreducible: ~30 games x per-game variance ~1500 / 55^2 = 15 -> SD 3.9 (games are bimodal).
+
+KEY FACTS
+- Competition: deadline 2026-11-02 23:59 UTC; 1 submission/day; 2 final picks; private score = original run (not re-run).
+- Weekly GPU quota resets SATURDAY 00:00 UTC -> next reset 2026-10-10 00:00 UTC (= 08:00 Beijing). Submissions' scoring runs do NOT consume quota;
+  commit ("Save & Run") runs do. Queue for RTX PRO 6000 is 8-12 h (threads 742148, 745951). Last safe submission ~Oct 30-31 (queue + 9 h run).
+- All M2 winners = Tufa Duck harness + TAAF + Qwen3.8-Flash-Next (125B total / 6B active MoE) on SGLang/vLLM, RTX PRO 6000 96GB.
+- Qwen license vs prize eligibility is an open question (745079/745837) but does not affect medals.
+
+MEASURED ON OUR BASE RUN (out/base, Franzen byte-identical, demo-25 matched budget, 7333 s):
+- mean score 42.68, 97/183 levels, 4.46M generated tokens = 609 tok/s harness-side (matches Franzen's own 609).
+- score(t): 20.9 @50%, 31.5 @70%, 35.3 @80%, 40.1 @90%, 42.7 @100% -> local elasticity of score wrt time ~0.6-0.85 (use ~0.7).
+- 6.6% of actions (gen>=4096 tok) use 62.9% of action-gap time; actions with gen>=8192 NEVER completed a level directly; P(level done within next 10 actions)
+  is 20% after short actions vs 5% after >=8192-token actions.
+- 36.9% of all tokens are spent on 16 levels that never completed; KM hazard per 10k tokens: 0.23 (age<50k) -> 0.145 (50-100k) -> 0.06 (100-200k).
+- Context at ~118k tokens: reasoning ~43%, user text ~17%, images ~13%, code ~10%, tool output ~5%, system ~4%.
+- Long thoughts are genuine spatial reasoning (zlib ratio 0.36-0.42), not repetition loops.
+
+THE BINDING CONSTRAINT = tokens per wall-clock (decode is weight-bandwidth bound: ~31 ms/step at 10 streams; MoE expert union grows with batch).
+LEVERS FOUND (all rules-compliant, no external APIs):
+ K1  Relaxed MTP acceptance: SPEC_ACCEPT_SINGLE/ACC 1.0 -> 0.3 (cell 12 of base notebook, 2 numbers). Gabriel Olympie (sglang-flashnext-sm120):
+     C1 179 -> 203 (0.5) -> 231 tok/s (0.3) at T=0.6; lossy at T>0 (draft token with target prob >= tau is force-accepted => sharper sampling). Zero VRAM cost.
+     Franzen left 1.0 (lossless). Expected +13..29 % decode throughput. Quality risk: modest sharpening / diversity loss. TEST 0.3 and 0.5.
+ EFF Qwen3.8 chat template: reasoning_effort in {xhigh(default), medium, low}; it is only a sentence at the START of the system message.
+     xhigh = "think carefully, validate key assumptions, consider plausible alternatives..."; medium = NO instruction; low = "keep thinking brief".
+     Nobody in the public notebooks changed it. Patch patches/effort-base.patch adds ARC3_REASONING_EFFORT_BASE (verified by test_effort_patch.py).
+     The harness-native ARC3_REASONING_EFFORT_LADDER steps down on finish_reason=length (resets on progress). Changing effort mid-conversation invalidates
+     the whole KV prefix (it is at token 0), so use it as a rare-event brake, or set a constant base.
+ CONC More streams: cost model says 10 -> 14 -> 16 streams gives ~+18% / +27% decode throughput but KV pool (1.0M tok) is ~87% used at 10 streams.
+ NOT WORTH IT: Gabriel fp8 dense copies (+3.6GB VRAM, eats KV pool), ARC3_HISTORY_IMAGE_KEEP (rewrites old messages each request -> kills prefix cache),
+     dense 27B+DFlash2 (C4 390 vs 428 tok/s), arm D hard cap (long thoughts are real reasoning), injection-style prompt arms (earlier arms B/E/T showed harm on deep games).
+
+EVALUATION PROTOCOL (no statistical power from single demo runs: per-game SD 15-23)
+ - bench10 profile (10 games x 25 min after an 11 min load) for MECHANISM + throughput (tok/s, accept len, tokens/action, levels per Mtok).
+ - Daily submissions are the A/B: pooled public baseline = Franzen copies mean ~26 (SD 3.9). n runs of a config -> SE 3.9/sqrt(n).
+ - Bayesian shrinkage for final picks: prior N(26,4^2) per new config, sigma=3.9 per run.
+
+FILES (all under E:\Kaggle\arc3-oct6)
+ build_variant.py  -> variants/<name>/{<name>.ipynb,kernel-metadata.json,variant.json,PROVENANCE.txt}; verify_variant.py; ops.py (push/status/fetch/submit/subs)
+ patches/effort-base.patch ; taaf/src = LF-normalised Franzen-patched harness (git repo, baseline commit) ; harness-changes.patch
+ analyze_run.py (benchmark.json + serve.log summary/compare) ; ana_*.py (base-run analyses) ; sim_cutoff.py ; sim_sched.py
+ disc/ (discussion dumps) ; nb/ (public notebooks) ; out/base (our Oct-4 base run logs, ~250MB)
+ variants built: arc3-ctl, arc3-k3, arc3-k5, arc3-em, arc3-k3em  (all bench10)
+
+CORRECTIONS / ADDITIONS (same day)
+- Demo-mode per-game clocks start AFTER the server is healthy (kernel log: server launched 50 s, "Starting benchmark" at 575.7 s). bench10 budget = 25 min + 1 min slack = 1560 s.
+  Total GPU time per bench10 commit ~ 10 min load + 26 min play + ~3 min teardown = ~40 min; smoke ~ 20 min.
+- Qwen chat template: effort text sits at the very start of the system message; 'medium' injects NOTHING. So changing effort mid-conversation flushes the whole KV prefix.
+- In-run bandit over effort was rejected: assignment unit = game (to avoid prefix flushes) -> ~110 effective samples vs large between-game heterogeneity -> cannot detect 10-20 % effects in a run.
+- Concurrency/pool tuning rejected for now: cost model says +9..18 % throughput for 12..14 streams but retention drops 11..37 % (Mamba slots cost 57 MB each); net ~ +2..3 %.
+- Literature: relaxed/typical acceptance is established (Medusa typical acceptance; TensorRT-LLM DeepSeek-R1 MTP uses relaxed acceptance in the thinking phase only, "slight accuracy drop";
+  Fuzzy SD ~2 % accuracy loss at aggressive thresholds). Our server threshold is global (also applies to code), hence test 0.3 AND 0.5.
+
+RUNBOOK (after the quota reset at 2026-10-10 00:00 UTC = 08:00 Beijing)
+  $env:KAGGLE_API_TOKEN = '<token>'        # session only, never saved
+  cd E:\Kaggle\arc3-oct6
+  python ops.py push arc3-ctl ; python ops.py push arc3-k3 ; python ops.py push arc3-k5 ; python ops.py push arc3-em     # 4 jobs, queue in parallel (2 run at once)
+  python ops.py status arc3-k3      # poll; when COMPLETE:
+  python ops.py fetch arc3-k3 ; python analyze_run.py out/arc3-ctl out/arc3-k3 out/arc3-k5 out/arc3-em
+  gates: K1 ok if ACTIVE tok/s >= ctl*1.10, accept len up >= 10 %, no crashed/zero-action games, levels/Mtok >= 0.85*ctl, no tokens/action blow-up (>1.3x ctl)
+         EM ok if tokens/action -25 % or better AND levels/Mtok >= ctl AND total levels in window >= ctl
+  first submission = best passing variant's committed version: python ops.py submit <variant> <version> "<msg>"   (1/day; never leave a verified day's slot unused)
+  then build/run full-length demo-25 for the winner:  python build_variant.py --name arc3-k3-full --accept 0.3 --profile full
+  final-2 selection rule: Bayesian shrinkage, prior N(26,4^2), sigma=3.9 per run; do NOT pick by raw max public score.

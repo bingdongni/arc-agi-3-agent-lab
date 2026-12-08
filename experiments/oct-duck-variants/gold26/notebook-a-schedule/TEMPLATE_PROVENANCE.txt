@@ -1,0 +1,81 @@
+template_owner: dfranzen
+template_kernel: dfranzen/arc-agi-3-milestone-2-solution
+template_version_id: 354090904
+template_source: https://www.kaggle.com/code/dfranzen/arc-agi-3-milestone-2-solution?scriptVersionId=354090904
+template_github: https://github.com/da-fr/arc-agi-3-solution
+template_license: competition Milestone-2 open release (public write-up + public notebook + public GitHub)
+notebook_sha256: 9dea89710a82fe8e08a01e8928515cbaa1f8b89c33fff44c9ec3592b3b0b9484
+base_sha256: db7d47edd1f657abf933856b4a3224256e22fecdaff157124d9c71f9153acafb
+adopted_utc: 2026-10-05
+generated_by: make_arm_a_notebook.py + make_arm_a_patch.py (E:/Kaggle/.research/20261003)
+
+modifications: |
+  Arm A (schedule discriminator). Built from notebook-base (arm C, sha db7d47ed) and differing in exactly one base cell plus two inserted cells.
+
+    inserted after cell 2 (the harness-patch writefile):
+      + markdown  "## 0b. Arm A: schedule discriminator patch"
+      + code      "%%writefile /kaggle/arm-a.patch"
+
+    cell 4 (setup), and only these two blocks:
+      apply block:   additionally `git apply /kaggle/arm-a.patch` after
+                     harness-changes.patch, with a newline-termination
+                     guard on both patches
+      setup_env:     'ARC3_ARM_A': 'on'   under its own banner
+
+  WHAT CHANGES. The KIND of the schedule signal, not the treatment
+  text. Arm E read ratio = work_frac/time_frac, where work_frac =
+  (N-lc)/N is levels left and time_frac = time_left/T is budget left.
+  Since work_frac <= 1 it cannot exceed R until time_frac < 1/R: at
+  R_SLIP = 3.0 it is arithmetically silent until 67% of the budget is
+  gone. Measured: 30 fires, earliest at 26% of budget remaining; the
+  eight LEVER games most in need got zero injections. Arm A reads the
+  RATE slip = ((N-lc)/max(lc,1)) * (elapsed/max(time_left,1.0)) =
+  (levels still needed per second)/(levels achieved per second). At
+  30% consumed, lc=1, N=9: stock (8/9)/0.70 = 1.27 (silent), rate
+  (8/1)*(0.30/0.70) = 3.43 (fires with 70% of the budget left).
+
+  The two treatment sentences are BYTE-IDENTICAL to arm E's, so any
+  score difference is attributable to the discriminator alone.
+
+  Frozen constants, not env-tunable, pinned by preregister_arm_a.py
+  (make_arm_a_patch.py refuses to emit if they drift):
+    _ARM_A_SLIP_T1 = 1.5     tier-1 fact
+    _ARM_A_SLIP_T2 = 3.0     tier-2 fact + escalation
+    _ARM_A_SLIP_CAP = 50.0   bound the divergence as time_left -> 0
+    _ARM_A_MIN_SECONDS_LEFT = 60.0
+    _ARM_A_MAX_PER_LEVEL = 1  (arm E shipped 2)
+    _ARM_A_MAX_PER_GAME = 2
+  None is a percentile of the 25 demo games - 1.5 and 3.0 are rate
+  multipliers with a natural reading.
+
+  The levels_remaining == 1 veto was considered and DECLINED: four
+  arm-E fires had one level left (m0r0 +71.43, sc25 -15.62, tu93
+  -27.18, vc33 +2.33) - a blanket veto buys two regressions and pays
+  with the run's largest gain.
+
+  Master flag ARC3_ARM_A only. Arm A has NO sub-flags. ARC3_DEATH_LEDGER
+  and ARC3_DEATH_REPEAT_GUARD are NOT set here (REPEAT_GUARD blocks
+  actions - the arm-T failure shape).
+
+  Everything else is byte-identical to arm C: the `bm` customization cell
+  (including the whole `if TRUE_SUBMISSION:` competition branch), the demo
+  budget formula round(532*60*25/110) == 7255, n_passes=1, the serving
+  stack, the model sources, the startup guard.
+
+  Machine    : machine_shape = NvidiaRtxPro6000 (RULE 4 - verify the
+               GRANTED GPU from the kernel log launcher line after every
+               upload and record it in GPU_ATTESTATION.md)
+  Internet   : enable_internet = false (no internet at eval time)
+  Pre-reg    : preregister_arm_a.py (MECHANISM -> GUARD -> SCORE), frozen
+               BEFORE any arm-A run exists; C3 is a HARD bar (zero
+               injections on a control winner) and C1/C2 are leading and
+               coverage. BAR_MEAN_A = 2.0 is a worth-shipping floor from
+               gold arithmetic, NOT fitted to any treatment result
+  Patch test : test_arm_a.py (rate-form behaviour on synthetic
+               trajectories) + test_arm_invariants.py (flags-off
+               identity, real git apply + py_compile)
+  Pre-reg test: test_preregister_arm_a.py (contract checks; ADOPT is
+               unreachable on score alone and on an unreadable log)
+
+  Cells changed from base: exactly one (the setup cell), and only in the
+  apply block and the env block. Asserted by the builder.

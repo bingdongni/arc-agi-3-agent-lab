@@ -1,0 +1,14 @@
+template      : our own gold26/notebook-base/arc3-base-dfranzen.ipynb (the mu~27 line, control 42.678)
+base_sha256   : db7d47edd1f657abf933856b4a3224256e22fecdaff157124d9c71f9153acafb
+notebook_sha256: 354b99b7378e3d4981529fb95545ebf7c226d5e0d7e2f4c0306e461b23f5ac82
+arm          : ARC3_MG merge - our harness x LHS public serving stack
+                (vLLM e975732 runtime + qwen3-8-flash-next-mixed-nvfp4-fp8 + MTP3 + prefix caching)
+changes vs base: cell 4 - MODEL_DIR/DRAFT_MODEL_DIR -> his model (resolver), SERVED_MODEL_NAME,
+                SERVED_MODEL_PORT 8001->1234, ARC3_MAX_ACTIVE_STREAMS 10->14;
+                cell 12 - launcher replaced: his setup_commands.json executed verbatim via bash
+                with ONE audited edit (VLLM_IMAGE_MAX_PIXELS 65536->409600 for our upscale-10 grids;
+                his cap was sized for upscale 4), after mount/GPU/disk preflight; post-proof
+                /models + /health against our client URL. ALL other cells byte-identical.
+known confound: his server-default reasoning_effort=xhigh engages (our client sends no effort kwarg
+                at ladder rung -1); part of his measured envelope, ablatable later if ADOPT.
+judgment      : judge_35b.py, frozen demo-25 ladder, control 42.678, ADOPT>=50.7 LEAN 46.7-50.7

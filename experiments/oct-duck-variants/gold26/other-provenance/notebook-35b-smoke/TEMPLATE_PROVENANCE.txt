@@ -1,0 +1,8 @@
+template      : gold26/notebook-base (arc3-base-dfranzen.ipynb)
+base_sha256   : db7d47edd1f657abf933856b4a3224256e22fecdaff157124d9c71f9153acafb
+notebook_sha256: 5ad2ee3ac3eca6c598d0eea80c2bf26f5247e67986feb47ec5a4ee28c8f6a6d4
+single variable: served model qwen3.8-flash-next-w4a16(+NEXTN draft) ->
+  cmechevalier/face-of-agi-qwen36-35b-fp8-weights (Qwen3.6-35B-A3B-FP8, fp8 e4m3, VLM, no speculative draft)
+modified cells: 4 (MODEL_DIR resolver), 12 (SPEC=False + conditional
+  auto-round/PLE flags), 16 (6-game smoke subset)
+competition branch (TRUE_SUBMISSION) byte-identical to base

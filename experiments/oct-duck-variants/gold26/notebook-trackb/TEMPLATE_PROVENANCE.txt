@@ -1,0 +1,18 @@
+template      : LHS built-on-tufa-labs-duck-harness-milestone-2 (pulled 2026-10-10)
+base_sha256   : bcfdb09a4d6704a4db669854bb466d0d89405d52e1c6fde4813efacd04555ac5
+notebook_sha256: 4a98f4d2473e51532744e2b5f7f2c8a8230ee9cdaa873dbd1bc434204682b4b0
+stack         : bundle taaf-kaggle-source v297 + runtime vllm-main-e975732-arc3
+                + model qwen3-8-flash-next-mixed-nvfp4-fp8/PyTorch/hf-mixed-mtp-nvfp4/1
+                (= the bundle's own benchmark_initial.pkl config; setup hard-requires it)
+changes vs base: (1) inserted read-only preflight cell after the input-audit cell
+                 (2) his customization hook: demo-only soft_end recompute
+                     (cell 7 freezes soft_end=2100s BEFORE the hook; v4's late
+                     target mutation starved 11/25 games; now the soft_end VARIABLE
+                     is re-derived from boot-elapsed remainder of 9900s; inert in
+                     real reruns - soft_end None when run_as_submission)
+                 (3) docker_image: his CPU sha -> kaggle-private-byod GPU sha
+                     (gpudiag 2026-10-10: his image = torch+cpu, no libnvidia-ml,
+                     nvidia-smi rc=12, no /usr/local/nvidia/lib64; vLLM/torch/CUDA
+                     all come from his runtime dataset, image only supplies
+                     python3.12+tar+driver injection)
+everything else byte-identical to his notebook.

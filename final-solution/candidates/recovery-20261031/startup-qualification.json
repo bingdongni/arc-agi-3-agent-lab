@@ -1,0 +1,17 @@
+{
+  "diagnostic_notebook_sha256": "8e802d5b4eba8b2c171a4569addcc698ae6f3172c2f7a5258b6248935ddb225c",
+  "diagnostic_reference": "bingdongni/do-not-submit-arc3-cold-start-recovery/1",
+  "kernel_metadata_sha256": "f520a1a5bd3762298194cf6fb782680a7b126ca58c9bd319b123d2e8ff86a94f",
+  "limitations": [
+    "two public environments, not hidden games",
+    "Kaggle sidecar/output-file ownership is NOT tested; Parquet assertion omitted",
+    "no private-score, formal-score or medal estimate"
+  ],
+  "notebook_sha256": "38615be809e32ad3485c5b5314f521c08e3bd92d56e638eb5f6bd972c8c3e694",
+  "output_contract": "gateway owns final Parquet; no scoring-notebook unlink or finalized-file assertion",
+  "qualified_at_utc": "2026-10-31T08:35:22.501102+00:00",
+  "scope": "startup_only_not_formal_or_private_score",
+  "source_archive_sha256": "3adbaa4dd9fd762c7e4055fa2d270f450eb2b62804a3ae5bdcd85fc3bdce1e4f",
+  "summary_sha256": "d7b3047431a6335bf239d230fee64010b63f3b7c05bf3d3dddb41934993d59ea",
+  "version_audit_sha256": "6bdf3518a05833324eb1b6aa9900e7f95141f7abfd4538afdb347cf93e6bd307"
+}

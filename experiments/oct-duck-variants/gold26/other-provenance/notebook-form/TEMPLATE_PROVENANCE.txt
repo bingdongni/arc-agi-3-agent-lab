@@ -1,0 +1,5 @@
+template      : gold26/notebook-base (arc3-base-dfranzen.ipynb)
+base_sha256   : db7d47edd1f657abf933856b4a3224256e22fecdaff157124d9c71f9153acafb
+notebook_sha256: ce55988c920302333c15d2a6b92f7256c4a7add03f57469ae213d08ead52a45a
+single variable: one inserted code cell installing D-prime slot priority
+source of D-prime: kaggle.com/code/shiiin9/affectify-arc-31-54-in-a-single-sub

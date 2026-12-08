@@ -1,0 +1,10 @@
+{
+  "checked_at_utc": "2026-11-01T00:11:45.339185+00:00",
+  "kernel_id": "bingdongni/arc3-recovery-20261031",
+  "local_notebook_sha256": "38615be809e32ad3485c5b5314f521c08e3bd92d56e638eb5f6bd972c8c3e694",
+  "policy_features": {
+    "action_evidence": true,
+    "model_checks": false
+  },
+  "state": "local_verified"
+}

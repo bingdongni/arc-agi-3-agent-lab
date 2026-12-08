@@ -1,0 +1,43 @@
+template_owner: dfranzen
+template_kernel: dfranzen/arc-agi-3-milestone-2-solution
+template_version_id: 354090904
+template_source: https://www.kaggle.com/code/dfranzen/arc-agi-3-milestone-2-solution?scriptVersionId=354090904
+template_github: https://github.com/da-fr/arc-agi-3-solution
+template_license: competition Milestone-2 open release (public write-up + public notebook + public GitHub)
+notebook_sha256: 4c53a4e9031a42ae78ea4383ad2911a410b1471cbb7eaf646e88ce2fdc4950f1
+base_sha256: db7d47edd1f657abf933856b4a3224256e22fecdaff157124d9c71f9153acafb
+adopted_utc: 2026-10-04
+retro_pinned_utc: 2026-10-05
+generated_by: make_arm_d_notebook.py + make_think_budget_patch.py (E:/Kaggle/.research/20261003)
+
+modifications: |
+  Arm D (action think-budget). Built from notebook-base (arm C, sha db7d47ed)
+  and differing in exactly one base cell plus two inserted cells.
+
+    inserted after cell 2 (the harness-patch writefile):
+      + markdown  "## 0b. Action think-budget patch"
+      + code      "%%writefile /kaggle/think-budget.patch"
+
+    setup cell, and only these two blocks:
+      apply block:   additionally `git apply /kaggle/think-budget.patch` after
+                     harness-changes.patch
+      setup_env:     'ARC3_ACTION_THINK_BUDGET': '6144'
+                     'ARC3_ACTION_THINK_RESERVE': '1024'
+                     under their own banner
+
+  Single conceptual variable: ARC3_ACTION_THINK_BUDGET - tokens of
+  deliberation allowed per ACTION across yield-resumes. Under budget the run
+  is byte-identical to arm C. At/over budget the request forces
+  tool_choice="required", clamps max_tokens to the reserve, and stops tearing
+  the turn on the token yield.
+
+  Everything else is byte-identical to arm C: the `bm` customization cell
+  (including the whole `if TRUE_SUBMISSION:` competition branch), the demo
+  budget formula round(532*60*25/110) == 7255, n_passes=1, the serving stack,
+  the model sources, the startup guard.
+
+  RETRO-PINNED 2026-10-05: this arm was built 2026-10-04 without a
+  TEMPLATE_PROVENANCE.txt and was never pushed. The file is written now, bound
+  to the notebook bytes already on disk (no rebuild), because
+  arc3_kaggle_guard.py rejects a gold26/notebook-* push without this binding
+  and test_arm_invariants.py section 10 now enforces it for every arm.

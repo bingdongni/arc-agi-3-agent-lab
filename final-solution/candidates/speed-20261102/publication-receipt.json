@@ -1,0 +1,25 @@
+{
+  "checked_at_utc": "2026-11-02T11:17:34.018550+00:00",
+  "execution_cells_sha256": "3762b8f853b3f2bb82d791ce7daf7880b47148d7b22860f8cec0d3aeef0733d2",
+  "kernel_id": "bingdongni/arc3-speed-final-20261102",
+  "local_notebook_sha256": "396a899bd4f41deb5d9200c118b40d6f8d4f304b8c5fe54acf2173d9dca234b8",
+  "policy_features": {
+    "action_evidence": true,
+    "model_checks": false
+  },
+  "remote_notebook_sha256": "3256eedd6c1ca0833398869b2aa188c5473462b3f943da3fbf75f3ab290bc679",
+  "requested_at_utc": "2026-11-02T11:17:43.721660+00:00",
+  "state": "submitted",
+  "submission_claim": {
+    "claim_id": "1174d50f0b374501b4ad214d01e3d989",
+    "claimed_at_utc": "2026-11-02T11:17:43.710545+00:00",
+    "kernel_id": "bingdongni/arc3-speed-final-20261102",
+    "notebook_sha256": "396a899bd4f41deb5d9200c118b40d6f8d4f304b8c5fe54acf2173d9dca234b8",
+    "utc_day": "2026-11-02",
+    "version": 1
+  },
+  "submission_response": {
+    "ref": 57906422
+  },
+  "version": 1
+}

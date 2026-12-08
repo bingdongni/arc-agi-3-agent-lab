@@ -1,0 +1,107 @@
+{
+  "notebook": "E:\\Kaggle\\gold26\\notebook-fable\\arc3-fable.ipynb",
+  "notebook_sha256": "e2c84928b3a1edbef2f1b19033f68853378917f3562c93898c895fb1b4cbead9",
+  "original_agent": "E:\\Kaggle\\arc3-oct6\\taaf\\src\\ARC3-Inference\\inference\\agent\\tool_agent.py",
+  "original_agent_sha256": "053556f4a2d19bbb0f04d3ecde14bad2d76abfe91e89254740b763136a5a8e82",
+  "original_agent_unchanged": true,
+  "embedded_sha256": {
+    "_FABLE_CORE_SRC": "1b2fe301a96e41399812b25b7ae282c86e3309dc42cbce1a4354349f0139f114",
+    "_FABLE_PATCH_SRC": "40afe990a43e85a2f5b5e6a93fb0022aa06b55fd9a04fdb8745be2a6c6d274af"
+  },
+  "sandbox_installation": "applied",
+  "sandbox_second_installation": "already applied",
+  "added_methods": [
+    "_fl_on",
+    "_fl_core",
+    "_fl_log",
+    "_fl_level_tokens",
+    "_fl_reset_session",
+    "_fl_sync",
+    "_fl_attempt_frames",
+    "_fl_budget",
+    "_fl_opener_lines",
+    "_fl_remove_pinned",
+    "_fl_maybe_pin",
+    "_fl_restore_pinned",
+    "_fl_forget_pin"
+  ],
+  "static_call_sites": {
+    "_fl_forget_pin": [
+      {
+        "owner": "_update_summarized_knowledge_from_step_summary",
+        "line": 3865
+      }
+    ],
+    "_fl_opener_lines": [
+      {
+        "owner": "_build_user_prompt",
+        "line": 5301
+      }
+    ],
+    "_fl_restore_pinned": [
+      {
+        "owner": "_trim_messages_for_context",
+        "line": 6758
+      }
+    ],
+    "_fl_maybe_pin": [
+      {
+        "owner": "analyze",
+        "line": 6848
+      }
+    ]
+  },
+  "isolated_hooks": {
+    "indicator_lines": 2,
+    "pin_characters": 1334,
+    "actual_log_kinds": [
+      "note",
+      "pin"
+    ],
+    "restore_and_forget": true,
+    "disabled_hook_no_content": true
+  },
+  "semantic_counterexamples": {
+    "edge_pixel_changed_but_counted_as_noop": true,
+    "false_did_nothing_text": true,
+    "detector_miss_claims_no_indicator_changed": true,
+    "shrinking_progress_bar_described_as_forced_reset": true,
+    "reset_reuses_previous_attempt_budget": true
+  },
+  "counterexample_details": {
+    "edge_action_summary": "- UP: pressed 1, changed the board 0, did nothing 1 (first at action 1)",
+    "old_attempt_budget": {
+      "kind": "row",
+      "index": 2,
+      "cap": 20,
+      "used": 3,
+      "left": 17,
+      "rate": 1.0,
+      "remaining": 17,
+      "actions": 3
+    },
+    "after_reset_cached_budget": {
+      "kind": "row",
+      "index": 2,
+      "cap": 20,
+      "used": 3,
+      "left": 17,
+      "rate": 1.0,
+      "remaining": 17,
+      "actions": 3
+    },
+    "after_reset_recomputed_budget": {
+      "kind": "row",
+      "index": 2,
+      "cap": 12,
+      "used": 6,
+      "left": 6,
+      "rate": 2.0,
+      "remaining": 3,
+      "actions": 3
+    }
+  },
+  "scope": "Reviewed methods with synthetic fixtures; no full agent import, model, GPU, official game, or hidden-mechanism test.",
+  "candidate_gameplay_effectiveness": "UNVALIDATED",
+  "candidate_eligible_for_submission": false
+}

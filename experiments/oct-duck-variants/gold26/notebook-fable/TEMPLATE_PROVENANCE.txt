@@ -1,0 +1,10 @@
+template      : gold26/notebook-temp10 (arc3-temp10.ipynb)
+base_sha256   : e46171676fd2370241a84d091b306ba15bcd073da0b09737b7591bf8aef12e23
+notebook_sha256: a1418e7edb31ac13ff0cb4871d657f2bc0eda328b6e4845109098841cb572fce
+single variable: Fable layer (ARC3_FABLE_LAYER=1)
+  - embeds verbatim FABLE_LAYER_PATCH.py (312 lines) + FABLE_LAYER_CORE.py
+    (539 lines, stdlib only) from .research/20261010/
+  - apply() dry-run against reference tool_agent.py PASSED at build time
+  - telemetry: ARC3_FABLE_LAYER_LOG=/kaggle/working/fable_layer_log.jsonl
+inherited     : temp 1.0 from the temp10 template
+NOTE: if temp10 REJECTS (<46.7), rebuild on notebook-base before pushing.

@@ -1,0 +1,19 @@
+ARC3 final candidate, October 30, 2026
+
+This candidate incorporates the Duck / ARC-AGI-3 inference harness from:
+https://github.com/Tufalabs/duck-harness
+https://github.com/da-fr/arc-agi-3-solution
+
+The frozen Franzen repository snapshot is commit
+10882e332d883af3e61616df8c8a17d03a328a75. Its Apache License 2.0 is
+included in LICENSE. Existing copyright notices remain in the source.
+This redistribution does not relicense upstream components as MIT.
+
+Local modifications include lossless evidence capture, an inspected and
+hash-verified notebook build, explicit runtime mode handling, bounded
+episode retention, and release diagnostics. Model weights, model serving
+packages and Kaggle datasets are referenced separately; their own licenses
+and competition conditions apply. They are not copied into this repository.
+
+Research references and the limits of evidence are documented in
+docs/research.md. No undisclosed method of a leading team is claimed here.

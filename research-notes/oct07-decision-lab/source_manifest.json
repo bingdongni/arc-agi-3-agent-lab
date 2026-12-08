@@ -1,0 +1,413 @@
+{
+  "generated_at_utc": "2026-10-06T18:45:46.691124+00:00",
+  "verified_snapshots": 57,
+  "evidence_bytes": 4431655,
+  "topic_metadata_retrieved": 241,
+  "topic_metadata_total_at_snapshot": 241,
+  "topic_message_responses": 18,
+  "public_notebook_accounts_queried": 26,
+  "public_notebooks_listed": 6,
+  "public_notebooks_source_snapshots": 3,
+  "scope": "Topic indexing is not reading every post. Message responses may omit pages or later replies. Account queries do not expose private solutions.",
+  "sources": [
+    {
+      "file": "astra_official.json",
+      "bytes": 23323,
+      "source_url": "https://arcprize.org/blog/astra",
+      "retrieved_at_utc": "2026-10-06T17:44:43.798984+00:00",
+      "payload_sha256": "4bbe88f05500ee6313e4d59016b7b0b7380a47c2d885ff4b8aaff90cd91e9122"
+    },
+    {
+      "file": "avo.json",
+      "bytes": 32602,
+      "source_url": "https://developer.nvidia.com/blog/nvidia-avo-reaches-100-on-arc-agi-3-demonstrating-a-frontier-level-general-purpose-architecture-for-long-horizon-autonomous-agents/",
+      "retrieved_at_utc": "2026-10-06T17:45:38.749817+00:00",
+      "payload_sha256": "5818a998617a84db12bbd079489a6b4e68f0e6694c039681159bf5a45cebdfe3"
+    },
+    {
+      "file": "code_cmechevalier_face-of-agi-arc-agi-3-rtx6000.json",
+      "bytes": 190775,
+      "source_url": "https://www.kaggle.com/code/cmechevalier/face-of-agi-arc-agi-3-rtx6000",
+      "retrieved_at_utc": "2026-10-06T18:12:02.194306+00:00",
+      "payload_sha256": "25452b3b00dabe5d5ab04d6347a4c09f6b1b9d0f6dfa778d5c9d9d390535b4c6"
+    },
+    {
+      "file": "code_lordhansolo_built-on-tufa-labs-duck-harness-milestone-2.json",
+      "bytes": 19348,
+      "source_url": "https://www.kaggle.com/code/lordhansolo/built-on-tufa-labs-duck-harness-milestone-2",
+      "retrieved_at_utc": "2026-10-06T17:59:13.662503+00:00",
+      "payload_sha256": "9df86b00bc4cbac245a881dd39cfeab51f189f285c8511c4d8e9753c27f5a8e6"
+    },
+    {
+      "file": "code_richardcsaky_arc-agi-3-milestone-2-submission.json",
+      "bytes": 4773,
+      "source_url": "https://www.kaggle.com/code/richardcsaky/arc-agi-3-milestone-2-submission",
+      "retrieved_at_utc": "2026-10-06T17:59:13.728477+00:00",
+      "payload_sha256": "b0c8dcde13a65c76265eb8e82b75d7426aeec1913b433251fc1308b89db2ce78"
+    },
+    {
+      "file": "competition_mode.json",
+      "bytes": 1633,
+      "source_url": "https://docs.arcprize.org/toolkit/competition_mode.md",
+      "retrieved_at_utc": "2026-10-06T17:50:01.904148+00:00",
+      "payload_sha256": "db5b0d652a6b2907e3846e514edfc77b4eb3f3e9d4f10ba67a2ba6b3b4f6e07c"
+    },
+    {
+      "file": "daniel_writeup.json",
+      "bytes": 35286,
+      "source_url": "https://raw.githubusercontent.com/da-fr/arc-agi-3-solution/main/WRITEUP.md",
+      "retrieved_at_utc": "2026-10-06T17:44:44.000071+00:00",
+      "payload_sha256": "39ed66480d2eab87322787fdd8afbb2d7c118cedf9222f6d4aa97efdb6882778"
+    },
+    {
+      "file": "dual_control_diffusion.json",
+      "bytes": 12976,
+      "source_url": "https://arxiv.org/abs/2502.09918",
+      "retrieved_at_utc": "2026-10-06T18:07:19.472063+00:00",
+      "payload_sha256": "f902a2eacee29884e5062b990704f336e9ac4dbe5db49a8059df636c80fe2b53"
+    },
+    {
+      "file": "ewm.json",
+      "bytes": 12767,
+      "source_url": "https://arxiv.org/abs/2605.05138",
+      "retrieved_at_utc": "2026-10-06T17:49:33.966438+00:00",
+      "payload_sha256": "372aaed2367b4bcda49495ed76a17044920e29f7be13da4e2bf60d01467d3691"
+    },
+    {
+      "file": "hardware.json",
+      "bytes": 225457,
+      "source_url": "https://docs.cloud.google.com/compute/docs/accelerator-optimized-machines",
+      "retrieved_at_utc": "2026-10-06T17:50:02.283524+00:00",
+      "payload_sha256": "5c73d34493799989ef05ddf422a42978defdc4754f820398b6d501cd9a54a3bc"
+    },
+    {
+      "file": "ids.json",
+      "bytes": 13323,
+      "source_url": "https://arxiv.org/abs/1403.5556",
+      "retrieved_at_utc": "2026-10-06T17:49:34.132990+00:00",
+      "payload_sha256": "7094df57b0f7e02a4126ee2179f761c8b373084f27e858bc4e1ecac945c2f460"
+    },
+    {
+      "file": "kepler.json",
+      "bytes": 12058,
+      "source_url": "https://arxiv.org/abs/2610.00834",
+      "retrieved_at_utc": "2026-10-06T17:46:11.504122+00:00",
+      "payload_sha256": "36a594bc6044dc503d28530ad6e5c100f60262be226ebd6b8ba58a7a183cd748"
+    },
+    {
+      "file": "kepler_full.json",
+      "bytes": 63194,
+      "source_url": "https://arxiv.org/html/2610.00834",
+      "retrieved_at_utc": "2026-10-06T17:50:43.535437+00:00",
+      "payload_sha256": "9ea4e710a552b0522794b30f366db7fc3cb7e2de06242527683a04b7b3268e8b"
+    },
+    {
+      "file": "leaderboard_top100.json",
+      "bytes": 15595,
+      "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/leaderboard",
+      "retrieved_at_utc": "2026-10-06T17:44:46.634179+00:00",
+      "payload_sha256": "1b28d98a7ddd509b5cadf040ac468d6b08318ef20223247ac21478d6605feff5"
+    },
+    {
+      "file": "lohit_writeup.json",
+      "bytes": 11164,
+      "source_url": "https://raw.githubusercontent.com/LohitSiriki/arc-agi-3-milestone2-solution/main/WRITEUP.md",
+      "retrieved_at_utc": "2026-10-06T17:45:38.274001+00:00",
+      "payload_sha256": "5e6736bf1d921c39208862750be18fa1227129d9b3a0d817f5edabe737196c82"
+    },
+    {
+      "file": "lord_writeup.json",
+      "bytes": 541,
+      "source_url": "https://www.kaggle.com/writeups/lordhansolo/arc-agi-3-milestone-2",
+      "retrieved_at_utc": "2026-10-06T18:03:44.554831+00:00",
+      "payload_sha256": "654eadc3ba151aa39e8eec956e16ec4505236d38854158eed402fb3f0759bfec"
+    },
+    {
+      "file": "metareasoning.json",
+      "bytes": 13107,
+      "source_url": "https://arxiv.org/abs/1207.5879",
+      "retrieved_at_utc": "2026-10-06T17:49:34.351426+00:00",
+      "payload_sha256": "f3ce9a19ce7c2ee12d8492133941431e287aa7fabb3251c1c83ba1e09ca97d25"
+    },
+    {
+      "file": "methodology.json",
+      "bytes": 8553,
+      "source_url": "https://docs.arcprize.org/methodology",
+      "retrieved_at_utc": "2026-10-06T18:27:00.871437+00:00",
+      "payload_sha256": "527958f9128f878cb933b68cff9d578d42b1fb1d72b3da7878ab53a582326c8d"
+    },
+    {
+      "file": "output_arc3-a-schedule.json",
+      "bytes": 123978,
+      "source_url": "https://www.kaggle.com/code/bingdongni/arc3-a-schedule",
+      "retrieved_at_utc": "2026-10-06T17:55:28.920898+00:00",
+      "payload_sha256": "2c3b47ebfcb51c489a3faa2d9f6dcde213cc337a940988034bc8a963c2a9c063"
+    },
+    {
+      "file": "output_arc3-fable.json",
+      "bytes": 19396,
+      "source_url": "https://www.kaggle.com/code/bingdongni/arc3-fable",
+      "retrieved_at_utc": "2026-10-06T17:55:29.219427+00:00",
+      "payload_sha256": "e3441fd2b4901668c178d2caca20a32a0eb5cb49553cca2996eb8f44846a9fb7"
+    },
+    {
+      "file": "predictive_state.json",
+      "bytes": 12841,
+      "source_url": "https://arxiv.org/abs/1207.4167",
+      "retrieved_at_utc": "2026-10-06T17:49:34.078840+00:00",
+      "payload_sha256": "31429b97e9b36c10aae4534d4be11b2fa6c6cebdf1372613ca5a156b3914b97d"
+    },
+    {
+      "file": "public_kernels.json",
+      "bytes": 4724,
+      "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/code",
+      "retrieved_at_utc": "2026-10-06T17:52:35.293509+00:00",
+      "payload_sha256": "c27a09135bfa3a7fdfee069e46655c760772bdbe59628a0146900265775f6502"
+    },
+    {
+      "file": "run_arc3-a-schedule.json",
+      "bytes": 1602499,
+      "source_url": "https://www.kaggle.com/code/bingdongni/arc3-a-schedule",
+      "retrieved_at_utc": "2026-10-06T18:06:26.727689+00:00",
+      "payload_sha256": "27c623ee94dbd52a2d67ece074eede6dfb59573d16577842cda04d489b4908c1"
+    },
+    {
+      "file": "shakeup_atlas_table.json",
+      "bytes": 902511,
+      "source_url": "https://www.kaggle.com/datasets/georgymamarin/kaggle-shakeup-atlas?datasetVersionNumber=9",
+      "retrieved_at_utc": "2026-10-06T17:59:17.211068+00:00",
+      "payload_sha256": "0e20ab621aa74181d1265fec722a21a8b7da535aae59b22ac9e18b80ae65881c"
+    },
+    {
+      "file": "syntra.json",
+      "bytes": 12874,
+      "source_url": "https://arxiv.org/abs/2509.17393",
+      "retrieved_at_utc": "2026-10-06T17:49:33.961691+00:00",
+      "payload_sha256": "f50ece9d52d60a03bb1d22f3db7be67953802d2e4a28fe1820eb377dbaea5052"
+    },
+    {
+      "file": "task_oriented_control.json",
+      "bytes": 12767,
+      "source_url": "https://arxiv.org/abs/2609.19378",
+      "retrieved_at_utc": "2026-10-06T18:07:19.404637+00:00",
+      "payload_sha256": "2c3d833b708718a1c6f8ced510b5859fea2d90808f21666a5d9661364a2c2801"
+    },
+    {
+      "file": "task_oriented_full.json",
+      "bytes": 67877,
+      "source_url": "https://arxiv.org/html/2609.19378v1",
+      "retrieved_at_utc": "2026-10-06T18:12:00.450981+00:00",
+      "payload_sha256": "236db5a29e8ca09a37b4baeec7b93eb11036587adcad9234f7116fa1a59518bd"
+    },
+    {
+      "file": "topic_687655.json",
+      "bytes": 2045,
+      "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/687655",
+      "retrieved_at_utc": "2026-10-06T17:59:14.739268+00:00",
+      "payload_sha256": "68feeeebc2530d75a985a3f40d0f28a6b17c67c4e8304f24f0d445840be1ef72"
+    },
+    {
+      "file": "topic_697944.json",
+      "bytes": 6018,
+      "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/697944",
+      "retrieved_at_utc": "2026-10-06T17:59:13.282080+00:00",
+      "payload_sha256": "5f4280f5ad644b243af4ba2e513157c8dd22332a8d382223f4e8c87f1bf3f1d2"
+    },
+    {
+      "file": "topic_717133.json",
+      "bytes": 45562,
+      "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/717133",
+      "retrieved_at_utc": "2026-10-06T17:59:28.398300+00:00",
+      "payload_sha256": "d313603cb29fe7d8ebf46b1f8e49886312e495c2d8edf72bc96b88ea7171fff1"
+    },
+    {
+      "file": "topic_727119.json",
+      "bytes": 12966,
+      "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/727119",
+      "retrieved_at_utc": "2026-10-06T17:59:17.796715+00:00",
+      "payload_sha256": "96e05ead9d8da102939ab90affa6545fd9815de3cff3893a4c09a85ba8a98515"
+    },
+    {
+      "file": "topic_729985.json",
+      "bytes": 4259,
+      "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/729985",
+      "retrieved_at_utc": "2026-10-06T17:46:13.311353+00:00",
+      "payload_sha256": "289d888da991a619ff119f5ad84cfe08a273b6dcc2adbbcd23c2da91ede8bf78"
+    },
+    {
+      "file": "topic_732854.json",
+      "bytes": 45151,
+      "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/732854",
+      "retrieved_at_utc": "2026-10-06T17:59:26.799868+00:00",
+      "payload_sha256": "1f8f88eec3be5a40858431e3a360213fc0714ef751d87820fe942ede0abeecc4"
+    },
+    {
+      "file": "topic_738762.json",
+      "bytes": 5143,
+      "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/738762",
+      "retrieved_at_utc": "2026-10-06T17:59:16.158859+00:00",
+      "payload_sha256": "f284e527cd80d20e905fcaf89832deda7dfb43ec351c4c2de5ad45800f8e2a9e"
+    },
+    {
+      "file": "topic_739047.json",
+      "bytes": 9752,
+      "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/739047",
+      "retrieved_at_utc": "2026-10-06T17:59:19.424011+00:00",
+      "payload_sha256": "5347ba3f203a63c988adecdb4206ccd6149bd675b4cc1bb3b550ac4b0ae5d7e0"
+    },
+    {
+      "file": "topic_742801.json",
+      "bytes": 30097,
+      "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/742801",
+      "retrieved_at_utc": "2026-10-06T17:46:16.410425+00:00",
+      "payload_sha256": "f7b15bb0dc4d1c0360fdced5284bd7bf515350440087b5a8cac9035f28fb619d"
+    },
+    {
+      "file": "topic_743319.json",
+      "bytes": 9674,
+      "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/743319",
+      "retrieved_at_utc": "2026-10-06T17:59:21.023643+00:00",
+      "payload_sha256": "e837268bbe71340c7e93bf6ba8c976f2cf9f6283c45344b3a49b1b4b3efec586"
+    },
+    {
+      "file": "topic_743723.json",
+      "bytes": 19639,
+      "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/743723",
+      "retrieved_at_utc": "2026-10-06T17:46:14.954850+00:00",
+      "payload_sha256": "f1380381d6cddac5ff121dcf19196cadce5e7ab770d8bf2dc08990f5a15d6159"
+    },
+    {
+      "file": "topic_744792.json",
+      "bytes": 55356,
+      "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/744792",
+      "retrieved_at_utc": "2026-10-06T17:46:13.492969+00:00",
+      "payload_sha256": "d62e346cca0482b7e3ea824b6ff8822d878886f4ec8722d4e3ac47b6602b4b9f"
+    },
+    {
+      "file": "topic_744995.json",
+      "bytes": 4872,
+      "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/744995",
+      "retrieved_at_utc": "2026-10-06T17:59:22.658710+00:00",
+      "payload_sha256": "e1badff1866f489b68de29ea6d5170acb769f7f3f202bb28efd7a507235decaa"
+    },
+    {
+      "file": "topic_745062.json",
+      "bytes": 4127,
+      "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/745062",
+      "retrieved_at_utc": "2026-10-06T17:46:16.111774+00:00",
+      "payload_sha256": "24b8bfb171eac7247461cccb77749bc4940f91083033dcf2edc1531f358de1f2"
+    },
+    {
+      "file": "topic_745654.json",
+      "bytes": 6722,
+      "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/745654",
+      "retrieved_at_utc": "2026-10-06T17:46:14.703697+00:00",
+      "payload_sha256": "8bfe41b3475f8985ccb706cfb92d899246fd84a654adcc978d4fa42a2ba0e8b6"
+    },
+    {
+      "file": "topic_745692.json",
+      "bytes": 1451,
+      "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/745692",
+      "retrieved_at_utc": "2026-10-06T17:46:17.499225+00:00",
+      "payload_sha256": "fdfdcfb09bed10a815194268ec7cd0884c9f822ea33d13696f8adb2fcee42877"
+    },
+    {
+      "file": "topic_745951.json",
+      "bytes": 1562,
+      "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/745951",
+      "retrieved_at_utc": "2026-10-06T17:59:25.387215+00:00",
+      "payload_sha256": "ae2be451ffc91e2cfd5f08018f6ebc982ff37d9399bc34c2a2343c63c634ec63"
+    },
+    {
+      "file": "topic_746010.json",
+      "bytes": 10488,
+      "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion/746010",
+      "retrieved_at_utc": "2026-10-06T17:59:24.006923+00:00",
+      "payload_sha256": "7d8fc6e25b82a1b0062b5d79994a05056708907321583ae672fddfd02678cc75"
+    },
+    {
+      "file": "topics.json",
+      "bytes": 83519,
+      "source_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/discussion",
+      "retrieved_at_utc": "2026-10-06T17:45:04.335970+00:00",
+      "payload_sha256": "ef4b9e7096e6cda187bfcac41138f5576cad6359600acd849d0e3e8d6743f8e9"
+    },
+    {
+      "file": "tycho.json",
+      "bytes": 201237,
+      "source_url": "https://arxiv.org/html/2607.28287",
+      "retrieved_at_utc": "2026-10-06T17:45:39.679748+00:00",
+      "payload_sha256": "2d14768889000f497949e8c4f7dc4ea28e2fc48e7ca15de23762314590eca9e7"
+    },
+    {
+      "file": "value_equivalence_abstract.json",
+      "bytes": 14075,
+      "source_url": "https://arxiv.org/abs/2011.03506v1",
+      "retrieved_at_utc": "2026-10-06T18:38:15.636239+00:00",
+      "payload_sha256": "a519f2b0b51bcead56cdb28ac36f048e260171ccd427e0c56a6b3edaa9e7cff6"
+    },
+    {
+      "file": "value_equivalence_full.json",
+      "bytes": 167502,
+      "source_url": "https://arxiv.org/html/2011.03506v1",
+      "retrieved_at_utc": "2026-10-06T18:38:16.236475+00:00",
+      "payload_sha256": "aba5958575126886979a73fb6292d66947aeeed66d5e98c2ebac5e8ceafbf990"
+    },
+    {
+      "file": "vista.json",
+      "bytes": 104520,
+      "source_url": "https://vista-research.github.io/",
+      "retrieved_at_utc": "2026-10-06T17:44:44.566071+00:00",
+      "payload_sha256": "1800cf3276ac7a8060371991d7f2659b8a6be86b9034c0e105f323d1ac717ced"
+    },
+    {
+      "file": "vista_abstract.json",
+      "bytes": 12511,
+      "source_url": "https://arxiv.org/abs/2610.02200",
+      "retrieved_at_utc": "2026-10-06T17:49:34.029534+00:00",
+      "payload_sha256": "61f062effe2a1a3cf7c7abaddd5308696dfad02c2bb3926e0e35e757dccaa901"
+    },
+    {
+      "file": "vista_code.json",
+      "bytes": 6361,
+      "source_url": "https://raw.githubusercontent.com/joshhhhhan/VISTA/main/README.md",
+      "retrieved_at_utc": "2026-10-06T17:50:43.499629+00:00",
+      "payload_sha256": "aaaa22c6d9d7ca3215eb58df4d7ebca40917986485470cfab817d5112e4a5772"
+    },
+    {
+      "file": "vista_controller.json",
+      "bytes": 35064,
+      "source_url": "https://raw.githubusercontent.com/joshhhhhan/VISTA/c97c354f0a8948256545a3e8850a1848f8e5b8c1/src/vista/benchmarks/arc3/codex/controller.py",
+      "retrieved_at_utc": "2026-10-06T18:12:00.213538+00:00",
+      "payload_sha256": "f256e036739d0e1c4da1d60e02986b89b7ff6e280194ad527b1bc2b688f3fd4d"
+    },
+    {
+      "file": "vista_repo.json",
+      "bytes": 5886,
+      "source_url": "https://api.github.com/repos/joshhhhhan/VISTA",
+      "retrieved_at_utc": "2026-10-06T18:03:44.883359+00:00",
+      "payload_sha256": "ed445f220f08a33b718884370c8d3875d25da90b59e092864fe8b99ffa479d15"
+    },
+    {
+      "file": "vista_runtime.json",
+      "bytes": 25961,
+      "source_url": "https://raw.githubusercontent.com/joshhhhhan/VISTA/c97c354f0a8948256545a3e8850a1848f8e5b8c1/src/vista/core/runtime.py",
+      "retrieved_at_utc": "2026-10-06T18:12:00.758131+00:00",
+      "payload_sha256": "569af436c218577839ea6f5b09e1b8294854988800e66626e55127a65991486d"
+    },
+    {
+      "file": "vista_tree.json",
+      "bytes": 32091,
+      "source_url": "https://api.github.com/repos/joshhhhhan/VISTA/git/trees/main?recursive=1",
+      "retrieved_at_utc": "2026-10-06T18:10:53.615393+00:00",
+      "payload_sha256": "eb55f0a58f16224cb34706bdee38a8247587aae9a4af371cb2fdf4feb32daa2f"
+    },
+    {
+      "file": "worldcoder_abstract.json",
+      "bytes": 12102,
+      "source_url": "https://arxiv.org/abs/2402.12275",
+      "retrieved_at_utc": "2026-10-06T17:46:11.506126+00:00",
+      "payload_sha256": "31d72e029968894b06697ad46748b3c93e48bf7769d3f4aa428b95d66b5badb6"
+    }
+  ]
+}

@@ -1,0 +1,3606 @@
+{
+  "generated_at_utc": "2026-10-06T18:59:45.938556+00:00",
+  "score_oracle": {
+    "wheel_sha256": "aeca1663db342e91cb8fc96cf0c83e2fa39db1640bc1298e80a8d522e3af70f3",
+    "verified_cases": 512
+  },
+  "runs": [
+    {
+      "source_path": "E:\\Kaggle\\arc3-oct6\\out\\base\\benchmark.json",
+      "source_sha256": "90723726c48fc901e069459ed527302ab7c50415f92a93f0d0a1c3e7a7e93042",
+      "usable": true,
+      "label": "duck-harness-kaggle",
+      "games": 25,
+      "outer_seconds": 7333.180067,
+      "states": {
+        "gave_up": 17,
+        "won": 8
+      },
+      "mean_score": 42.67797208038478,
+      "completion_ceiling": 46.237806637806635,
+      "recoverable_efficiency_loss_at_fixed_completions": 3.5598345574218584,
+      "completed_levels": 97,
+      "total_levels": 183,
+      "zero_score_games": 2,
+      "full_games": 8,
+      "recorded_tokens": 4463390,
+      "token_score_correlation_descriptive_only": 0.05361044678845169,
+      "resampling": {
+        "mean": 42.67797208038478,
+        "catalog_reweighting_p025_p975": [
+          26.89902291204089,
+          59.236613428028555
+        ],
+        "scope": "Resampling of recorded demo games; not an interval for hidden-game performance."
+      },
+      "trace_issues": [
+        {
+          "game_id": "sk48-d8078629",
+          "kind": "token counters differ",
+          "history_plus_final": 121888,
+          "solver_note": 122563
+        },
+        {
+          "game_id": "tn36-ef4dde99",
+          "kind": "token counters differ",
+          "history_plus_final": 140461,
+          "solver_note": 141207
+        },
+        {
+          "game_id": "cn04-2fe56bfb",
+          "kind": "token counters differ",
+          "history_plus_final": 232007,
+          "solver_note": 236786
+        },
+        {
+          "game_id": "dc22-fdcac232",
+          "kind": "token counters differ",
+          "history_plus_final": 316484,
+          "solver_note": 325831
+        },
+        {
+          "game_id": "ka59-38d34dbb",
+          "kind": "token counters differ",
+          "history_plus_final": 177976,
+          "solver_note": 182116
+        },
+        {
+          "game_id": "wa30-ee6fef47",
+          "kind": "token counters differ",
+          "history_plus_final": 137654,
+          "solver_note": 153483
+        },
+        {
+          "game_id": "vc33-5430563c",
+          "kind": "token counters differ",
+          "history_plus_final": 230896,
+          "solver_note": 235375
+        },
+        {
+          "game_id": "lf52-271a04aa",
+          "kind": "token counters differ",
+          "history_plus_final": 138039,
+          "solver_note": 140870
+        },
+        {
+          "game_id": "sp80-589a99af",
+          "kind": "token counters differ",
+          "history_plus_final": 150819,
+          "solver_note": 161625
+        },
+        {
+          "game_id": "re86-8af5384d",
+          "kind": "token counters differ",
+          "history_plus_final": 142962,
+          "solver_note": 155532
+        },
+        {
+          "game_id": "s5i5-18d95033",
+          "kind": "token counters differ",
+          "history_plus_final": 164023,
+          "solver_note": 166631
+        },
+        {
+          "game_id": "ls20-9607627b",
+          "kind": "token counters differ",
+          "history_plus_final": 153036,
+          "solver_note": 154272
+        },
+        {
+          "game_id": "g50t-5849a774",
+          "kind": "token counters differ",
+          "history_plus_final": 196390,
+          "solver_note": 201453
+        }
+      ],
+      "per_game": [
+        {
+          "game_id": "sk48-d8078629",
+          "state": "gave_up",
+          "levels": 8,
+          "done": 0,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 121888,
+          "solver_note_tokens": 122563,
+          "actions": 130,
+          "history_count": 130,
+          "history_aligned": true,
+          "wallclock_seconds": 7297.913160908,
+          "completions": [],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": false,
+              "recorded_tokens_lower_bound": 121888,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "tn36-ef4dde99",
+          "state": "gave_up",
+          "levels": 7,
+          "done": 1,
+          "score": 3.5714285714285716,
+          "completion_ceiling": 3.5714285714285716,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 140461,
+          "solver_note_tokens": 141207,
+          "actions": 124,
+          "history_count": 124,
+          "history_aligned": true,
+          "wallclock_seconds": 7269.787743510001,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 229.945440277,
+              "actions": 14
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 15096
+            },
+            {
+              "level": 2,
+              "completed": false,
+              "recorded_tokens_lower_bound": 125365,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "m0r0-492f87ba",
+          "state": "gave_up",
+          "levels": 6,
+          "done": 0,
+          "score": 0.0,
+          "completion_ceiling": 0.0,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 110155,
+          "solver_note_tokens": 110155,
+          "actions": 80,
+          "history_count": 80,
+          "history_aligned": true,
+          "wallclock_seconds": 7257.004900665,
+          "completions": [],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": false,
+              "recorded_tokens_lower_bound": 110155,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "bp35-0a0ad940",
+          "state": "gave_up",
+          "levels": 9,
+          "done": 2,
+          "score": 4.342155216942149,
+          "completion_ceiling": 6.666666666666667,
+          "efficiency_loss": 2.3245114497245183,
+          "recorded_tokens": 225483,
+          "solver_note_tokens": 225483,
+          "actions": 90,
+          "history_count": 90,
+          "history_aligned": true,
+          "wallclock_seconds": 7255.968649045999,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1041.1211556219998,
+              "actions": 32
+            },
+            {
+              "level": 2,
+              "seconds": 7127.814635385001,
+              "actions": 55
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 64722
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 153798
+            },
+            {
+              "level": 3,
+              "completed": false,
+              "recorded_tokens_lower_bound": 6963,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "cn04-2fe56bfb",
+          "state": "gave_up",
+          "levels": 6,
+          "done": 4,
+          "score": 47.61904761904762,
+          "completion_ceiling": 47.61904761904762,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 232007,
+          "solver_note_tokens": 236786,
+          "actions": 174,
+          "history_count": 174,
+          "history_aligned": true,
+          "wallclock_seconds": 7256.869453844001,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 109.33899641500011,
+              "actions": 14
+            },
+            {
+              "level": 2,
+              "seconds": 4464.001769848001,
+              "actions": 58
+            },
+            {
+              "level": 3,
+              "seconds": 5082.058282159,
+              "actions": 28
+            },
+            {
+              "level": 4,
+              "seconds": 5838.644094108,
+              "actions": 49
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 6582
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 59818
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 39355
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 45405
+            },
+            {
+              "level": 5,
+              "completed": false,
+              "recorded_tokens_lower_bound": 80847,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "dc22-fdcac232",
+          "state": "gave_up",
+          "levels": 6,
+          "done": 4,
+          "score": 41.802975579199355,
+          "completion_ceiling": 47.61904761904762,
+          "efficiency_loss": 5.816072039848265,
+          "recorded_tokens": 316484,
+          "solver_note_tokens": 325831,
+          "actions": 361,
+          "history_count": 361,
+          "history_aligned": true,
+          "wallclock_seconds": 7283.761417562,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1605.385873845,
+              "actions": 38
+            },
+            {
+              "level": 2,
+              "seconds": 3017.1196006499995,
+              "actions": 61
+            },
+            {
+              "level": 3,
+              "seconds": 3873.3394058269996,
+              "actions": 59
+            },
+            {
+              "level": 4,
+              "seconds": 5116.366325379,
+              "actions": 143
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 46824
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 30309
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 53995
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 68888
+            },
+            {
+              "level": 5,
+              "completed": false,
+              "recorded_tokens_lower_bound": 116468,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "tu93-0768757b",
+          "state": "won",
+          "levels": 9,
+          "done": 9,
+          "score": 100.0,
+          "completion_ceiling": 100.0,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 237519,
+          "solver_note_tokens": 237519,
+          "actions": 201,
+          "history_count": 201,
+          "history_aligned": true,
+          "wallclock_seconds": 5324.213950961,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 205.6564566709999,
+              "actions": 18
+            },
+            {
+              "level": 2,
+              "seconds": 692.1657603799999,
+              "actions": 15
+            },
+            {
+              "level": 3,
+              "seconds": 966.0465797969998,
+              "actions": 19
+            },
+            {
+              "level": 4,
+              "seconds": 2776.494658969,
+              "actions": 21
+            },
+            {
+              "level": 5,
+              "seconds": 3037.924912515,
+              "actions": 29
+            },
+            {
+              "level": 6,
+              "seconds": 3622.11009261,
+              "actions": 28
+            },
+            {
+              "level": 7,
+              "seconds": 3901.9216579589993,
+              "actions": 14
+            },
+            {
+              "level": 8,
+              "seconds": 4392.381317955999,
+              "actions": 27
+            },
+            {
+              "level": 9,
+              "seconds": 5323.572082031,
+              "actions": 30
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 12924
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 33083
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 15724
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 16266
+            },
+            {
+              "level": 5,
+              "completed": true,
+              "recorded_tokens": 16391
+            },
+            {
+              "level": 6,
+              "completed": true,
+              "recorded_tokens": 38301
+            },
+            {
+              "level": 7,
+              "completed": true,
+              "recorded_tokens": 17166
+            },
+            {
+              "level": 8,
+              "completed": true,
+              "recorded_tokens": 29554
+            },
+            {
+              "level": 9,
+              "completed": true,
+              "recorded_tokens": 58110
+            }
+          ]
+        },
+        {
+          "game_id": "lp85-305b61c3",
+          "state": "won",
+          "levels": 8,
+          "done": 8,
+          "score": 100.0,
+          "completion_ceiling": 100.0,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 151293,
+          "solver_note_tokens": 151293,
+          "actions": 152,
+          "history_count": 152,
+          "history_aligned": true,
+          "wallclock_seconds": 5921.695725574,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 145.13246487800006,
+              "actions": 5
+            },
+            {
+              "level": 2,
+              "seconds": 347.629379684,
+              "actions": 14
+            },
+            {
+              "level": 3,
+              "seconds": 665.4004367580001,
+              "actions": 26
+            },
+            {
+              "level": 4,
+              "seconds": 2908.777712876,
+              "actions": 17
+            },
+            {
+              "level": 5,
+              "seconds": 3032.9588872289996,
+              "actions": 11
+            },
+            {
+              "level": 6,
+              "seconds": 3511.067424959,
+              "actions": 29
+            },
+            {
+              "level": 7,
+              "seconds": 3840.5001785570003,
+              "actions": 22
+            },
+            {
+              "level": 8,
+              "seconds": 5920.884368884,
+              "actions": 28
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 9078
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 15075
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 21766
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 25331
+            },
+            {
+              "level": 5,
+              "completed": true,
+              "recorded_tokens": 8152
+            },
+            {
+              "level": 6,
+              "completed": true,
+              "recorded_tokens": 30709
+            },
+            {
+              "level": 7,
+              "completed": true,
+              "recorded_tokens": 20468
+            },
+            {
+              "level": 8,
+              "completed": true,
+              "recorded_tokens": 20714
+            }
+          ]
+        },
+        {
+          "game_id": "ka59-38d34dbb",
+          "state": "gave_up",
+          "levels": 7,
+          "done": 3,
+          "score": 13.784769106130165,
+          "completion_ceiling": 21.428571428571427,
+          "efficiency_loss": 7.643802322441262,
+          "recorded_tokens": 177976,
+          "solver_note_tokens": 182116,
+          "actions": 418,
+          "history_count": 418,
+          "history_aligned": true,
+          "wallclock_seconds": 7332.759678834,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 312.47611094499985,
+              "actions": 26
+            },
+            {
+              "level": 2,
+              "seconds": 860.6176098139999,
+              "actions": 85
+            },
+            {
+              "level": 3,
+              "seconds": 3000.345658361,
+              "actions": 138
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 20491
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 36541
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 39176
+            },
+            {
+              "level": 4,
+              "completed": false,
+              "recorded_tokens_lower_bound": 81768,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "wa30-ee6fef47",
+          "state": "gave_up",
+          "levels": 9,
+          "done": 1,
+          "score": 2.2222222222222223,
+          "completion_ceiling": 2.2222222222222223,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 137654,
+          "solver_note_tokens": 153483,
+          "actions": 189,
+          "history_count": 189,
+          "history_aligned": true,
+          "wallclock_seconds": 7325.341153502,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 648.3141595269999,
+              "actions": 70
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 42446
+            },
+            {
+              "level": 2,
+              "completed": false,
+              "recorded_tokens_lower_bound": 95208,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "vc33-5430563c",
+          "state": "gave_up",
+          "levels": 7,
+          "done": 6,
+          "score": 72.67372134038801,
+          "completion_ceiling": 75.0,
+          "efficiency_loss": 2.3262786596119867,
+          "recorded_tokens": 230896,
+          "solver_note_tokens": 235375,
+          "actions": 250,
+          "history_count": 250,
+          "history_aligned": true,
+          "wallclock_seconds": 7255.878882513,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1146.3535341799998,
+              "actions": 21
+            },
+            {
+              "level": 2,
+              "seconds": 1363.1912385209998,
+              "actions": 12
+            },
+            {
+              "level": 3,
+              "seconds": 1744.696312099,
+              "actions": 24
+            },
+            {
+              "level": 4,
+              "seconds": 6100.320021082,
+              "actions": 90
+            },
+            {
+              "level": 5,
+              "seconds": 6927.518017364,
+              "actions": 83
+            },
+            {
+              "level": 6,
+              "seconds": 7130.194098628001,
+              "actions": 20
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 13344
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 13916
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 26584
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 115622
+            },
+            {
+              "level": 5,
+              "completed": true,
+              "recorded_tokens": 48423
+            },
+            {
+              "level": 6,
+              "completed": true,
+              "recorded_tokens": 13007
+            },
+            {
+              "level": 7,
+              "completed": false,
+              "recorded_tokens_lower_bound": 0,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "lf52-271a04aa",
+          "state": "gave_up",
+          "levels": 10,
+          "done": 1,
+          "score": 1.8181818181818181,
+          "completion_ceiling": 1.8181818181818181,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 138039,
+          "solver_note_tokens": 140870,
+          "actions": 82,
+          "history_count": 82,
+          "history_aligned": true,
+          "wallclock_seconds": 7319.597169549001,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 291.822394949,
+              "actions": 17
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 18906
+            },
+            {
+              "level": 2,
+              "completed": false,
+              "recorded_tokens_lower_bound": 119133,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "r11l-495a7899",
+          "state": "won",
+          "levels": 6,
+          "done": 6,
+          "score": 100.0,
+          "completion_ceiling": 100.0,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 218156,
+          "solver_note_tokens": 218156,
+          "actions": 123,
+          "history_count": 123,
+          "history_aligned": true,
+          "wallclock_seconds": 6283.412079678,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1112.08764842,
+              "actions": 3
+            },
+            {
+              "level": 2,
+              "seconds": 4319.988405854,
+              "actions": 19
+            },
+            {
+              "level": 3,
+              "seconds": 4482.019864225,
+              "actions": 13
+            },
+            {
+              "level": 4,
+              "seconds": 4633.238067642,
+              "actions": 15
+            },
+            {
+              "level": 5,
+              "seconds": 5614.383920474,
+              "actions": 44
+            },
+            {
+              "level": 6,
+              "seconds": 6282.7656123589995,
+              "actions": 29
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 10472
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 83815
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 9949
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 10274
+            },
+            {
+              "level": 5,
+              "completed": true,
+              "recorded_tokens": 63215
+            },
+            {
+              "level": 6,
+              "completed": true,
+              "recorded_tokens": 40431
+            }
+          ]
+        },
+        {
+          "game_id": "sc25-635fd71a",
+          "state": "won",
+          "levels": 6,
+          "done": 6,
+          "score": 97.05952638429257,
+          "completion_ceiling": 100.0,
+          "efficiency_loss": 2.9404736157074325,
+          "recorded_tokens": 229249,
+          "solver_note_tokens": 229249,
+          "actions": 340,
+          "history_count": 340,
+          "history_aligned": true,
+          "wallclock_seconds": 6637.318379189,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1833.685153641,
+              "actions": 82
+            },
+            {
+              "level": 2,
+              "seconds": 2655.781981774,
+              "actions": 7
+            },
+            {
+              "level": 3,
+              "seconds": 3316.2815615769996,
+              "actions": 36
+            },
+            {
+              "level": 4,
+              "seconds": 3682.7648326139997,
+              "actions": 57
+            },
+            {
+              "level": 5,
+              "seconds": 5826.04277558,
+              "actions": 108
+            },
+            {
+              "level": 6,
+              "seconds": 6634.640986142,
+              "actions": 50
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 53251
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 4661
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 31026
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 21882
+            },
+            {
+              "level": 5,
+              "completed": true,
+              "recorded_tokens": 72596
+            },
+            {
+              "level": 6,
+              "completed": true,
+              "recorded_tokens": 45833
+            }
+          ]
+        },
+        {
+          "game_id": "sp80-589a99af",
+          "state": "gave_up",
+          "levels": 6,
+          "done": 1,
+          "score": 4.761904761904762,
+          "completion_ceiling": 4.761904761904762,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 150819,
+          "solver_note_tokens": 161625,
+          "actions": 39,
+          "history_count": 39,
+          "history_aligned": true,
+          "wallclock_seconds": 7255.775632902,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1053.3771776269998,
+              "actions": 8
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 2783
+            },
+            {
+              "level": 2,
+              "completed": false,
+              "recorded_tokens_lower_bound": 148036,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "ar25-0c556536",
+          "state": "won",
+          "levels": 8,
+          "done": 8,
+          "score": 100.0,
+          "completion_ceiling": 100.0,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 164561,
+          "solver_note_tokens": 164561,
+          "actions": 304,
+          "history_count": 304,
+          "history_aligned": true,
+          "wallclock_seconds": 5271.145480671001,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1113.0205677059998,
+              "actions": 18
+            },
+            {
+              "level": 2,
+              "seconds": 1326.6710398309997,
+              "actions": 17
+            },
+            {
+              "level": 3,
+              "seconds": 1621.9455724929999,
+              "actions": 45
+            },
+            {
+              "level": 4,
+              "seconds": 1842.376743633,
+              "actions": 29
+            },
+            {
+              "level": 5,
+              "seconds": 2186.839932331,
+              "actions": 28
+            },
+            {
+              "level": 6,
+              "seconds": 2423.292563732,
+              "actions": 69
+            },
+            {
+              "level": 7,
+              "seconds": 4903.397816324001,
+              "actions": 48
+            },
+            {
+              "level": 8,
+              "seconds": 5270.500600562,
+              "actions": 50
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 5621
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 14267
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 19560
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 14695
+            },
+            {
+              "level": 5,
+              "completed": true,
+              "recorded_tokens": 16719
+            },
+            {
+              "level": 6,
+              "completed": true,
+              "recorded_tokens": 14535
+            },
+            {
+              "level": 7,
+              "completed": true,
+              "recorded_tokens": 57751
+            },
+            {
+              "level": 8,
+              "completed": true,
+              "recorded_tokens": 21413
+            }
+          ]
+        },
+        {
+          "game_id": "sb26-7fbdac44",
+          "state": "won",
+          "levels": 8,
+          "done": 8,
+          "score": 100.0,
+          "completion_ceiling": 100.0,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 47685,
+          "solver_note_tokens": 47685,
+          "actions": 140,
+          "history_count": 140,
+          "history_aligned": true,
+          "wallclock_seconds": 1794.6654593510002,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1087.8880350969998,
+              "actions": 9
+            },
+            {
+              "level": 2,
+              "seconds": 1355.849194123,
+              "actions": 28
+            },
+            {
+              "level": 3,
+              "seconds": 1392.1723112509999,
+              "actions": 15
+            },
+            {
+              "level": 4,
+              "seconds": 1486.74217984,
+              "actions": 17
+            },
+            {
+              "level": 5,
+              "seconds": 1554.4110357959999,
+              "actions": 17
+            },
+            {
+              "level": 6,
+              "seconds": 1594.257729806,
+              "actions": 19
+            },
+            {
+              "level": 7,
+              "seconds": 1730.962417414,
+              "actions": 18
+            },
+            {
+              "level": 8,
+              "seconds": 1794.2971350369999,
+              "actions": 17
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 1585
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 17567
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 2315
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 6400
+            },
+            {
+              "level": 5,
+              "completed": true,
+              "recorded_tokens": 4772
+            },
+            {
+              "level": 6,
+              "completed": true,
+              "recorded_tokens": 2305
+            },
+            {
+              "level": 7,
+              "completed": true,
+              "recorded_tokens": 9104
+            },
+            {
+              "level": 8,
+              "completed": true,
+              "recorded_tokens": 3637
+            }
+          ]
+        },
+        {
+          "game_id": "cd82-fb555c5d",
+          "state": "won",
+          "levels": 6,
+          "done": 6,
+          "score": 52.677638593793375,
+          "completion_ceiling": 100.0,
+          "efficiency_loss": 47.322361406206625,
+          "recorded_tokens": 238870,
+          "solver_note_tokens": 238870,
+          "actions": 242,
+          "history_count": 242,
+          "history_aligned": true,
+          "wallclock_seconds": 6311.418190926,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1594.0710332569997,
+              "actions": 50
+            },
+            {
+              "level": 2,
+              "seconds": 1890.1911446210001,
+              "actions": 11
+            },
+            {
+              "level": 3,
+              "seconds": 4238.160923182,
+              "actions": 80
+            },
+            {
+              "level": 4,
+              "seconds": 4456.148306098,
+              "actions": 16
+            },
+            {
+              "level": 5,
+              "seconds": 5265.984603813,
+              "actions": 48
+            },
+            {
+              "level": 6,
+              "seconds": 6310.851850696,
+              "actions": 37
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 33141
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 19912
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 71631
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 12568
+            },
+            {
+              "level": 5,
+              "completed": true,
+              "recorded_tokens": 48632
+            },
+            {
+              "level": 6,
+              "completed": true,
+              "recorded_tokens": 52986
+            }
+          ]
+        },
+        {
+          "game_id": "re86-8af5384d",
+          "state": "gave_up",
+          "levels": 8,
+          "done": 5,
+          "score": 41.666666666666664,
+          "completion_ceiling": 41.666666666666664,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 142962,
+          "solver_note_tokens": 155532,
+          "actions": 434,
+          "history_count": 434,
+          "history_aligned": true,
+          "wallclock_seconds": 7293.138078066999,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1252.968963635,
+              "actions": 23
+            },
+            {
+              "level": 2,
+              "seconds": 1355.0335324460002,
+              "actions": 36
+            },
+            {
+              "level": 3,
+              "seconds": 1483.6928227530002,
+              "actions": 47
+            },
+            {
+              "level": 4,
+              "seconds": 1736.5298150140002,
+              "actions": 58
+            },
+            {
+              "level": 5,
+              "seconds": 2104.779649114,
+              "actions": 63
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 6211
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 7263
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 8256
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 17017
+            },
+            {
+              "level": 5,
+              "completed": true,
+              "recorded_tokens": 23394
+            },
+            {
+              "level": 6,
+              "completed": false,
+              "recorded_tokens_lower_bound": 80821,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "s5i5-18d95033",
+          "state": "gave_up",
+          "levels": 8,
+          "done": 1,
+          "score": 2.1003990758244067,
+          "completion_ceiling": 2.7777777777777777,
+          "efficiency_loss": 0.677378701953371,
+          "recorded_tokens": 164023,
+          "solver_note_tokens": 166631,
+          "actions": 90,
+          "history_count": 90,
+          "history_aligned": true,
+          "wallclock_seconds": 7255.660459381001,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1363.346276361,
+              "actions": 23
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 12900
+            },
+            {
+              "level": 2,
+              "completed": false,
+              "recorded_tokens_lower_bound": 151123,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "ls20-9607627b",
+          "state": "gave_up",
+          "levels": 7,
+          "done": 1,
+          "score": 2.204810495626822,
+          "completion_ceiling": 3.5714285714285716,
+          "efficiency_loss": 1.3666180758017497,
+          "recorded_tokens": 153036,
+          "solver_note_tokens": 154272,
+          "actions": 327,
+          "history_count": 327,
+          "history_aligned": true,
+          "wallclock_seconds": 7310.879930675999,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 2432.579351088,
+              "actions": 28
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 41772
+            },
+            {
+              "level": 2,
+              "completed": false,
+              "recorded_tokens_lower_bound": 111264,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "ft09-0d8bbf25",
+          "state": "won",
+          "levels": 6,
+          "done": 6,
+          "score": 100.0,
+          "completion_ceiling": 100.0,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 91475,
+          "solver_note_tokens": 91475,
+          "actions": 129,
+          "history_count": 129,
+          "history_aligned": true,
+          "wallclock_seconds": 4788.620252695,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1854.5897180040001,
+              "actions": 4
+            },
+            {
+              "level": 2,
+              "seconds": 1896.575166867,
+              "actions": 7
+            },
+            {
+              "level": 3,
+              "seconds": 2228.01870237,
+              "actions": 14
+            },
+            {
+              "level": 4,
+              "seconds": 2338.2879413309997,
+              "actions": 21
+            },
+            {
+              "level": 5,
+              "seconds": 4556.850131441999,
+              "actions": 64
+            },
+            {
+              "level": 6,
+              "seconds": 4787.230132875,
+              "actions": 19
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 4017
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 2855
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 21595
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 7477
+            },
+            {
+              "level": 5,
+              "completed": true,
+              "recorded_tokens": 40843
+            },
+            {
+              "level": 6,
+              "completed": true,
+              "recorded_tokens": 14688
+            }
+          ]
+        },
+        {
+          "game_id": "su15-1944f8ab",
+          "state": "gave_up",
+          "levels": 9,
+          "done": 4,
+          "score": 22.22222222222222,
+          "completion_ceiling": 22.22222222222222,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 301599,
+          "solver_note_tokens": 301599,
+          "actions": 129,
+          "history_count": 129,
+          "history_aligned": true,
+          "wallclock_seconds": 7255.56886041,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1966.688187232,
+              "actions": 10
+            },
+            {
+              "level": 2,
+              "seconds": 2727.239976959,
+              "actions": 33
+            },
+            {
+              "level": 3,
+              "seconds": 3025.980032499,
+              "actions": 19
+            },
+            {
+              "level": 4,
+              "seconds": 4942.86097805,
+              "actions": 32
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 8698
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 49016
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 15989
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 75979
+            },
+            {
+              "level": 5,
+              "completed": false,
+              "recorded_tokens_lower_bound": 151917,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "tr87-cd924810",
+          "state": "gave_up",
+          "levels": 6,
+          "done": 5,
+          "score": 52.85020376432009,
+          "completion_ceiling": 71.42857142857143,
+          "efficiency_loss": 18.57836766425134,
+          "recorded_tokens": 144710,
+          "solver_note_tokens": 144710,
+          "actions": 419,
+          "history_count": 419,
+          "history_aligned": true,
+          "wallclock_seconds": 7257.195118378,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 2145.757405851,
+              "actions": 24
+            },
+            {
+              "level": 2,
+              "seconds": 2645.083588888,
+              "actions": 87
+            },
+            {
+              "level": 3,
+              "seconds": 2740.54207448,
+              "actions": 22
+            },
+            {
+              "level": 4,
+              "seconds": 2823.412275941,
+              "actions": 25
+            },
+            {
+              "level": 5,
+              "seconds": 6842.533787218999,
+              "actions": 158
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 14735
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 32347
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 5606
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 4310
+            },
+            {
+              "level": 5,
+              "completed": true,
+              "recorded_tokens": 69279
+            },
+            {
+              "level": 6,
+              "completed": false,
+              "recorded_tokens_lower_bound": 18433,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "g50t-5849a774",
+          "state": "gave_up",
+          "levels": 7,
+          "done": 1,
+          "score": 3.5714285714285716,
+          "completion_ceiling": 3.5714285714285716,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 196390,
+          "solver_note_tokens": 201453,
+          "actions": 121,
+          "history_count": 121,
+          "history_aligned": true,
+          "wallclock_seconds": 7309.248602348,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 3039.5330947699995,
+              "actions": 54
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 68975
+            },
+            {
+              "level": 2,
+              "completed": false,
+              "recorded_tokens_lower_bound": 127415,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_path": "E:\\Kaggle\\arc3-research-20261007\\evidence\\run_arc3-a-schedule.json",
+      "source_sha256": "81817f0ca9534bee0ff810f4692219ed67d461c5b2eb2f67b4b869b543844016",
+      "usable": true,
+      "label": "duck-harness-kaggle",
+      "games": 25,
+      "outer_seconds": 7328.571541,
+      "states": {
+        "gave_up": 17,
+        "won": 8
+      },
+      "mean_score": 45.744092902730635,
+      "completion_ceiling": 49.07849927849928,
+      "recoverable_efficiency_loss_at_fixed_completions": 3.334406375768644,
+      "completed_levels": 107,
+      "total_levels": 183,
+      "zero_score_games": 0,
+      "full_games": 8,
+      "recorded_tokens": 4363443,
+      "token_score_correlation_descriptive_only": -0.14862479656297992,
+      "resampling": {
+        "mean": 45.74409290273064,
+        "catalog_reweighting_p025_p975": [
+          30.864992748405705,
+          61.34284261522431
+        ],
+        "scope": "Resampling of recorded demo games; not an interval for hidden-game performance."
+      },
+      "trace_issues": [
+        {
+          "game_id": "sk48-d8078629",
+          "kind": "token counters differ",
+          "history_plus_final": 166581,
+          "solver_note": 169677
+        },
+        {
+          "game_id": "bp35-0a0ad940",
+          "kind": "token counters differ",
+          "history_plus_final": 161281,
+          "solver_note": 162981
+        },
+        {
+          "game_id": "cn04-2fe56bfb",
+          "kind": "token counters differ",
+          "history_plus_final": 133317,
+          "solver_note": 163451
+        },
+        {
+          "game_id": "tu93-0768757b",
+          "kind": "token counters differ",
+          "history_plus_final": 368712,
+          "solver_note": 377015
+        },
+        {
+          "game_id": "vc33-5430563c",
+          "kind": "token counters differ",
+          "history_plus_final": 143064,
+          "solver_note": 147963
+        },
+        {
+          "game_id": "sp80-589a99af",
+          "kind": "token counters differ",
+          "history_plus_final": 140017,
+          "solver_note": 198476
+        },
+        {
+          "game_id": "re86-8af5384d",
+          "kind": "token counters differ",
+          "history_plus_final": 209612,
+          "solver_note": 211766
+        },
+        {
+          "game_id": "s5i5-18d95033",
+          "kind": "token counters differ",
+          "history_plus_final": 152372,
+          "solver_note": 157128
+        },
+        {
+          "game_id": "ls20-9607627b",
+          "kind": "token counters differ",
+          "history_plus_final": 257463,
+          "solver_note": 257762
+        },
+        {
+          "game_id": "su15-1944f8ab",
+          "kind": "token counters differ",
+          "history_plus_final": 229797,
+          "solver_note": 232539
+        },
+        {
+          "game_id": "g50t-5849a774",
+          "kind": "token counters differ",
+          "history_plus_final": 165696,
+          "solver_note": 168304
+        }
+      ],
+      "per_game": [
+        {
+          "game_id": "sk48-d8078629",
+          "state": "gave_up",
+          "levels": 8,
+          "done": 1,
+          "score": 2.7777777777777777,
+          "completion_ceiling": 2.7777777777777777,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 166581,
+          "solver_note_tokens": 169677,
+          "actions": 152,
+          "history_count": 152,
+          "history_aligned": true,
+          "wallclock_seconds": 7322.4692613219995,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 360.37821570899985,
+              "actions": 16
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 23378
+            },
+            {
+              "level": 2,
+              "completed": false,
+              "recorded_tokens_lower_bound": 143203,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "tn36-ef4dde99",
+          "state": "gave_up",
+          "levels": 7,
+          "done": 3,
+          "score": 19.619139468755154,
+          "completion_ceiling": 21.428571428571427,
+          "efficiency_loss": 1.8094319598162727,
+          "recorded_tokens": 125056,
+          "solver_note_tokens": 125056,
+          "actions": 176,
+          "history_count": 176,
+          "history_aligned": true,
+          "wallclock_seconds": 7256.144584292,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 247.81847606999997,
+              "actions": 30
+            },
+            {
+              "level": 2,
+              "seconds": 7000.700649073,
+              "actions": 107
+            },
+            {
+              "level": 3,
+              "seconds": 7084.671712525001,
+              "actions": 9
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 16189
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 95576
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 4538
+            },
+            {
+              "level": 4,
+              "completed": false,
+              "recorded_tokens_lower_bound": 8753,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "m0r0-492f87ba",
+          "state": "won",
+          "levels": 6,
+          "done": 6,
+          "score": 100.0,
+          "completion_ceiling": 100.0,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 212447,
+          "solver_note_tokens": 212447,
+          "actions": 328,
+          "history_count": 328,
+          "history_aligned": true,
+          "wallclock_seconds": 6909.230558753,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 805.690812075,
+              "actions": 27
+            },
+            {
+              "level": 2,
+              "seconds": 1008.92904745,
+              "actions": 38
+            },
+            {
+              "level": 3,
+              "seconds": 3813.19365955,
+              "actions": 91
+            },
+            {
+              "level": 4,
+              "seconds": 4122.341716598,
+              "actions": 27
+            },
+            {
+              "level": 5,
+              "seconds": 4590.405131545,
+              "actions": 64
+            },
+            {
+              "level": 6,
+              "seconds": 6908.528476038,
+              "actions": 81
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 51473
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 12701
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 46240
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 17360
+            },
+            {
+              "level": 5,
+              "completed": true,
+              "recorded_tokens": 27762
+            },
+            {
+              "level": 6,
+              "completed": true,
+              "recorded_tokens": 56911
+            }
+          ]
+        },
+        {
+          "game_id": "bp35-0a0ad940",
+          "state": "gave_up",
+          "levels": 9,
+          "done": 1,
+          "score": 0.506198347107438,
+          "completion_ceiling": 2.2222222222222223,
+          "efficiency_loss": 1.7160238751147843,
+          "recorded_tokens": 161281,
+          "solver_note_tokens": 162981,
+          "actions": 146,
+          "history_count": 146,
+          "history_aligned": true,
+          "wallclock_seconds": 7307.160970238,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 5046.649636581,
+              "actions": 44
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 61542
+            },
+            {
+              "level": 2,
+              "completed": false,
+              "recorded_tokens_lower_bound": 99739,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "cn04-2fe56bfb",
+          "state": "gave_up",
+          "levels": 6,
+          "done": 1,
+          "score": 4.761904761904762,
+          "completion_ceiling": 4.761904761904762,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 133317,
+          "solver_note_tokens": 163451,
+          "actions": 44,
+          "history_count": 44,
+          "history_aligned": true,
+          "wallclock_seconds": 7255.803907427,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 130.24821966500008,
+              "actions": 16
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 7924
+            },
+            {
+              "level": 2,
+              "completed": false,
+              "recorded_tokens_lower_bound": 125393,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "dc22-fdcac232",
+          "state": "gave_up",
+          "levels": 6,
+          "done": 4,
+          "score": 30.134379410701847,
+          "completion_ceiling": 47.61904761904762,
+          "efficiency_loss": 17.484668208345774,
+          "recorded_tokens": 239331,
+          "solver_note_tokens": 239331,
+          "actions": 391,
+          "history_count": 391,
+          "history_aligned": true,
+          "wallclock_seconds": 7256.291223323,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 409.622240897,
+              "actions": 60
+            },
+            {
+              "level": 2,
+              "seconds": 3664.0899170210005,
+              "actions": 57
+            },
+            {
+              "level": 3,
+              "seconds": 5168.079987062,
+              "actions": 89
+            },
+            {
+              "level": 4,
+              "seconds": 6772.851384959,
+              "actions": 168
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 26579
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 34110
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 66351
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 89223
+            },
+            {
+              "level": 5,
+              "completed": false,
+              "recorded_tokens_lower_bound": 23068,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "tu93-0768757b",
+          "state": "gave_up",
+          "levels": 9,
+          "done": 8,
+          "score": 71.66729892008686,
+          "completion_ceiling": 80.0,
+          "efficiency_loss": 8.332701079913136,
+          "recorded_tokens": 368712,
+          "solver_note_tokens": 377015,
+          "actions": 271,
+          "history_count": 271,
+          "history_aligned": true,
+          "wallclock_seconds": 7277.773889999,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 66.02217268200002,
+              "actions": 18
+            },
+            {
+              "level": 2,
+              "seconds": 218.8783871590001,
+              "actions": 15
+            },
+            {
+              "level": 3,
+              "seconds": 980.18530635,
+              "actions": 47
+            },
+            {
+              "level": 4,
+              "seconds": 2897.026941108,
+              "actions": 40
+            },
+            {
+              "level": 5,
+              "seconds": 3370.8652529229994,
+              "actions": 29
+            },
+            {
+              "level": 6,
+              "seconds": 4080.327440928,
+              "actions": 58
+            },
+            {
+              "level": 7,
+              "seconds": 4184.486019661,
+              "actions": 15
+            },
+            {
+              "level": 8,
+              "seconds": 5227.537115536,
+              "actions": 32
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 3873
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 10709
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 51654
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 38529
+            },
+            {
+              "level": 5,
+              "completed": true,
+              "recorded_tokens": 30614
+            },
+            {
+              "level": 6,
+              "completed": true,
+              "recorded_tokens": 44584
+            },
+            {
+              "level": 7,
+              "completed": true,
+              "recorded_tokens": 6141
+            },
+            {
+              "level": 8,
+              "completed": true,
+              "recorded_tokens": 64469
+            },
+            {
+              "level": 9,
+              "completed": false,
+              "recorded_tokens_lower_bound": 118139,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "lp85-305b61c3",
+          "state": "won",
+          "levels": 8,
+          "done": 8,
+          "score": 100.0,
+          "completion_ceiling": 100.0,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 158383,
+          "solver_note_tokens": 158383,
+          "actions": 129,
+          "history_count": 129,
+          "history_aligned": true,
+          "wallclock_seconds": 4313.384208714,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 107.36129012599997,
+              "actions": 6
+            },
+            {
+              "level": 2,
+              "seconds": 415.7758912889999,
+              "actions": 17
+            },
+            {
+              "level": 3,
+              "seconds": 577.5286643049999,
+              "actions": 30
+            },
+            {
+              "level": 4,
+              "seconds": 827.3668275539999,
+              "actions": 17
+            },
+            {
+              "level": 5,
+              "seconds": 2043.1387930459998,
+              "actions": 13
+            },
+            {
+              "level": 6,
+              "seconds": 2784.2325810479997,
+              "actions": 24
+            },
+            {
+              "level": 7,
+              "seconds": 2956.576282608,
+              "actions": 9
+            },
+            {
+              "level": 8,
+              "seconds": 4312.965006888,
+              "actions": 13
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 7104
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 22304
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 11376
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 17774
+            },
+            {
+              "level": 5,
+              "completed": true,
+              "recorded_tokens": 7901
+            },
+            {
+              "level": 6,
+              "completed": true,
+              "recorded_tokens": 36484
+            },
+            {
+              "level": 7,
+              "completed": true,
+              "recorded_tokens": 10989
+            },
+            {
+              "level": 8,
+              "completed": true,
+              "recorded_tokens": 44451
+            }
+          ]
+        },
+        {
+          "game_id": "ka59-38d34dbb",
+          "state": "gave_up",
+          "levels": 7,
+          "done": 5,
+          "score": 35.529054324940326,
+          "completion_ceiling": 53.57142857142857,
+          "efficiency_loss": 18.042374246488244,
+          "recorded_tokens": 252753,
+          "solver_note_tokens": 252753,
+          "actions": 359,
+          "history_count": 359,
+          "history_aligned": true,
+          "wallclock_seconds": 7255.71268102,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1410.695299473,
+              "actions": 46
+            },
+            {
+              "level": 2,
+              "seconds": 3725.3618479120005,
+              "actions": 49
+            },
+            {
+              "level": 3,
+              "seconds": 5780.719265277,
+              "actions": 136
+            },
+            {
+              "level": 4,
+              "seconds": 6846.95388641,
+              "actions": 97
+            },
+            {
+              "level": 5,
+              "seconds": 7123.599498575,
+              "actions": 29
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 37027
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 51752
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 77107
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 63993
+            },
+            {
+              "level": 5,
+              "completed": true,
+              "recorded_tokens": 14866
+            },
+            {
+              "level": 6,
+              "completed": false,
+              "recorded_tokens_lower_bound": 8008,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "wa30-ee6fef47",
+          "state": "gave_up",
+          "levels": 9,
+          "done": 4,
+          "score": 15.897584081088265,
+          "completion_ceiling": 22.22222222222222,
+          "efficiency_loss": 6.324638141133956,
+          "recorded_tokens": 191496,
+          "solver_note_tokens": 191496,
+          "actions": 703,
+          "history_count": 703,
+          "history_aligned": true,
+          "wallclock_seconds": 7255.926552188,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 187.02337688500006,
+              "actions": 28
+            },
+            {
+              "level": 2,
+              "seconds": 815.6869088910001,
+              "actions": 68
+            },
+            {
+              "level": 3,
+              "seconds": 4797.157388635,
+              "actions": 177
+            },
+            {
+              "level": 4,
+              "seconds": 6004.716538543,
+              "actions": 278
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 12465
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 42478
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 43191
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 46544
+            },
+            {
+              "level": 5,
+              "completed": false,
+              "recorded_tokens_lower_bound": 46818,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "vc33-5430563c",
+          "state": "gave_up",
+          "levels": 7,
+          "done": 3,
+          "score": 21.428571428571427,
+          "completion_ceiling": 21.428571428571427,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 143064,
+          "solver_note_tokens": 147963,
+          "actions": 140,
+          "history_count": 140,
+          "history_aligned": true,
+          "wallclock_seconds": 7328.110591059,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1002.212498077,
+              "actions": 10
+            },
+            {
+              "level": 2,
+              "seconds": 1142.569341331,
+              "actions": 9
+            },
+            {
+              "level": 3,
+              "seconds": 1356.9828264799999,
+              "actions": 24
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 6948
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 9481
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 15158
+            },
+            {
+              "level": 4,
+              "completed": false,
+              "recorded_tokens_lower_bound": 111477,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "lf52-271a04aa",
+          "state": "gave_up",
+          "levels": 10,
+          "done": 2,
+          "score": 4.174775089527469,
+          "completion_ceiling": 5.454545454545454,
+          "efficiency_loss": 1.2797703650179848,
+          "recorded_tokens": 168788,
+          "solver_note_tokens": 168788,
+          "actions": 168,
+          "history_count": 168,
+          "history_aligned": true,
+          "wallclock_seconds": 7255.841288669,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 131.33587215399996,
+              "actions": 11
+            },
+            {
+              "level": 2,
+              "seconds": 6235.850727883,
+              "actions": 107
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 8310
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 104237
+            },
+            {
+              "level": 3,
+              "completed": false,
+              "recorded_tokens_lower_bound": 56241,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "r11l-495a7899",
+          "state": "won",
+          "levels": 6,
+          "done": 6,
+          "score": 100.0,
+          "completion_ceiling": 100.0,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 177664,
+          "solver_note_tokens": 177664,
+          "actions": 120,
+          "history_count": 120,
+          "history_aligned": true,
+          "wallclock_seconds": 6500.032836182,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1460.897742136,
+              "actions": 12
+            },
+            {
+              "level": 2,
+              "seconds": 2894.897680048,
+              "actions": 13
+            },
+            {
+              "level": 3,
+              "seconds": 2993.324769347,
+              "actions": 11
+            },
+            {
+              "level": 4,
+              "seconds": 3172.701471199,
+              "actions": 13
+            },
+            {
+              "level": 5,
+              "seconds": 3540.270274779,
+              "actions": 28
+            },
+            {
+              "level": 6,
+              "seconds": 6499.728553674,
+              "actions": 43
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 37521
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 38801
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 5159
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 10822
+            },
+            {
+              "level": 5,
+              "completed": true,
+              "recorded_tokens": 25324
+            },
+            {
+              "level": 6,
+              "completed": true,
+              "recorded_tokens": 60037
+            }
+          ]
+        },
+        {
+          "game_id": "sc25-635fd71a",
+          "state": "gave_up",
+          "levels": 6,
+          "done": 4,
+          "score": 47.61904761904762,
+          "completion_ceiling": 47.61904761904762,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 172239,
+          "solver_note_tokens": 172239,
+          "actions": 242,
+          "history_count": 242,
+          "history_aligned": true,
+          "wallclock_seconds": 7256.156903199,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1253.804300712,
+              "actions": 29
+            },
+            {
+              "level": 2,
+              "seconds": 1319.7287449669998,
+              "actions": 5
+            },
+            {
+              "level": 3,
+              "seconds": 1614.0879708480002,
+              "actions": 32
+            },
+            {
+              "level": 4,
+              "seconds": 2870.284929226,
+              "actions": 64
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 21693
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 4688
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 18687
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 27184
+            },
+            {
+              "level": 5,
+              "completed": false,
+              "recorded_tokens_lower_bound": 99987,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "sp80-589a99af",
+          "state": "gave_up",
+          "levels": 6,
+          "done": 1,
+          "score": 4.761904761904762,
+          "completion_ceiling": 4.761904761904762,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 140017,
+          "solver_note_tokens": 198476,
+          "actions": 66,
+          "history_count": 66,
+          "history_aligned": true,
+          "wallclock_seconds": 7255.780933571001,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1596.5209047499998,
+              "actions": 24
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 41233
+            },
+            {
+              "level": 2,
+              "completed": false,
+              "recorded_tokens_lower_bound": 98784,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "ar25-0c556536",
+          "state": "won",
+          "levels": 8,
+          "done": 8,
+          "score": 100.0,
+          "completion_ceiling": 100.0,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 114259,
+          "solver_note_tokens": 114259,
+          "actions": 282,
+          "history_count": 282,
+          "history_aligned": true,
+          "wallclock_seconds": 4088.894717999,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1075.639841982,
+              "actions": 18
+            },
+            {
+              "level": 2,
+              "seconds": 1212.955373509,
+              "actions": 18
+            },
+            {
+              "level": 3,
+              "seconds": 1477.2561324570001,
+              "actions": 43
+            },
+            {
+              "level": 4,
+              "seconds": 1565.23547972,
+              "actions": 29
+            },
+            {
+              "level": 5,
+              "seconds": 2591.413892266,
+              "actions": 34
+            },
+            {
+              "level": 6,
+              "seconds": 2922.75778193,
+              "actions": 56
+            },
+            {
+              "level": 7,
+              "seconds": 3800.7363665330004,
+              "actions": 37
+            },
+            {
+              "level": 8,
+              "seconds": 4088.081448166,
+              "actions": 47
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 6031
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 9076
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 18233
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 5824
+            },
+            {
+              "level": 5,
+              "completed": true,
+              "recorded_tokens": 25938
+            },
+            {
+              "level": 6,
+              "completed": true,
+              "recorded_tokens": 21062
+            },
+            {
+              "level": 7,
+              "completed": true,
+              "recorded_tokens": 11644
+            },
+            {
+              "level": 8,
+              "completed": true,
+              "recorded_tokens": 16451
+            }
+          ]
+        },
+        {
+          "game_id": "sb26-7fbdac44",
+          "state": "won",
+          "levels": 8,
+          "done": 8,
+          "score": 100.0,
+          "completion_ceiling": 100.0,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 50526,
+          "solver_note_tokens": 50526,
+          "actions": 152,
+          "history_count": 152,
+          "history_aligned": true,
+          "wallclock_seconds": 2103.904524273,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1023.6765065249999,
+              "actions": 12
+            },
+            {
+              "level": 2,
+              "seconds": 1316.427063576,
+              "actions": 38
+            },
+            {
+              "level": 3,
+              "seconds": 1345.7768768259998,
+              "actions": 15
+            },
+            {
+              "level": 4,
+              "seconds": 1383.433717927,
+              "actions": 15
+            },
+            {
+              "level": 5,
+              "seconds": 1544.0934598170002,
+              "actions": 19
+            },
+            {
+              "level": 6,
+              "seconds": 1576.0413590500002,
+              "actions": 19
+            },
+            {
+              "level": 7,
+              "seconds": 2058.934363875,
+              "actions": 17
+            },
+            {
+              "level": 8,
+              "seconds": 2103.511741075,
+              "actions": 17
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 2456
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 18948
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 2018
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 2330
+            },
+            {
+              "level": 5,
+              "completed": true,
+              "recorded_tokens": 10356
+            },
+            {
+              "level": 6,
+              "completed": true,
+              "recorded_tokens": 1834
+            },
+            {
+              "level": 7,
+              "completed": true,
+              "recorded_tokens": 9839
+            },
+            {
+              "level": 8,
+              "completed": true,
+              "recorded_tokens": 2745
+            }
+          ]
+        },
+        {
+          "game_id": "cd82-fb555c5d",
+          "state": "won",
+          "levels": 6,
+          "done": 6,
+          "score": 87.35627849883366,
+          "completion_ceiling": 100.0,
+          "efficiency_loss": 12.64372150116634,
+          "recorded_tokens": 109028,
+          "solver_note_tokens": 109028,
+          "actions": 145,
+          "history_count": 145,
+          "history_aligned": true,
+          "wallclock_seconds": 2922.1810917440002,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1589.3378771510002,
+              "actions": 34
+            },
+            {
+              "level": 2,
+              "seconds": 1683.953739597,
+              "actions": 10
+            },
+            {
+              "level": 3,
+              "seconds": 2371.6310028030002,
+              "actions": 29
+            },
+            {
+              "level": 4,
+              "seconds": 2485.922734277,
+              "actions": 27
+            },
+            {
+              "level": 5,
+              "seconds": 2739.461726876,
+              "actions": 29
+            },
+            {
+              "level": 6,
+              "seconds": 2921.111828293,
+              "actions": 16
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 36410
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 6324
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 32901
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 6795
+            },
+            {
+              "level": 5,
+              "completed": true,
+              "recorded_tokens": 14558
+            },
+            {
+              "level": 6,
+              "completed": true,
+              "recorded_tokens": 12040
+            }
+          ]
+        },
+        {
+          "game_id": "re86-8af5384d",
+          "state": "gave_up",
+          "levels": 8,
+          "done": 5,
+          "score": 41.666666666666664,
+          "completion_ceiling": 41.666666666666664,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 209612,
+          "solver_note_tokens": 211766,
+          "actions": 423,
+          "history_count": 423,
+          "history_aligned": true,
+          "wallclock_seconds": 7312.190037869999,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1103.9122329460001,
+              "actions": 21
+            },
+            {
+              "level": 2,
+              "seconds": 1214.8247003350002,
+              "actions": 40
+            },
+            {
+              "level": 3,
+              "seconds": 1427.5664909030002,
+              "actions": 59
+            },
+            {
+              "level": 4,
+              "seconds": 1761.627038869,
+              "actions": 76
+            },
+            {
+              "level": 5,
+              "seconds": 2898.174039673,
+              "actions": 137
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 4953
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 7816
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 13917
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 21414
+            },
+            {
+              "level": 5,
+              "completed": true,
+              "recorded_tokens": 68721
+            },
+            {
+              "level": 6,
+              "completed": false,
+              "recorded_tokens_lower_bound": 92791,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "s5i5-18d95033",
+          "state": "gave_up",
+          "levels": 8,
+          "done": 1,
+          "score": 2.7777777777777777,
+          "completion_ceiling": 2.7777777777777777,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 152372,
+          "solver_note_tokens": 157128,
+          "actions": 35,
+          "history_count": 35,
+          "history_aligned": true,
+          "wallclock_seconds": 7256.30066646,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1262.9186398629997,
+              "actions": 19
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 10219
+            },
+            {
+              "level": 2,
+              "completed": false,
+              "recorded_tokens_lower_bound": 142153,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "ls20-9607627b",
+          "state": "gave_up",
+          "levels": 7,
+          "done": 4,
+          "score": 22.316233500300818,
+          "completion_ceiling": 35.714285714285715,
+          "efficiency_loss": 13.398052213984897,
+          "recorded_tokens": 257463,
+          "solver_note_tokens": 257762,
+          "actions": 536,
+          "history_count": 536,
+          "history_aligned": true,
+          "wallclock_seconds": 7293.470437878999,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 2089.223682185,
+              "actions": 30
+            },
+            {
+              "level": 2,
+              "seconds": 3910.2232015229997,
+              "actions": 101
+            },
+            {
+              "level": 3,
+              "seconds": 4648.09162766,
+              "actions": 84
+            },
+            {
+              "level": 4,
+              "seconds": 6137.753887823001,
+              "actions": 157
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 27500
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 43046
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 47315
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 88174
+            },
+            {
+              "level": 5,
+              "completed": false,
+              "recorded_tokens_lower_bound": 51428,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "ft09-0d8bbf25",
+          "state": "won",
+          "levels": 6,
+          "done": 6,
+          "score": 97.67122219676531,
+          "completion_ceiling": 100.0,
+          "efficiency_loss": 2.3287778032346864,
+          "recorded_tokens": 143173,
+          "solver_note_tokens": 143173,
+          "actions": 160,
+          "history_count": 160,
+          "history_aligned": true,
+          "wallclock_seconds": 5918.799526973,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1784.9500380610002,
+              "actions": 4
+            },
+            {
+              "level": 2,
+              "seconds": 1834.6047317770003,
+              "actions": 9
+            },
+            {
+              "level": 3,
+              "seconds": 1919.8693296770002,
+              "actions": 14
+            },
+            {
+              "level": 4,
+              "seconds": 2086.078448912,
+              "actions": 22
+            },
+            {
+              "level": 5,
+              "seconds": 5267.673318442,
+              "actions": 68
+            },
+            {
+              "level": 6,
+              "seconds": 5916.798850256,
+              "actions": 43
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 4056
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 3499
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 6069
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 10253
+            },
+            {
+              "level": 5,
+              "completed": true,
+              "recorded_tokens": 80165
+            },
+            {
+              "level": 6,
+              "completed": true,
+              "recorded_tokens": 39131
+            }
+          ]
+        },
+        {
+          "game_id": "su15-1944f8ab",
+          "state": "gave_up",
+          "levels": 9,
+          "done": 4,
+          "score": 22.22222222222222,
+          "completion_ceiling": 22.22222222222222,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 229797,
+          "solver_note_tokens": 232539,
+          "actions": 142,
+          "history_count": 142,
+          "history_aligned": true,
+          "wallclock_seconds": 7316.326682295,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 1957.578777885,
+              "actions": 13
+            },
+            {
+              "level": 2,
+              "seconds": 2315.014327079,
+              "actions": 25
+            },
+            {
+              "level": 3,
+              "seconds": 2653.305283025,
+              "actions": 17
+            },
+            {
+              "level": 4,
+              "seconds": 3234.660834252,
+              "actions": 26
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 7469
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 22496
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 20742
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 35577
+            },
+            {
+              "level": 5,
+              "completed": false,
+              "recorded_tokens_lower_bound": 143513,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        },
+        {
+          "game_id": "tr87-cd924810",
+          "state": "won",
+          "levels": 6,
+          "done": 6,
+          "score": 100.0,
+          "completion_ceiling": 100.0,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 120388,
+          "solver_note_tokens": 120388,
+          "actions": 249,
+          "history_count": 249,
+          "history_aligned": true,
+          "wallclock_seconds": 3859.4445221560004,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 2253.0516077330003,
+              "actions": 31
+            },
+            {
+              "level": 2,
+              "seconds": 2768.640137441,
+              "actions": 66
+            },
+            {
+              "level": 3,
+              "seconds": 3177.5525715430003,
+              "actions": 46
+            },
+            {
+              "level": 4,
+              "seconds": 3271.5457815980003,
+              "actions": 29
+            },
+            {
+              "level": 5,
+              "seconds": 3497.442373368,
+              "actions": 47
+            },
+            {
+              "level": 6,
+              "seconds": 3858.830707371,
+              "actions": 30
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 23855
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 33103
+            },
+            {
+              "level": 3,
+              "completed": true,
+              "recorded_tokens": 23841
+            },
+            {
+              "level": 4,
+              "completed": true,
+              "recorded_tokens": 5124
+            },
+            {
+              "level": 5,
+              "completed": true,
+              "recorded_tokens": 13980
+            },
+            {
+              "level": 6,
+              "completed": true,
+              "recorded_tokens": 20485
+            }
+          ]
+        },
+        {
+          "game_id": "g50t-5849a774",
+          "state": "gave_up",
+          "levels": 7,
+          "done": 2,
+          "score": 10.714285714285714,
+          "completion_ceiling": 10.714285714285714,
+          "efficiency_loss": 0.0,
+          "recorded_tokens": 165696,
+          "solver_note_tokens": 168304,
+          "actions": 274,
+          "history_count": 274,
+          "history_aligned": true,
+          "wallclock_seconds": 7312.507823541,
+          "completions": [
+            {
+              "level": 1,
+              "seconds": 2923.864684084,
+              "actions": 51
+            },
+            {
+              "level": 2,
+              "seconds": 3193.665374871,
+              "actions": 34
+            }
+          ],
+          "level_tokens": [
+            {
+              "level": 1,
+              "completed": true,
+              "recorded_tokens": 65380
+            },
+            {
+              "level": 2,
+              "completed": true,
+              "recorded_tokens": 17773
+            },
+            {
+              "level": 3,
+              "completed": false,
+              "recorded_tokens_lower_bound": 82543,
+              "censoring": "Adaptive budget/failure stop; not assumed noninformative."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "notebooks": [
+    {
+      "path": "E:\\Kaggle\\gold26\\notebook-fable\\arc3-fable.ipynb",
+      "sha256": "e2c84928b3a1edbef2f1b19033f68853378917f3562c93898c895fb1b4cbead9",
+      "code_cells": 13,
+      "static_problems": [],
+      "embedded_python": [
+        {
+          "name": "_FABLE_CORE_SRC",
+          "bytes": 24162,
+          "sha256": "1b2fe301a96e41399812b25b7ae282c86e3309dc42cbce1a4354349f0139f114"
+        },
+        {
+          "name": "_FABLE_PATCH_SRC",
+          "bytes": 15763,
+          "sha256": "40afe990a43e85a2f5b5e6a93fb0022aa06b55fd9a04fdb8745be2a6c6d274af"
+        }
+      ],
+      "scope": "Parsing, compilation, definite literal runtime traps; no serving or gameplay execution."
+    },
+    {
+      "path": "E:\\Kaggle\\gold26\\notebook-a-schedule\\arc3-a-schedule.ipynb",
+      "sha256": "0b4e2729517e5362121b691bde6ff2798ba45b299f1dea38ea731e3787306aaa",
+      "code_cells": 13,
+      "static_problems": [],
+      "embedded_python": [],
+      "scope": "Parsing, compilation, definite literal runtime traps; no serving or gameplay execution."
+    }
+  ],
+  "shakeup": {
+    "source_url": "https://www.kaggle.com/datasets/georgymamarin/kaggle-shakeup-atlas?datasetVersionNumber=9",
+    "all_boards": 1157,
+    "eligible_351": {
+      "competitions": 351,
+      "shakeup": {
+        "n": 351,
+        "p10_median_p90": [
+          0.0077551020408163,
+          0.0422207979490466,
+          0.1714379733987145
+        ]
+      },
+      "spearman_all": {
+        "n": 351,
+        "p10_median_p90": [
+          0.6553014882022793,
+          0.9674089068825912,
+          0.9976481776340014
+        ]
+      },
+      "kept_frac_top1pct": {
+        "n": 323,
+        "p10_median_p90": [
+          0.1666666666666666,
+          0.7142857142857143,
+          1.0
+        ]
+      },
+      "medal_zone_kept_frac": {
+        "n": 351,
+        "p10_median_p90": [
+          0.3919413919413919,
+          0.8782608695652174,
+          0.9875
+        ]
+      }
+    },
+    "recent_2024_onward": {
+      "competitions": 49,
+      "shakeup": {
+        "n": 49,
+        "p10_median_p90": [
+          0.026444636222352443,
+          0.0569757024139295,
+          0.13372344421875387
+        ]
+      },
+      "spearman_all": {
+        "n": 49,
+        "p10_median_p90": [
+          0.7720492339966849,
+          0.942179812862016,
+          0.9841931651382773
+        ]
+      },
+      "kept_frac_top1pct": {
+        "n": 49,
+        "p10_median_p90": [
+          0.3044834307992203,
+          0.7142857142857143,
+          0.9285714285714286
+        ]
+      },
+      "medal_zone_kept_frac": {
+        "n": 49,
+        "p10_median_p90": [
+          0.31478346215188324,
+          0.6344827586206897,
+          0.9554837220041561
+        ]
+      }
+    },
+    "examples": [
+      {
+        "slug": "home-credit-default-risk",
+        "year": "2018",
+        "n_teams": "7176",
+        "public_pct": "20",
+        "shakeup": "0.0395745402425277",
+        "spearman_all": "0.9740017039458478",
+        "size_top1pct": "72.0",
+        "kept_top1pct": "40.0",
+        "kept_frac_top1pct": "0.5555555555555556",
+        "medal_zone_kept_frac": "0.8410041841004184",
+        "differing_submission_frac_all": "0.2545986622073579"
+      },
+      {
+        "slug": "ashrae-energy-prediction",
+        "year": "2019",
+        "n_teams": "3591",
+        "public_pct": "49",
+        "shakeup": "0.0726662722588208",
+        "spearman_all": "0.9314618319906262",
+        "size_top1pct": "36.0",
+        "kept_top1pct": "15.0",
+        "kept_frac_top1pct": "0.4166666666666667",
+        "medal_zone_kept_frac": "0.6592797783933518",
+        "differing_submission_frac_all": "0.24227234753550542"
+      },
+      {
+        "slug": "santander-customer-transaction-prediction",
+        "year": "2019",
+        "n_teams": "8751",
+        "public_pct": "25",
+        "shakeup": "0.0299208405599263",
+        "spearman_all": "0.9802494649702984",
+        "size_top1pct": "88.0",
+        "kept_top1pct": "85.0",
+        "kept_frac_top1pct": "0.9659090909090908",
+        "medal_zone_kept_frac": "0.5725714285714286",
+        "differing_submission_frac_all": "0.17757970517655125"
+      },
+      {
+        "slug": "siim-isic-melanoma-classification",
+        "year": "2020",
+        "n_teams": "3308",
+        "public_pct": "30",
+        "shakeup": "0.0870706242899482",
+        "spearman_all": "0.8951132239968289",
+        "size_top1pct": "33.0",
+        "kept_top1pct": "3.0",
+        "kept_frac_top1pct": "0.0909090909090909",
+        "medal_zone_kept_frac": "0.4545454545454545",
+        "differing_submission_frac_all": "0.45525997581620314"
+      },
+      {
+        "slug": "arc-prize-2025",
+        "year": "2025",
+        "n_teams": "1455",
+        "public_pct": "50",
+        "shakeup": "0.1291992300516054",
+        "spearman_all": "0.7789127090524587",
+        "size_top1pct": "15.0",
+        "kept_top1pct": "6.0",
+        "kept_frac_top1pct": "0.4",
+        "medal_zone_kept_frac": "0.6344827586206897",
+        "differing_submission_frac_all": "0.19106529209621992"
+      }
+    ],
+    "limitations": [
+      "Top 1 percent is not the gold cutoff.",
+      "Across-competition quantiles are unweighted descriptive summaries.",
+      "21 special private-evaluation designs remain in the 351-table sample.",
+      "Different selected submissions and ties can change rank movement.",
+      "No ARC-AGI-3 private results exist in this ended-competition table."
+    ]
+  },
+  "paired_description": {
+    "games": 25,
+    "mean_score_delta": 3.0661208223458596,
+    "better_equal_worse": [
+      11,
+      7,
+      7
+    ],
+    "catalog_resampling": {
+      "mean": 3.0661208223458596,
+      "catalog_reweighting_p025_p975": [
+        -7.964885661003944,
+        15.136078160829163
+      ],
+      "scope": "Resampling of recorded demo games; not an interval for hidden-game performance."
+    },
+    "scope": "One recorded trajectory per configuration/game; no causal or independent-mechanism claim."
+  }
+}

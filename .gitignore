@@ -1,0 +1,36 @@
+# Bytecode, test, and build caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.pytest-temp/
+.ruff_cache/
+.uv-cache/
+.venv/
+dist/
+build/
+
+# Run logs, trajectories, and large binary artifacts
+*.log
+*.jsonl
+*.parquet
+*.sqlite
+*.db
+*.pkl
+*.pt
+*.pth
+*.npz
+
+# Local runtime report/experiment dumps
+final-solution/experiments/
+final-solution/reports/*
+!final-solution/reports/.gitkeep
+final-solution/docs/*review-package*.md
+
+# Credentials and local secrets (never commit)
+.env
+.kaggle/
+api.json
+kaggle.json
+access_token
+access_token.json

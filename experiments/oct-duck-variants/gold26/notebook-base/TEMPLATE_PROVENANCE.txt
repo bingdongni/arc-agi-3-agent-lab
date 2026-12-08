@@ -1,0 +1,41 @@
+template_owner: dfranzen
+template_kernel: dfranzen/arc-agi-3-milestone-2-solution
+template_version_id: 354090904
+template_source: https://www.kaggle.com/code/dfranzen/arc-agi-3-milestone-2-solution?scriptVersionId=354090904
+template_github: https://github.com/da-fr/arc-agi-3-solution
+template_license: competition Milestone-2 open release (public write-up + public notebook + public GitHub)
+notebook_sha256: db7d47edd1f657abf933856b4a3224256e22fecdaff157124d9c71f9153acafb
+adopted_utc: 2026-10-03
+modifications: |
+  Control arm C. dfranzen's Milestone-2 notebook, plus one shared demo-measurement
+  fix applied identically to arms C, T and G (see MEASUREMENT_PROTOCOL.md section 7.2).
+  Nothing else differs.
+
+  The fix touches exactly two cells and only the non-TRUE_SUBMISSION path:
+
+    cell 16 (customization hook), else-branch only:
+      bm.n_passes            4    -> 1      (matches the competition)
+      bm.solver.concurrency  100  -> 25     (= demo game count, like the
+                                             competition's 120 for 110 games)
+      max_runtime_s_per_game 1500 -> 7255 s (= round(532*60 * 25 / 110))
+    cell 4 (setup_env):
+      if not TRUE_SUBMISSION:
+          SERVER_STARTUP_TIMEOUT = 25 * 60   (was 12*60)
+
+  Why: taaf/benchmark.py starts EVERY game session (n_passes x n_games) before the
+  solver runs, and HarnessSolver stamps started_at at construction, so a session's
+  budget also covers time blocked in the ARC3_MAX_ACTIVE_STREAMS priority gate.
+  The old 25*60 against 25*4=100 sessions and 10 slots left 80 of 100 runs expired
+  still queued with zero actions. The budget formula equalises per-game model time
+  with the competition: 31920 * 10/110 = 2901.8 s there, 7255 * 10/25 = 2902.0 s here.
+
+  Verified byte-level (test_arm_invariants.py, pure CPU):
+    * the if TRUE_SUBMISSION: branch is byte-identical to the pre-fix notebook
+      (concurrency=120, max_runtime_s_per_game=532*60, n_passes=1, save_request_logs=False)
+    * cell 4 = pre-fix cell 4 + one `if not TRUE_SUBMISSION:` guard, nothing else
+    * the fix text is byte-identical across arms C, T and G
+    * ARC3_MEMORY_SECTIONS is still 'off' (this arm is the control)
+    * zero game-id / level / coordinate / colour special-casing in editable cells
+role: baseline control for DR-JMGI A/B
+prior_sha256: 71f18dfe6bd054b9e0825dd38843c831c7dfc383205621de7ddde630e19d5231
+prior_note: pre-fix notebook; its only run (out-base-1-core, mean 1.595) is INVALID as a capability measurement and must not be cited as a baseline. See MEASUREMENT_PROTOCOL.md section 7.2.

@@ -1,0 +1,29 @@
+{
+  "observed_at_utc": "2026-11-02T00:22:33.831181+00:00",
+  "source_kind": "read_only_official_browser_visible_DOM",
+  "rules_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/rules",
+  "submission_limits": {
+    "maximum_per_day": 1,
+    "maximum_final_choices": 2
+  },
+  "submission_page_url": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/submissions",
+  "manual_selection_count": 0,
+  "ui_selection_label": "0/2",
+  "automatic_selection_message": "If fewer than two are selected, Kaggle selects from the best scoring submissions.",
+  "verified_top_records": [
+    {
+      "submission_ref": 57854828,
+      "kernel": "bingdongni/arc3-recovery-20261031/1",
+      "public_score": "27.20",
+      "script_version_id": 364382954
+    },
+    {
+      "submission_ref": 56886523,
+      "kernel": "bingdongni/arc3-e-slip/1",
+      "public_score": "26.66",
+      "script_version_id": 355350342
+    }
+  ],
+  "external_state_changed": false,
+  "limitation": "UI does not disclose private score. Candidate selection should be reviewed again after last formal result. Formal request still requires new explicit user consent."
+}

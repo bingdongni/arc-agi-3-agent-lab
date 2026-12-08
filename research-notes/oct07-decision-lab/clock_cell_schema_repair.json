@@ -1,0 +1,20 @@
+[
+  {
+    "path": "E:\\Kaggle\\gold26\\notebook-fable\\arc3-fable.ipynb",
+    "before_sha256": "c4b24548ac5ad88c23ad6056007af00f8db089be7232d7f92fc12e14f1f2c979",
+    "after_sha256": "e2c84928b3a1edbef2f1b19033f68853378917f3562c93898c895fb1b4cbead9",
+    "removed_only": "id on the newly added clock cell",
+    "nbformat_minor": 4,
+    "notebook_schema_validated": true,
+    "uploaded": false
+  },
+  {
+    "path": "E:\\Kaggle\\gold26\\notebook-a-schedule\\arc3-a-schedule.ipynb",
+    "before_sha256": "f85103dc4800f084e0ee64c8c92e376f24c5923c8fc60c98d2f9634fbc103454",
+    "after_sha256": "0b4e2729517e5362121b691bde6ff2798ba45b299f1dea38ea731e3787306aaa",
+    "removed_only": "id on the newly added clock cell",
+    "nbformat_minor": 4,
+    "notebook_schema_validated": true,
+    "uploaded": false
+  }
+]

@@ -1,0 +1,18 @@
+{
+  "reference_source": "E:\\Kaggle\\arc3-science\\arc3\\state.py",
+  "reference_source_sha256": "b76473c169830675a20f81c99e868496622290704537631f21c5582e566dca0c",
+  "state_abstraction_counterexample": {
+    "raw_frames_differ": true,
+    "per_frame_color_key_collides": true,
+    "frequently_changing_cell_is_removed": true,
+    "masked_exact_key_collides": true
+  },
+  "budget_claim_counterexample": {
+    "survived_actions": 12,
+    "consistent_fatal_threshold": 13,
+    "survival_observations_are_consistent": true,
+    "next_action_is_fatal": true,
+    "scope": "A logical counterexample, not an estimate of any hidden game's actual budget."
+  },
+  "scope": "Synthetic witnesses against universal safety/equivalence claims; no hidden data, no agent-performance result."
+}

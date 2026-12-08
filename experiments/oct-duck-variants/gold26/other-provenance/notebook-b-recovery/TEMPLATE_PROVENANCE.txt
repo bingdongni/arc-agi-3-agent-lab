@@ -1,0 +1,60 @@
+template_owner: dfranzen
+template_kernel: dfranzen/arc-agi-3-milestone-2-solution
+template_version_id: 354090904
+template_source: https://www.kaggle.com/code/dfranzen/arc-agi-3-milestone-2-solution?scriptVersionId=354090904
+template_github: https://github.com/da-fr/arc-agi-3-solution
+template_license: competition Milestone-2 open release (public write-up + public notebook + public GitHub)
+notebook_sha256: adae334ae7096e380606846306805316aa213fd51775acc6040892ba7505131d
+base_sha256: db7d47edd1f657abf933856b4a3224256e22fecdaff157124d9c71f9153acafb
+adopted_utc: 2026-10-05
+generated_by: make_arm_b_notebook.py + make_arm_b_patch.py (E:/Kaggle/.research/20261003)
+
+modifications: |
+  Arm B (recovery epistemics). Built from notebook-base (arm C, sha db7d47ed) and differing in exactly one base cell plus two inserted cells.
+
+    inserted after cell 2 (the harness-patch writefile):
+      + markdown  "## 0b. Arm B: recovery epistemics patch"
+      + code      "%%writefile /kaggle/arm-b.patch"
+
+    cell 4 (setup), and only these two blocks:
+      apply block:   additionally `git apply /kaggle/arm-b.patch` after
+                     harness-changes.patch, with a newline-termination
+                     guard on both patches
+      setup_env:     'ARC3_ARM_B': 'on'   under its own banner
+
+  Two components, both self-gating (they can only render where a failure
+  has already been observed in this run):
+    B-1 fatal_route  death ledger on + facts-only render, capped at 3
+                     suffixes / 1200 chars
+    B-2 reversible   UNDO vs RESET level-progress disclosure after an
+                     observed death only
+
+  Master flag ARC3_ARM_B. Sub-flags ARC3_B_FATAL_ROUTE / ARC3_B_REVERSIBLE
+  follow the master so a mixed result can be attributed. The caps
+  (_B_FATAL_ROUTE_MAX_SUFFIXES = 3, _B_FATAL_ROUTE_MAX_CHARS = 1200)
+  are frozen inside the patch and deliberately NOT env-tunable.
+
+  ARC3_DEATH_LEDGER and ARC3_DEATH_REPEAT_GUARD are NOT set in this
+  notebook: arm B opens the ledger gate itself, and REPEAT_GUARD blocks
+  actions, which is the arm-T failure shape (cd82 6->0, vc33 7->3).
+
+  Everything else is byte-identical to arm C: the `bm` customization cell
+  (including the whole `if TRUE_SUBMISSION:` competition branch), the demo
+  budget formula round(532*60*25/110) == 7255, n_passes=1, the serving
+  stack, the model sources, the startup guard.
+
+  Machine    : machine_shape = NvidiaRtxPro6000 (RULE 4 - verify the
+               GRANTED GPU from the kernel log launcher line after every
+               upload and record it in GPU_ATTESTATION.md)
+  Internet   : enable_internet = false (no internet at eval time)
+  Pre-reg    : preregister_arm_B.py (MECHANISM -> GUARD -> SCORE), frozen
+               BEFORE any arm-B run exists; BAR_MEAN_B = 2.0 is a
+               worth-shipping floor derived from gold arithmetic, NOT
+               fitted to any treatment result
+  Patch test : test_arm_b.py (54 checks: flags-off identity, wording
+               class, caps, rule-21 statics, real git apply + py_compile)
+  Pre-reg test: test_preregister_arm_B.py (33 contract checks; ADOPT is
+               unreachable on score alone)
+
+  Cells changed from base: exactly one (the setup cell), and only in the
+  apply block and the env block. Asserted by the builder.

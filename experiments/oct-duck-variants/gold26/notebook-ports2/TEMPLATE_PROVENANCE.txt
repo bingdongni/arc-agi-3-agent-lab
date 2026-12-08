@@ -1,0 +1,35 @@
+template      : our own gold26/notebook-ports/arc3-ports.ipynb (PLATFORM = PORTS; draws 52.310/49.303, mean 50.81)
+base_sha256   : 3a062ccc4d7dd5159788b8085979c1250ffccc49ee845669327b430a70891421
+notebook_sha256: 492c013d9325b6897269c38dc7693b8370f267e5ca96c402c4347159cedfa8d7
+arm          : ARC3_PORTS v2 - attack the submission-mode KV oversubscription
+                (110 games x 40-60k live tokens = 4-6M vs the measured 1.417M-token
+                / 19.69 GiB GPU pool; the 25-game demo sits at ~1.25M and never sees it)
+                via vLLM OffloadingConnector: 80 GiB pinned-host CPU tier
+                (cpu_bytes_to_use = 80*1024**3, prompt-only default, kv_both), plus
+                stream raise 14 -> 20 on BOTH the server (VLLM_MAX_NUM_SEQS) and the
+                harness gate (ARC3_MAX_ACTIVE_STREAMS): demo log shows 125-180 tok/s
+                aggregate generation at batch 14 (GPU idles between turns), and
+                20 x ~50k = 1.0M stays under the bare GPU pool even in fallback.
+changes vs base: cells 0/4/12/16 ONLY. Cell 0 markdown v2 note; cell 4 gate 14->20;
+                cell 12 appended one audited-edit block (_edit_pairs_v2, 6 pairs,
+                literals DERIVED from the verified EDITS via _pylit - no hand
+                escaping) applied to HIS setup_commands.json text with exactly-once
+                asserts; cell 16 demo_excluded_games = 20 IDs (smoke-5 version
+                creation: g50t/m0r0/sb26/tu93/vc33 kept, partition exact vs the 25
+                real draw-1 game IDs; budget auto-derives to round(532*60*5/110)=1451s,
+                concurrency 5). ALL other cells byte-identical to v1.
+fallbacks     : dual watchdog paths edit HIS WATCHDOG_SCRIPT_TEXT - post-ready crash
+                strips ['--kv-transfer-config', <json>] before the next restart;
+                pre-ready crash strips + retries exactly once, else original
+                sys.exit(1). Worst case = v1 platform (streams 20 retained, 1.0M
+                tokens < 1.417M pool). Fallback does NOT touch batched-tokens or
+                any other knob.
+hygiene       : verify_ports_v2.py 9/9 PASSED - anchors exactly-once in the real
+                reference setup command; patched PYSETUP parses; patched watchdog
+                compiles (--kv-transfer-config x5, both strip paths); untouched
+                cells byte-identical; cell-12 escaping round-trip BYTE-IDENTICAL to
+                direct EDITS application; smoke partition exact; connector surface
+                clean (OffloadingConnector only, no FS tier); v1 pixel edit intact.
+judgment      : infra arm (not behavioral) - demo-5 run is version creation only;
+                ladder anchor remains ports v1 mean 50.81 (ADOPT >=58.8); public
+                transfer judged ONLY by the real submission, per the transfer law.

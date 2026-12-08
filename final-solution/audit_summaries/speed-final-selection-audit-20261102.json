@@ -1,0 +1,38 @@
+{
+  "kind": "read_only_official_final_selection_verification",
+  "recorded_at_utc": "2026-11-02T20:29:14.845003+00:00",
+  "automation_heartbeat_utc": "2026-11-02T20:25:17.711Z",
+  "official_page": "https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-3/submissions",
+  "source": "Live authenticated official Kaggle Submissions page, browser accessibility tree and screenshot inspected via cua_repl",
+  "manual_selection_count": 0,
+  "maximum_final_submissions": 2,
+  "official_selection_policy_text": "Select up to 2 submissions that will count towards your final leaderboard score. If less than 2 are selected, Kaggle will automatically select from your best scoring submissions.",
+  "official_counter_text": "0/2",
+  "auto_selection_candidates_from_visible_yellow_markers": [
+    {
+      "submission_id": 57906422,
+      "kernel": "arc3-speed-final-20261102",
+      "version": 1,
+      "status_text": "Succeeded",
+      "public_score": "28.12"
+    },
+    {
+      "submission_id": 57854828,
+      "kernel": "arc3-recovery-20261031",
+      "version": 1,
+      "status_text": "Succeeded",
+      "public_score": "27.20"
+    }
+  ],
+  "other_retained_formal_result_visible": {
+    "submission_id": 56886523,
+    "kernel": "arc3-e-slip",
+    "version": 1,
+    "status_text": "Succeeded",
+    "public_score": "26.66"
+  },
+  "exact_target_identity_crosscheck": "Official API ref 57906422 binds scriptVersionId 364841078; UI row matches arc3-speed-final-20261102 Version 1, description hash 396a899bd4f4, public score 28.12.",
+  "selection_mutations_performed": false,
+  "diagnostic_or_placeholder_selected": false,
+  "limitations": "These are the currently displayed automatic-selection candidates and public scores. No private leaderboard score or future final-ranking outcome is established. The exact UI capture timestamp is not separately supplied by the tool; recorded_at_utc is the time this verification record was saved after inspection."
+}

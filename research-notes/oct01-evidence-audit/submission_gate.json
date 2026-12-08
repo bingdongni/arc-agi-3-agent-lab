@@ -1,0 +1,22 @@
+{
+  "competition": "arc-prize-2026-arc-agi-3",
+  "as_of_utc_date": "2026-10-01",
+  "decision": "HOLD",
+  "current_scope": "Read-only research and local CPU diagnostics; no upload, submission, GPU job, training, or model download.",
+  "checks": [
+    {"id": "current_rules", "status": "pass", "evidence": "evidence/kaggle_pages.json; browser_source_notes.md"},
+    {"id": "scoring_consistency", "status": "pass", "evidence": "Official wheel calculator cross-check and 75 archived games; test_analysis.py"},
+    {"id": "new_agent_complete", "status": "pending", "evidence": null},
+    {"id": "candidate_modules_actually_active", "status": "pending", "evidence": null},
+    {"id": "mechanism_and_composition_holdout", "status": "pending", "evidence": null},
+    {"id": "same_budget_paired_repeated_ablation", "status": "pending", "evidence": null},
+    {"id": "gold_target_confidence_assessment", "status": "pending", "evidence": "No credible gold-probability estimate yet; current Public cutoff is not the final cutoff."},
+    {"id": "licenses_and_reproduction_manifest", "status": "pending", "evidence": null},
+    {"id": "official_gateway_and_output_contract", "status": "pending", "evidence": null},
+    {"id": "110_games_memory_and_liveness_stress", "status": "pending", "evidence": null},
+    {"id": "cold_start_and_full_run_time_margin", "status": "pending", "evidence": null},
+    {"id": "target_gpu_actual_hardware", "status": "pending", "evidence": "Verify remote configuration and actual device immediately after any future authorized upload."},
+    {"id": "quota_available", "status": "not_met", "evidence": "User reports exhausted Kaggle GPU weekly quota."}
+  ],
+  "interpretation": "Passing local checks increases justified confidence but cannot guarantee a hidden-set medal or absence of all possible errors. This file performs no Kaggle action."
+}

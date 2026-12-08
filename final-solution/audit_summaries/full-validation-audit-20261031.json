@@ -1,0 +1,170 @@
+{
+  "checked_at_utc": "2026-10-30T17:56:28.617458+00:00",
+  "kind": "completed_public_stability_audit_not_private_score_or_causal_ablation",
+  "validation_version": {
+    "reference": "bingdongni/arc3-full-evidence-validation-20261030/1",
+    "local_notebook_sha256": "b8d3d3e9a4df3e10989d4c59d99ec488b4a6d3a4daee9f5cf65b3c26638e4e4c",
+    "remote_notebook_sha256": "3a7f5094849733a91eee723b7e77189758bdeefdfeb7943cdd116504bedc8058",
+    "execution_cells_sha256": "79c0d6e58f793b3cf6e6f4e820c7553dc11a1ebe5cc30638b07f8ae77d95caeb",
+    "source_archive_sha256": "4ca30c9bba1e8261c043f9578805e5168f1188e0411e7b39fb7fc18db2f1d421",
+    "inputs_runtime_verified": true,
+    "state": "remote_verified_complete"
+  },
+  "production_receipt": {
+    "checked_at_utc": "2026-10-30T17:51:26.904872+00:00",
+    "execution_cells_sha256": "c7e583452f14698f713d34245ac96875d45661be04ed5cc4cc1098a9e195e9ec",
+    "kernel_id": "bingdongni/arc3-final-20261030",
+    "local_notebook_sha256": "dbbc5714718f4bc7d9d1073b99280b751724df57464788c34beb092d065ad1b9",
+    "policy_features": {
+      "action_evidence": true,
+      "model_checks": false
+    },
+    "remote_notebook_sha256": "29094960833411716849b4b0f6a9d5deedac6d3beb6c547d27da0e7271699315",
+    "state": "remote_verified",
+    "version": 2
+  },
+  "metrics": {
+    "games": 25,
+    "states": {
+      "cancelled": 18,
+      "won": 7
+    },
+    "won_games": 7,
+    "completed_levels": 110,
+    "total_levels": 183,
+    "non_reset_actions": 5233,
+    "all_actions": 5253,
+    "mean_public_score": 47.599889769112316,
+    "positive_score_games": 24,
+    "policy_budget_seconds": 7200,
+    "policy_elapsed_seconds": 7295.359683036804,
+    "recorded_generated_tokens_action_plus_final": 4112381,
+    "analyzer_generated_tokens_from_solver_notes": 4326477,
+    "token_accounting_gap": 214096,
+    "token_limitation": "Distinct accounting surfaces disagree by 214096. Inspection/terminal output not attached to an action is a likely contributor from the inspected solver lifecycle; no exact reconciliation is established. Neither counter certifies server-side tokens of interrupted requests. This is not matched compute."
+  },
+  "feedback_audit": {
+    "scope": "three diagnostic transcripts, not all 25 games",
+    "selection": "first hash-ordered game re86, first fully won game ar25, sole zero-score game sk48",
+    "transcripts": [
+      {
+        "game": "ar25-0c556536_p0",
+        "file_bytes": 1915021,
+        "tool_results": 89,
+        "feedback_messages": 39,
+        "feedback_errors": 0,
+        "feedback_with_translation": 11,
+        "feedback_with_contrast": 34,
+        "feedback_with_alias_warning": 0,
+        "tool_error_categories": {
+          "NameError": 3,
+          "ValueError": 1
+        },
+        "timeout_status_count": 0,
+        "feedback_examples": [
+          "|\n  Observed action effects (examples, not universal rules):\n  L1 step 1 UP: 109 changed cells in bbox(row,col)=(0, 18, 23, 63); b removed=54, added=54; all c pixels translate (drow,dcol)=(-3, 0), n=45; B removed=24, added=25; all W pixels translate (drow,dcol)=(-3, 0), n=5\n\n"
+        ],
+        "auxiliary_error_examples": []
+      },
+      {
+        "game": "re86-8af5384d_p0",
+        "file_bytes": 2775314,
+        "tool_results": 109,
+        "feedback_messages": 62,
+        "feedback_errors": 0,
+        "feedback_with_translation": 60,
+        "feedback_with_contrast": 59,
+        "feedback_with_alias_warning": 0,
+        "tool_error_categories": {
+          "NameError": 2,
+          "TypeError": 2,
+          "KeyError": 1,
+          "AttributeError": 1
+        },
+        "timeout_status_count": 0,
+        "feedback_examples": [
+          "|\n  Observed action effects (examples, not universal rules):\n  L1 step 1 LEFT: 61 changed cells in bbox(row,col)=(32, 20, 63, 63); b removed=30, added=30; B removed=29, added=29; all W pixels translate (drow,dcol)=(0, -3), n=1; w removed=0, added=1\n\n"
+        ],
+        "auxiliary_error_examples": []
+      },
+      {
+        "game": "sk48-d8078629_p0",
+        "file_bytes": 844330,
+        "tool_results": 29,
+        "feedback_messages": 20,
+        "feedback_errors": 0,
+        "feedback_with_translation": 0,
+        "feedback_with_contrast": 14,
+        "feedback_with_alias_warning": 0,
+        "tool_error_categories": {
+          "IndexError": 1
+        },
+        "timeout_status_count": 1,
+        "feedback_examples": [
+          "|\n  Observed action effects (examples, not universal rules):\n  L1 step 1 RIGHT: 12 changed cells in bbox(row,col)=(38, 23, 39, 28); c removed=12, added=0; w removed=0, added=8; g removed=0, added=4\n\n"
+        ],
+        "auxiliary_error_examples": []
+      }
+    ],
+    "driver_timeout_lines": 20,
+    "unique_timeout_messages": 10,
+    "timeout_first_seconds": 8137.713029174,
+    "timeout_last_seconds": 8155.552327997,
+    "log_max_seconds": 8244.891277041
+  },
+  "warning_audit": [
+    {
+      "path": "reports/probe-output/serve.log",
+      "missing_wrapt_startup_messages": 4,
+      "cuda_error_count": 0,
+      "runtime_error_count": 0
+    },
+    {
+      "path": "reports/action-evidence-output/serve.log",
+      "missing_wrapt_startup_messages": 4,
+      "cuda_error_count": 0,
+      "runtime_error_count": 0
+    },
+    {
+      "path": "reports/full-validation-output/serve.log",
+      "missing_wrapt_startup_messages": 4,
+      "cuda_error_count": 0,
+      "runtime_error_count": 0
+    }
+  ],
+  "exception_scope": {
+    "all_game_solver_error_notes": [],
+    "sampled_model_tool_errors": 11,
+    "model_tool_error_limitation": "Recovered model-authored code errors are not a claim of zero bugs; only three transcripts were inspected. No game state is crashed/gave_up in the final summary."
+  },
+  "quota": {
+    "gpu_hours_remaining": 6.109340833333332,
+    "gpu_reserved_hours": 0.0,
+    "full_validation_and_production_commit_hours": 2.3042216666666677,
+    "refresh_utc": "2026-10-31T00:00:00Z"
+  },
+  "candidate_decision": {
+    "version": 2,
+    "passed_public_stability_gate": true,
+    "rationale": "Exact deployed source and runtime bindings match. All 25 games acted and ended won or at budget; feedback delivered in sampled transcripts; known startup warnings also appear in earlier runs. No blocking infrastructure regression was identified by this audit.",
+    "remaining_uncertainties": [
+      "No matched full-budget control run; no causal uplift estimate",
+      "25 public games are not the competition scoring set",
+      "Two prior formal zero scores remain unexplained",
+      "Only three of 25 full transcripts inspected",
+      "Model code errors and runtime warnings remain; no zero-bug certification"
+    ],
+    "competition_submission_sent": false,
+    "next_action": "At 2026-10-31 08:05 China time reconcile submission history, actual UTC allowance and exact version/manifest before a single eligible production v2 code submission. Never submit the diagnostic notebook."
+  },
+  "download_scope": {
+    "summary_and_serving_logs": true,
+    "transcript_games": [
+      "ar25-0c556536_p0",
+      "re86-8af5384d_p0",
+      "sk48-d8078629_p0"
+    ],
+    "total_downloaded_bytes": 8468859,
+    "weights_or_datasets_downloaded": false
+  }
+}

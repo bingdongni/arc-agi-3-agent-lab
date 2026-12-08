@@ -1,0 +1,44 @@
+template_owner: dfranzen
+template_kernel: dfranzen/arc-agi-3-milestone-2-solution
+template_version_id: 354090904
+template_source: https://www.kaggle.com/code/dfranzen/arc-agi-3-milestone-2-solution?scriptVersionId=354090904
+template_github: https://github.com/da-fr/arc-agi-3-solution
+template_license: competition Milestone-2 open release (public write-up + public notebook + public GitHub)
+notebook_sha256: c3bb33bc11d2badf603eacdb4680d2161ce4ca29f19d6eb9fd9a6b30fc2dbac4
+base_sha256: db7d47edd1f657abf933856b4a3224256e22fecdaff157124d9c71f9153acafb
+adopted_utc: 2026-10-05
+generated_by: make_arm_i_notebook.py + make_arm_i_patch.py (E:/Kaggle/.research/20261003)
+
+modifications: |
+  Arm I (narrow derived-fact injection). Built from notebook-base (arm C, sha db7d47ed) and differing in exactly one base cell plus two inserted cells.
+
+    inserted after cell 2 (the harness-patch writefile):
+      + markdown  "## 0b. Arm I: narrow derived-fact injection patch"
+      + code      "%%writefile /kaggle/arm-i.patch"
+
+    cell 4 (setup), and only these two blocks:
+      apply block:   additionally `git apply /kaggle/arm-i.patch` after
+                     harness-changes.patch, with a newline-termination
+                     guard on both patches
+      setup_env:     'ARC3_ARM_I': 'on'   under its own banner
+
+  Single variable ARC3_ARM_I. The three sub-flags (ARC3_I_LEVEL_TRANSFER /
+  ARC3_I_COVERAGE / ARC3_I_REGIME) follow the master by default and are
+  deliberately NOT pinned here, so a mixed result can still be attributed
+  by flipping one sub-flag off in a later run.
+
+  Everything else is byte-identical to arm C: the `bm` customization cell
+  (including the whole `if TRUE_SUBMISSION:` competition branch), the demo
+  budget formula round(532*60*25/110) == 7255, n_passes=1, the serving
+  stack, the model sources, the startup guard.
+
+  Machine    : machine_shape = NvidiaRtxPro6000 (RULE 4 - verify the
+               GRANTED GPU from the kernel log launcher line after every
+               upload and record it in GPU_ATTESTATION.md)
+  Internet   : enable_internet = false (no internet at eval time)
+  Pre-reg    : preregister_arm_i.py (MECHANISM -> SCORE -> GUARD), frozen
+               BEFORE any arm-I run exists
+  Retrodict  : retrodict_burn_gate.py (0/57 won fires, 8/17 stuck covered)
+
+  Cells changed from base: exactly one (the setup cell), and only in the
+  apply block and the env block. Asserted by the builder.

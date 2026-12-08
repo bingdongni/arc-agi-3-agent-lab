@@ -1,0 +1,21 @@
+{
+  "full_report_sha256": "b0f49309d96b3346840a16763e9fb028801c45f50c05491bdf4a9b343d9c239e",
+  "all_exact": true,
+  "sessions": 100,
+  "games": 25,
+  "frames": 51171,
+  "components_min": 1,
+  "components_max": 883,
+  "old_cpu_seconds": 7999.890625,
+  "new_cpu_seconds": 929.84375,
+  "cpu_speedup": 8.603478406990423,
+  "session_speedup_min": 2.106382978723404,
+  "session_speedup_max": 26.808314087759815,
+  "session_speedup_median": 7.572020681561057,
+  "old_frames_over_half_cpu_second": 1539,
+  "new_frames_over_half_cpu_second": 0,
+  "scope": "complete_output_equality_on_historical_public_frames_and_local_CPU_timing_only",
+  "policy_score_gain_measured": false,
+  "source_archive_sha256": "4fc65ff7d9014ba33242cd6c22838200fb1ca30578c513fe54d35c125fb868e0",
+  "candidate_notebook_sha256": "396a899bd4f41deb5d9200c118b40d6f8d4f304b8c5fe54acf2173d9dca234b8"
+}

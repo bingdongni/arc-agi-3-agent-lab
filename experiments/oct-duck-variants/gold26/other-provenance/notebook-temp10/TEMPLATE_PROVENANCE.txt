@@ -1,0 +1,5 @@
+template      : gold26/notebook-base (arc3-base-dfranzen.ipynb)
+base_sha256   : db7d47edd1f657abf933856b4a3224256e22fecdaff157124d9c71f9153acafb
+notebook_sha256: e46171676fd2370241a84d091b306ba15bcd073da0b09737b7591bf8aef12e23
+single variable: LOCAL_ANALYZER_TEMPERATURE 0.7 -> 1.0 (cell 4, one line)
+all other cells byte-identical to base (25-game demo, competition branch untouched)

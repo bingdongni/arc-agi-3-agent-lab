@@ -1,0 +1,10 @@
+template      : gold26/notebook-base (arc3-base-dfranzen.ipynb)
+base_sha256   : db7d47edd1f657abf933856b4a3224256e22fecdaff157124d9c71f9153acafb
+notebook_sha256: 9cc400a7d185af1918b386bb3e6fa6a763db7cc467edd3070e513d58a7a6fd3f
+single variable: the concurrency triple 10 -> 16 (H_SLOTS, frozen in
+  preregister_arm_h.py before any arm-H run): MAXREQ, CUDAGRAPH_MAXBS,
+  ARC3_MAX_ACTIVE_STREAMS - three literals, two cells, nothing else
+why           : hidden contention is 4.4x demo (110/10 vs 25/10); the
+  triple is the engine cap on throughput, so this arm targets the
+  demo->hidden conversion ratio, the largest uncertainty in the gold
+  arithmetic.  Stage 1 of the prereg measures the KV-thrash risk.

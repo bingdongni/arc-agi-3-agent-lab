@@ -1,0 +1,18 @@
+template      : our own gold26/notebook-merge/arc3-merge.ipynb (PLATFORM = MERGE; draws 47.530/45.935, mean 46.73)
+base_sha256   : 354b99b7378e3d4981529fb95545ebf7c226d5e0d7e2f4c0306e461b23f5ac82
+notebook_sha256: 3a062ccc4d7dd5159788b8085979c1250ffccc49ee845669327b430a70891421
+arm          : ARC3_PORTS LHS_DIFF stage-1 port on the merge platform
+                (ranks 1+2+3 only, facts-channel: game_overs+actions_this_life disclosure,
+                history[i].plan own-words channel, per-step pixel telemetry;
+                injection-immune surfaces only, per the context-injection law 0-for-3)
+changes vs base: cell 2 ONLY - ports-incremental.patch (36304 chars, 5 files:
+                agent/prompts.py, agent/python_tool_sandbox.py, agent/runtime_state.py,
+                agent/tool_agent.py, framework/solver.py) appended to the merge cell-2
+                patch after a single separating newline; single writefile + single
+                git apply in cell 4 unchanged. ALL other cells byte-identical.
+hygiene       : ports patch LF-only, no __pycache__/tmp/research-path strings; combined
+                patch dry-run on fresh pristine bundle = APPLY CLEAN and content-identical
+                (diff -rq --strip-trailing-cr) to the ported prod tree that passed the
+                48-check behavior wall incl. real sandbox subprocess round-trip.
+judgment      : judge_35b.py, frozen demo-25 ladder ON THE MERGE PLATFORM:
+                control 46.73 (two draws), ADOPT >=54.7, LEAN 50.7-54.7, REJECT <50.7

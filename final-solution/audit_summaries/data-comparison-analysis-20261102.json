@@ -1,0 +1,485 @@
+{
+  "arms": {
+    "control_1": {
+      "actions": 3886,
+      "counter_encoding": {
+        "namespace_internal_errors": "implicit_zero_from_sealed_sparse_counter"
+      },
+      "drop_reasons": {},
+      "elapsed_seconds": 5520.145510196686,
+      "levels": 92,
+      "non_reset_actions": 3874,
+      "python_error_counts": {
+        "AttributeError": 10,
+        "EvidenceVisualPendingError": 1,
+        "ImportError": 15,
+        "IndexError": 16,
+        "KeyError": 15,
+        "NameError": 32,
+        "RuntimeError": 3,
+        "StaleStateActionError": 20,
+        "TerminalStateActionError": 3,
+        "TypeError": 23,
+        "ValueError": 7,
+        "unclassified_python_error": 8
+      },
+      "recorded_generated_tokens": 3167089,
+      "score": 38.76431399130493,
+      "total_levels": 183,
+      "wins": 5,
+      "workspace_counts": {
+        "agents": 25,
+        "calls_syntactically_referencing_prior_names": 0,
+        "calls_with_prior_names": 0,
+        "feature_flag_mismatch": 0,
+        "feature_prompt_mismatch": 0,
+        "namespace_internal_errors": 0,
+        "python_calls": 1719,
+        "syntactically_referenced_prior_names": 0,
+        "workspace_payloads": 0
+      }
+    },
+    "control_2": {
+      "actions": 3447,
+      "counter_encoding": {
+        "namespace_internal_errors": "implicit_zero_from_sealed_sparse_counter"
+      },
+      "drop_reasons": {},
+      "elapsed_seconds": 5464.080957889557,
+      "levels": 90,
+      "non_reset_actions": 3439,
+      "python_error_counts": {
+        "AssertionError": 2,
+        "AttributeError": 4,
+        "EvidenceVisualPendingError": 1,
+        "ImportError": 10,
+        "IndexError": 6,
+        "KeyError": 17,
+        "NameError": 40,
+        "RuntimeError": 4,
+        "StaleStateActionError": 16,
+        "TerminalStateActionError": 1,
+        "TypeError": 28,
+        "ValueError": 13,
+        "unclassified_python_error": 6
+      },
+      "recorded_generated_tokens": 3043292,
+      "score": 41.48611158324988,
+      "total_levels": 183,
+      "wins": 6,
+      "workspace_counts": {
+        "agents": 25,
+        "calls_syntactically_referencing_prior_names": 0,
+        "calls_with_prior_names": 0,
+        "feature_flag_mismatch": 0,
+        "feature_prompt_mismatch": 0,
+        "namespace_internal_errors": 0,
+        "python_calls": 1736,
+        "syntactically_referenced_prior_names": 0,
+        "workspace_payloads": 0
+      }
+    },
+    "control_3": {
+      "actions": 4107,
+      "counter_encoding": {
+        "namespace_internal_errors": "implicit_zero_from_sealed_sparse_counter"
+      },
+      "drop_reasons": {},
+      "elapsed_seconds": 5520.12619304657,
+      "levels": 94,
+      "non_reset_actions": 4094,
+      "python_error_counts": {
+        "AttributeError": 4,
+        "ImportError": 11,
+        "IndexError": 12,
+        "KeyError": 10,
+        "NameError": 33,
+        "RuntimeError": 8,
+        "StaleStateActionError": 25,
+        "TerminalStateActionError": 3,
+        "TypeError": 20,
+        "ValueError": 8,
+        "unclassified_python_error": 14
+      },
+      "recorded_generated_tokens": 3241647,
+      "score": 39.14066170332837,
+      "total_levels": 183,
+      "wins": 4,
+      "workspace_counts": {
+        "agents": 25,
+        "calls_syntactically_referencing_prior_names": 0,
+        "calls_with_prior_names": 0,
+        "feature_flag_mismatch": 0,
+        "feature_prompt_mismatch": 0,
+        "namespace_internal_errors": 0,
+        "python_calls": 1720,
+        "syntactically_referenced_prior_names": 0,
+        "workspace_payloads": 0
+      }
+    },
+    "data_1": {
+      "actions": 3613,
+      "counter_encoding": {
+        "namespace_internal_errors": "implicit_zero_from_sealed_sparse_counter"
+      },
+      "drop_reasons": {
+        "256 KiB namespace limit": 443,
+        "64-name limit": 309,
+        "RESET or level boundary; namespace cleared": 86,
+        "container size limit": 7,
+        "no valid final data payload; namespace cleared": 2,
+        "unsupported type; only inert builtin data is retained": 297
+      },
+      "elapsed_seconds": 5520.281728506088,
+      "levels": 91,
+      "non_reset_actions": 3605,
+      "python_error_counts": {
+        "AttributeError": 5,
+        "ImportError": 7,
+        "IndexError": 24,
+        "KeyError": 12,
+        "NameError": 25,
+        "RuntimeError": 2,
+        "StaleStateActionError": 22,
+        "TerminalStateActionError": 5,
+        "TypeError": 15,
+        "ValueError": 5,
+        "unclassified_python_error": 12
+      },
+      "recorded_generated_tokens": 3178351,
+      "score": 38.52648677395932,
+      "total_levels": 183,
+      "wins": 5,
+      "workspace_counts": {
+        "agents": 25,
+        "calls_retaining_names": 1631,
+        "calls_syntactically_referencing_prior_names": 1394,
+        "calls_with_prior_names": 1610,
+        "feature_flag_mismatch": 0,
+        "feature_prompt_mismatch": 0,
+        "namespace_internal_errors": 0,
+        "python_calls": 1732,
+        "reported_drops": 1204,
+        "sum_retained_name_counts": 40296,
+        "syntactically_referenced_prior_names": 5848,
+        "workspace_payloads": 1722
+      }
+    },
+    "data_2": {
+      "actions": 3507,
+      "counter_encoding": {
+        "namespace_internal_errors": "implicit_zero_from_sealed_sparse_counter"
+      },
+      "drop_reasons": {
+        "256 KiB namespace limit": 575,
+        "64-name limit": 223,
+        "RESET or level boundary; namespace cleared": 79,
+        "container size limit": 5,
+        "no valid final data payload; namespace cleared": 5,
+        "unsupported type; only inert builtin data is retained": 290
+      },
+      "elapsed_seconds": 5520.141816854477,
+      "levels": 84,
+      "non_reset_actions": 3497,
+      "python_error_counts": {
+        "AttributeError": 6,
+        "EvidenceVisualPendingError": 1,
+        "ImportError": 10,
+        "IndexError": 23,
+        "KeyError": 8,
+        "NameError": 40,
+        "RuntimeError": 1,
+        "StaleStateActionError": 18,
+        "TypeError": 18,
+        "UnboundLocalError": 2,
+        "ValueError": 9,
+        "ZeroDivisionError": 1,
+        "unclassified_python_error": 11
+      },
+      "recorded_generated_tokens": 3219769,
+      "score": 33.95884894949811,
+      "total_levels": 183,
+      "wins": 5,
+      "workspace_counts": {
+        "agents": 25,
+        "calls_retaining_names": 1620,
+        "calls_syntactically_referencing_prior_names": 1347,
+        "calls_with_prior_names": 1592,
+        "feature_flag_mismatch": 0,
+        "feature_prompt_mismatch": 0,
+        "namespace_internal_errors": 0,
+        "python_calls": 1715,
+        "reported_drops": 1242,
+        "sum_retained_name_counts": 38163,
+        "syntactically_referenced_prior_names": 5946,
+        "workspace_payloads": 1709
+      }
+    },
+    "data_3": {
+      "actions": 3420,
+      "counter_encoding": {
+        "namespace_internal_errors": "implicit_zero_from_sealed_sparse_counter"
+      },
+      "drop_reasons": {
+        "256 KiB namespace limit": 409,
+        "64-name limit": 170,
+        "RESET or level boundary; namespace cleared": 81,
+        "container size limit": 9,
+        "no valid final data payload; namespace cleared": 5,
+        "unsupported type; only inert builtin data is retained": 345
+      },
+      "elapsed_seconds": 5487.482910394669,
+      "levels": 86,
+      "non_reset_actions": 3408,
+      "python_error_counts": {
+        "AssertionError": 1,
+        "AttributeError": 9,
+        "ImportError": 11,
+        "IndexError": 21,
+        "KeyError": 17,
+        "NameError": 26,
+        "RecursionError": 1,
+        "RuntimeError": 4,
+        "StaleStateActionError": 16,
+        "TerminalStateActionError": 1,
+        "TypeError": 23,
+        "UnboundLocalError": 1,
+        "ValueError": 9,
+        "unclassified_python_error": 12
+      },
+      "recorded_generated_tokens": 3150823,
+      "score": 37.94316416499083,
+      "total_levels": 183,
+      "wins": 5,
+      "workspace_counts": {
+        "agents": 25,
+        "calls_retaining_names": 1581,
+        "calls_syntactically_referencing_prior_names": 1270,
+        "calls_with_prior_names": 1552,
+        "feature_flag_mismatch": 0,
+        "feature_prompt_mismatch": 0,
+        "namespace_internal_errors": 0,
+        "python_calls": 1676,
+        "reported_drops": 1066,
+        "sum_retained_name_counts": 37404,
+        "syntactically_referenced_prior_names": 5599,
+        "workspace_payloads": 1669
+      }
+    }
+  },
+  "automatic_merge_or_submission_authorized": false,
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 20261101,
+  "conditional_game_cluster_95_interval": [
+    -10.71690384981648,
+    3.8098664562616014
+  ],
+  "control_mean": 39.797029092627724,
+  "controller_sha256": "7e63ef85ff69c2ec18710625983266b212875be17c4dea4834cb73c940504689",
+  "data_mean": 36.80949996281609,
+  "games_improved": 12,
+  "games_tied": 2,
+  "games_worsened": 11,
+  "kind": "conditional_public_data_workspace_analysis_not_private_score",
+  "limitations": [
+    "25 public games; no held-out or private-score estimate",
+    "equal wall budgets, not equal generated tokens",
+    "three repeats do not establish full run/scheduling uncertainty",
+    "syntactic prior-name references are not proof of executed reads",
+    "fresh policy processes but shared warm SGLang model with idle flushes",
+    "no real Kaggle scoring sidecar/Parquet validation",
+    "Bootstrap clusters games and conditions on these six completed runs, not a population of runs.",
+    "Public environment tuning/selection bias and different private games are not covered.",
+    "Passing the screen requires independent artifact/qualification review and explicit user approval before submission."
+  ],
+  "mean_difference": -2.9875291298116355,
+  "median_difference": 0.0,
+  "pairs": [
+    {
+      "actions_difference": -273,
+      "control": "control_1",
+      "data": "data_1",
+      "levels_difference": -1,
+      "non_reset_actions_difference": -269,
+      "recorded_generated_tokens_difference": 11262,
+      "score_difference": -0.23782721734561107,
+      "wins_difference": 0
+    },
+    {
+      "actions_difference": 60,
+      "control": "control_2",
+      "data": "data_2",
+      "levels_difference": -6,
+      "non_reset_actions_difference": 58,
+      "recorded_generated_tokens_difference": 176477,
+      "score_difference": -7.527262633751768,
+      "wins_difference": -1
+    },
+    {
+      "actions_difference": -687,
+      "control": "control_3",
+      "data": "data_3",
+      "levels_difference": -8,
+      "non_reset_actions_difference": -686,
+      "recorded_generated_tokens_difference": -90824,
+      "score_difference": -1.1974975383375366,
+      "wins_difference": 1
+    }
+  ],
+  "per_game": [
+    {
+      "control_mean": 86.11111111111113,
+      "data_mean": 100.0,
+      "difference": 13.888888888888872,
+      "game_id": "ar25-0c556536"
+    },
+    {
+      "control_mean": 3.7037037037037037,
+      "data_mean": 0.6749311294765841,
+      "difference": -3.0287725742271197,
+      "game_id": "bp35-0a0ad940"
+    },
+    {
+      "control_mean": 80.77054448731309,
+      "data_mean": 33.4157372378613,
+      "difference": -47.35480724945179,
+      "game_id": "cd82-fb555c5d"
+    },
+    {
+      "control_mean": 7.659334345631386,
+      "data_mean": 33.33333333333333,
+      "difference": 25.673998987701943,
+      "game_id": "cn04-2fe56bfb"
+    },
+    {
+      "control_mean": 25.27451318661186,
+      "data_mean": 0.0,
+      "difference": -25.27451318661186,
+      "game_id": "dc22-fdcac232"
+    },
+    {
+      "control_mean": 82.53968253968254,
+      "data_mean": 82.53968253968254,
+      "difference": 0.0,
+      "game_id": "ft09-0d8bbf25"
+    },
+    {
+      "control_mean": 11.904761904761905,
+      "data_mean": 3.571428571428571,
+      "difference": -8.333333333333334,
+      "game_id": "g50t-5849a774"
+    },
+    {
+      "control_mean": 38.49530690165707,
+      "data_mean": 20.335526660187885,
+      "difference": -18.159780241469182,
+      "game_id": "ka59-38d34dbb"
+    },
+    {
+      "control_mean": 3.03030303030303,
+      "data_mean": 1.8181818181818181,
+      "difference": -1.2121212121212117,
+      "game_id": "lf52-271a04aa"
+    },
+    {
+      "control_mean": 80.55555555555556,
+      "data_mean": 100.0,
+      "difference": 19.444444444444443,
+      "game_id": "lp85-305b61c3"
+    },
+    {
+      "control_mean": 15.112427542431062,
+      "data_mean": 19.192194184758815,
+      "difference": 4.079766642327753,
+      "game_id": "ls20-9607627b"
+    },
+    {
+      "control_mean": 14.285714285714285,
+      "data_mean": 30.158730158730155,
+      "difference": 15.87301587301587,
+      "game_id": "m0r0-492f87ba"
+    },
+    {
+      "control_mean": 90.47619047619048,
+      "data_mean": 33.333333333333336,
+      "difference": -57.142857142857146,
+      "game_id": "r11l-495a7899"
+    },
+    {
+      "control_mean": 52.77777777777778,
+      "data_mean": 37.037037037037045,
+      "difference": -15.740740740740733,
+      "game_id": "re86-8af5384d"
+    },
+    {
+      "control_mean": 5.5697167556837925,
+      "data_mean": 12.802265074992349,
+      "difference": 7.232548319308556,
+      "game_id": "s5i5-18d95033"
+    },
+    {
+      "control_mean": 89.86226851851852,
+      "data_mean": 90.47759101130073,
+      "difference": 0.6153224927822123,
+      "game_id": "sb26-7fbdac44"
+    },
+    {
+      "control_mean": 47.46316800192036,
+      "data_mean": 34.45176303642607,
+      "difference": -13.011404965494286,
+      "game_id": "sc25-635fd71a"
+    },
+    {
+      "control_mean": 3.7037037037037037,
+      "data_mean": 3.7037037037037037,
+      "difference": 0.0,
+      "game_id": "sk48-d8078629"
+    },
+    {
+      "control_mean": 12.698412698412696,
+      "data_mean": 4.761904761904762,
+      "difference": -7.936507936507934,
+      "game_id": "sp80-589a99af"
+    },
+    {
+      "control_mean": 9.62962962962963,
+      "data_mean": 13.333333333333334,
+      "difference": 3.703703703703704,
+      "game_id": "su15-1944f8ab"
+    },
+    {
+      "control_mean": 3.571428571428571,
+      "data_mean": 13.754539133122151,
+      "difference": 10.18311056169358,
+      "game_id": "tn36-ef4dde99"
+    },
+    {
+      "control_mean": 80.95238095238096,
+      "data_mean": 89.00266088818277,
+      "difference": 8.050279935801811,
+      "game_id": "tr87-cd924810"
+    },
+    {
+      "control_mean": 55.62994348742194,
+      "data_mean": 68.83542238797533,
+      "difference": 13.205478900553388,
+      "game_id": "tu93-0768757b"
+    },
+    {
+      "control_mean": 91.66666666666667,
+      "data_mean": 90.00049603174602,
+      "difference": -1.6661706349206469,
+      "game_id": "vc33-5430563c"
+    },
+    {
+      "control_mean": 1.4814814814814816,
+      "data_mean": 3.7037037037037037,
+      "difference": 2.2222222222222223,
+      "game_id": "wa30-ee6fef47"
+    }
+  ],
+  "preregistered_public_screen_passed": false,
+  "sealed_build_sha256": "1a1febab335e2822bf00e62bc4a25c79aeb4762eb45abed61baa7cb9ad12752a",
+  "source_archive_sha256": "deb4a8d9437b5435b13b957275b9b3ca2af6876dbc6e99fa7caffe18bf928727",
+  "summary_sha256": "43fa13ddfeac8a41c8c464791fc90c694fcb878ce2a35f5effb4240a20f264b6"
+}

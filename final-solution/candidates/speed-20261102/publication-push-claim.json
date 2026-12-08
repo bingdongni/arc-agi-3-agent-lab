@@ -1,0 +1,10 @@
+{
+  "checked_at_utc": "2026-11-02T10:19:41.389009+00:00",
+  "kernel_id": "bingdongni/arc3-speed-final-20261102",
+  "local_notebook_sha256": "396a899bd4f41deb5d9200c118b40d6f8d4f304b8c5fe54acf2173d9dca234b8",
+  "policy_features": {
+    "action_evidence": true,
+    "model_checks": false
+  },
+  "state": "local_verified"
+}

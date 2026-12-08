@@ -1,0 +1,47 @@
+{
+  "scope": "startup_only_not_formal_or_private_score",
+  "qualified_at_utc": "2026-11-02T10:18:00.005887+00:00",
+  "kernel_metadata_sha256": "5e24e2eee93c7cf89b42ef889a3050310996e15625ca202f5077f49f0303bf1c",
+  "notebook_sha256": "396a899bd4f41deb5d9200c118b40d6f8d4f304b8c5fe54acf2173d9dca234b8",
+  "source_archive_sha256": "4fc65ff7d9014ba33242cd6c22838200fb1ca30578c513fe54d35c125fb868e0",
+  "diagnostic_reference": "bingdongni/do-not-submit-arc3-speed-health-20261102/1",
+  "diagnostic_notebook_sha256": "8c96640612afde805b20307bdc6d1de0cd8f8df151d5203eb088087dd0680dcd",
+  "diagnostic_execution_cells_sha256": "f7aac205b07c0ef26c597091304f768ff83cd25ce39b050e36b912a224c64238",
+  "remote_notebook_sha256": "c1e069be88c611e5fcd44774cfb21a226896e9a093165cf99ef078963b3332ff",
+  "summary_sha256": "d1d7cae0a692eb667507873b06f333607fe46ed127611f5fda6c153cddf00f77",
+  "push_receipt_sha256": "9e93cf4260769da486530b98e976f460d09daa32e1e5f18874a8cc6a1c8898b4",
+  "loaded_source_sha256": {
+    "inference/agent/tool_agent.py": "9b1eec0b1b7ae390e404090be52989360932e72a39b328b957da57c3c3b19eae",
+    "inference/agent/python_tool_sandbox.py": "5510ccc6011de7a0185a8ba5ba9ff10ac73ac8fe5effe21a13b926e829cd3e20",
+    "inference/utils/segmentation.py": "a4f0161377a815dbac2dbbdaa6432643741aab41059337689e31765c7921ef64"
+  },
+  "feature_counts": {
+    "agents": 2,
+    "flag_mismatch": 0,
+    "prompt_mismatch": 0
+  },
+  "segmentation_checks": {
+    "checked_frames": 119,
+    "mismatches": 0,
+    "old_cpu_seconds": 5.790883936000032,
+    "new_cpu_seconds": 1.0302213129999762,
+    "errors": 0
+  },
+  "health_gate": {
+    "actual_model_calls": 180,
+    "http_attempts": 180,
+    "failed_attempts": 0,
+    "blocked_calls": 0,
+    "all_calls_preceded_by_http_200": true
+  },
+  "health_probe_sha256": "1164886c74e327ed584b90d691ba287cf4900df073e079aad67404f908bca607",
+  "controller_sha256": "ca12eff6ac8bf17a19ffca8160d60f8df4d488924e71e0581476a8ca5963107d",
+  "new_test_sha256": "006ade1d793849750b7f79da75daee213a5756e604ec78c49e6ce2569c3f182d",
+  "reference_segmentation_sha256": "0d19669e5a36351e41a6b94b7c68f5b258829de78441a03a8749687c262b452c",
+  "limitations": [
+    "two public environments, not hidden games",
+    "Kaggle sidecar/output-file ownership is NOT tested; Parquet assertion omitted",
+    "no private-score, formal-score or medal estimate"
+  ],
+  "parquet_sink_tested": false
+}

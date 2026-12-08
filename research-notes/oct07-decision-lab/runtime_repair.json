@@ -1,0 +1,24 @@
+[
+  {
+    "path": "E:\\Kaggle\\gold26\\notebook-fable\\arc3-fable.ipynb",
+    "cell": 21,
+    "before_sha256": "aea768f9fffcf6de6cb50907893a3602e1894d2b10476022993721960b9bb41e",
+    "after_sha256": "2fd3947092c5dca8674d8e1d10f02516274fc6adfa0068ab9ddd575ec5070094",
+    "setup_counts_in_budget": true,
+    "both_modes_have_soft_deadline": true,
+    "reserve_seconds": 600,
+    "reserve_measured_on_110_games": false,
+    "uploaded": false
+  },
+  {
+    "path": "E:\\Kaggle\\gold26\\notebook-a-schedule\\arc3-a-schedule.ipynb",
+    "cell": 22,
+    "before_sha256": "9dea89710a82fe8e08a01e8928515cbaa1f8b89c33fff44c9ec3592b3b0b9484",
+    "after_sha256": "5d6d03a65810c4a0a391e5477e698798e11adab106052069dde295c9df44d5cc",
+    "setup_counts_in_budget": true,
+    "both_modes_have_soft_deadline": true,
+    "reserve_seconds": 600,
+    "reserve_measured_on_110_games": false,
+    "uploaded": false
+  }
+]

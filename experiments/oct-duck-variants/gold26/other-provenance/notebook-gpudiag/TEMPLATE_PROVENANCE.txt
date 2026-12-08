@@ -1,0 +1,7 @@
+template      : trackb kernel-metadata.json (his LHS stack, unchanged image/machine/datasets/model)
+purpose       : GPU visibility diagnosis for arc3-trackb v2 failure (nvidia-smi rc=12, 12/12 tries, empty stderr)
+body          : trivial 5-probe diagnostic (nvidia-smi which/rc x3, torch.cuda, GPU env vars, /proc/driver/nvidia)
+variables     : NONE vs trackb metadata - identical docker_image, machine_shape, enable_gpu, datasets, model,
+                competition. Only the notebook body differs. Isolates environment/GPU-visibility from stack issues.
+written       : 2026-10-10
+notebook_sha256: 3dbd73e10258b262cb499f3ae73820da3a923617e5d3f51b87507ea3c8a0254a

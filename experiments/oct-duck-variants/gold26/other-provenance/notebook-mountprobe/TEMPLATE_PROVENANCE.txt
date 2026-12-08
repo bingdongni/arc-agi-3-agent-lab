@@ -1,0 +1,5 @@
+template      : none (standalone diagnostic probe)
+base_sha256   : n/a
+notebook_sha256: bce95c30fc872a59f1eafc7d43cbecd8e44565b18118ae7810dd0d6c0e84c098
+purpose       : CPU/GPU mount probe - lists /kaggle/input to diagnose dataset attachment
+single variable: none (diagnostic, not a treatment)

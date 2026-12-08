@@ -1,0 +1,125 @@
+{
+  "kind": "paired_public_feature_analysis_not_private_score",
+  "control_mean": 36.04972256846722,
+  "masks_mean": 41.62430908216204,
+  "difference_percentage_points": 5.574586513694824,
+  "game_cluster_bootstrap_95_percent_interval": [
+    -5.237232914946247,
+    17.28170227222951
+  ],
+  "replicate_pair_differences": [
+    6.471345391529045,
+    4.677827635860602
+  ],
+  "games_improved": 11,
+  "games_worse": 9,
+  "promising_for_further_validation": false,
+  "by_game": [
+    {
+      "game_id": "ar25-0c556536",
+      "difference": 27.777777777777782
+    },
+    {
+      "game_id": "bp35-0a0ad940",
+      "difference": 0.0
+    },
+    {
+      "game_id": "cd82-fb555c5d",
+      "difference": 89.3885233267309
+    },
+    {
+      "game_id": "cn04-2fe56bfb",
+      "difference": -4.761904761904763
+    },
+    {
+      "game_id": "dc22-fdcac232",
+      "difference": 7.142857142857142
+    },
+    {
+      "game_id": "ft09-0d8bbf25",
+      "difference": -14.285714285714278
+    },
+    {
+      "game_id": "g50t-5849a774",
+      "difference": 5.357142857142857
+    },
+    {
+      "game_id": "ka59-38d34dbb",
+      "difference": 9.89270120024911
+    },
+    {
+      "game_id": "lf52-271a04aa",
+      "difference": 0.0
+    },
+    {
+      "game_id": "lp85-305b61c3",
+      "difference": 0.0
+    },
+    {
+      "game_id": "ls20-9607627b",
+      "difference": 2.6141142234128854
+    },
+    {
+      "game_id": "m0r0-492f87ba",
+      "difference": 49.10753417510174
+    },
+    {
+      "game_id": "r11l-495a7899",
+      "difference": 0.0
+    },
+    {
+      "game_id": "re86-8af5384d",
+      "difference": -8.333333333333332
+    },
+    {
+      "game_id": "s5i5-18d95033",
+      "difference": 0.0
+    },
+    {
+      "game_id": "sb26-7fbdac44",
+      "difference": -16.34342116873779
+    },
+    {
+      "game_id": "sc25-635fd71a",
+      "difference": -4.755439864023053
+    },
+    {
+      "game_id": "sk48-d8078629",
+      "difference": 1.3888888888888884
+    },
+    {
+      "game_id": "sp80-589a99af",
+      "difference": -11.527575315840622
+    },
+    {
+      "game_id": "su15-1944f8ab",
+      "difference": -14.444444444444443
+    },
+    {
+      "game_id": "tn36-ef4dde99",
+      "difference": -53.77533366287692
+    },
+    {
+      "game_id": "tr87-cd924810",
+      "difference": -28.790659043498408
+    },
+    {
+      "game_id": "tu93-0768757b",
+      "difference": 31.881918703638327
+    },
+    {
+      "game_id": "vc33-5430563c",
+      "difference": 66.27547487138901
+    },
+    {
+      "game_id": "wa30-ee6fef47",
+      "difference": 5.555555555555557
+    }
+  ],
+  "limitations": [
+    "conditional game resampling, not full run/scheduler uncertainty",
+    "only two repetitions per arm",
+    "equal wall time, not equal generated tokens",
+    "public games only; not a private-score, medal or submission-qualification estimate"
+  ]
+}

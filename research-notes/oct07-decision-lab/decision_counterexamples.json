@@ -1,0 +1,28 @@
+{
+  "scope": "Hand-constructed exact counterexamples, no trained model, no official ARC games, no hidden generalization evidence.",
+  "value_counterexample": {
+    "irrelevant_entropy_bits": 1.0,
+    "decisive_entropy_bits": 0.4689955935892812,
+    "irrelevant_query_value": "-1/50",
+    "decisive_query_value": "2/25",
+    "destructive_decisive_query_value": "-21/50",
+    "stored_evidence_retrieval_value_under_assumed_cost": "19/200",
+    "conclusion": "Higher information can have lower decision value; state-changing probes and retrieval have different costs."
+  },
+  "observation_aliasing": {
+    "same_settled_pixels_three_turns": true,
+    "last_status": "WIN",
+    "animation_distinguishes_equal_settled_boards": true,
+    "conclusion": "Pixel equality and an observed no-op do not certify hidden-state equality or future no-ops."
+  },
+  "model_misspecification": {
+    "surviving_candidates": [],
+    "required_response": "Retain the contradictory observation and reopen the hypothesis class."
+  },
+  "censoring_counterexample": {
+    "stopped_at_tokens": 50000,
+    "censored_fraction": 0.5,
+    "eventual_completion_fraction_in_constructed_population": 1,
+    "conclusion": "The censored survival tail is not an identified never-solves fraction."
+  }
+}

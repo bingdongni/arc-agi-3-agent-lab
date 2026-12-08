@@ -1,0 +1,4 @@
+template      : gold26/notebook-base (arc3-base-dfranzen.ipynb)
+base_sha256   : db7d47edd1f657abf933856b4a3224256e22fecdaff157124d9c71f9153acafb
+notebook_sha256: 50d91e283e073d91f0c6a2a77070343db92abc4e6f3412c3e8683c4e813af3d5
+single variable: ARC3_CONTEXT_DRAIN_TOKENS 58*1024 -> 34*1024

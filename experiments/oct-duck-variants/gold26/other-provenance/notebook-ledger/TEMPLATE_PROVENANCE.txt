@@ -1,0 +1,10 @@
+template      : gold26/notebook-base (arc3-base-dfranzen.ipynb)
+base_sha256   : db7d47edd1f657abf933856b4a3224256e22fecdaff157124d9c71f9153acafb
+notebook_sha256: c6883d72b2693ca6daa731c28fa62c9b9c53bd5f47ac17f6cbd66f3edf9a7f36
+single variable: the Ledger architecture (ARC3_LEDGER_LAYER) - one
+  inserted cell installing ledger_core.py + ledger_layer_patch.py
+  (lossless record, expect= verification, falsified goal candidates,
+  two-shot stall supervisor) and setting ARC3_LEDGER=1 plus the
+  history-depth override ARC3_CONTEXT_DRAIN_TOKENS=34*1024
+plumbing      : env-cell bundle-mount resolution (identical to the
+  fable notebook; no-op on a healthy session)

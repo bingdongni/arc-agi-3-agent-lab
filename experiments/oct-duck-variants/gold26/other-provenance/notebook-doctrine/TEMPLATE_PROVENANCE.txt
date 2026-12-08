@@ -1,0 +1,17 @@
+template      : our own gold26/notebook-ports/arc3-ports.ipynb (PORTS = new platform: draws 52.310/49.303, mean 50.81)
+base_sha256   : 3a062ccc4d7dd5159788b8085979c1250ffccc49ee845669327b430a70891421
+notebook_sha256: f6ce31b16fce64b6451a6035d08b58bec63c09f0ae49e6f192e202a16e867124
+arm          : ARC3_DOCTRINE LHS rank-4 fact lines on the ports platform
+                (4 verbatim LHS GAME_OVERVIEW bullets: every-game-solvable, scores-zero +
+                fewer-actions, later-levels-weigh-more cap, budget-bar readout incl.
+                every-action-counts + exhaustion-ends-level; plus his act-without-full-certainty
+                bullet. His world-model/BFS/save_module advice NOT ported.)
+changes vs base: cell 2 ONLY - doctrine-incremental.patch (2132 chars, 1 file:
+                agent/prompts.py, 3 exactly-once insertions mirroring his in-block order)
+                appended to the ports cell-2 patch (ports combined already ends LF).
+                ALL other cells byte-identical to arc3-ports.ipynb.
+hygiene       : 56-check wall (48 ports + 8 doctrine) green on the edited tree AND on the
+                fresh-pristine reconstructed tree; 3-layer combined (537,194 chars) applies
+                clean, content-identical to the doctrine tree; no pycache/tmp/path leakage.
+judgment      : judge_35b.py, frozen demo-25 ON THE PORTS PLATFORM:
+                control 50.81 (two draws), ADOPT >=58.8, LEAN 54.8-58.8, REJECT <54.8

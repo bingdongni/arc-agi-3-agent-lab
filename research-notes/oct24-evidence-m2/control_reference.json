@@ -1,0 +1,209 @@
+{
+  "control_source": "dfranzen/arc-agi-3-milestone-2-solution latest COMPLETE 4-pass log, final aggregated block",
+  "rows": [
+    {
+      "game": "ar25-0c556536",
+      "score": 85.42,
+      "levels": 7.2,
+      "total_levels": 8.0,
+      "actions": 324,
+      "tokens": 178129
+    },
+    {
+      "game": "bp35-0a0ad940",
+      "score": 1.18,
+      "levels": 1.0,
+      "total_levels": 9.0,
+      "actions": 71,
+      "tokens": 143382
+    },
+    {
+      "game": "cd82-fb555c5d",
+      "score": 81.2,
+      "levels": 6.0,
+      "total_levels": 6.0,
+      "actions": 194,
+      "tokens": 161404
+    },
+    {
+      "game": "cn04-2fe56bfb",
+      "score": 26.19,
+      "levels": 2.5,
+      "total_levels": 6.0,
+      "actions": 141,
+      "tokens": 186463
+    },
+    {
+      "game": "dc22-fdcac232",
+      "score": 42.51,
+      "levels": 3.8,
+      "total_levels": 6.0,
+      "actions": 328,
+      "tokens": 269557
+    },
+    {
+      "game": "ft09-0d8bbf25",
+      "score": 86.9,
+      "levels": 5.5,
+      "total_levels": 6.0,
+      "actions": 111,
+      "tokens": 83347
+    },
+    {
+      "game": "g50t-5849a774",
+      "score": 9.25,
+      "levels": 1.8,
+      "total_levels": 7.0,
+      "actions": 243,
+      "tokens": 162835
+    },
+    {
+      "game": "ka59-38d34dbb",
+      "score": 18.79,
+      "levels": 2.8,
+      "total_levels": 7.0,
+      "actions": 225,
+      "tokens": 187305
+    },
+    {
+      "game": "lf52-271a04aa",
+      "score": 1.82,
+      "levels": 1.0,
+      "total_levels": 10.0,
+      "actions": 85,
+      "tokens": 96480
+    },
+    {
+      "game": "lp85-305b61c3",
+      "score": 100.0,
+      "levels": 8.0,
+      "total_levels": 8.0,
+      "actions": 135,
+      "tokens": 145002
+    },
+    {
+      "game": "ls20-9607627b",
+      "score": 26.88,
+      "levels": 4.0,
+      "total_levels": 7.0,
+      "actions": 426,
+      "tokens": 270905
+    },
+    {
+      "game": "m0r0-492f87ba",
+      "score": 46.42,
+      "levels": 3.2,
+      "total_levels": 6.0,
+      "actions": 213,
+      "tokens": 182632
+    },
+    {
+      "game": "r11l-495a7899",
+      "score": 82.14,
+      "levels": 5.2,
+      "total_levels": 6.0,
+      "actions": 102,
+      "tokens": 167982
+    },
+    {
+      "game": "re86-8af5384d",
+      "score": 62.91,
+      "levels": 6.2,
+      "total_levels": 8.0,
+      "actions": 528,
+      "tokens": 264362
+    },
+    {
+      "game": "s5i5-18d95033",
+      "score": 23.86,
+      "levels": 3.2,
+      "total_levels": 8.0,
+      "actions": 199,
+      "tokens": 262539
+    },
+    {
+      "game": "sb26-7fbdac44",
+      "score": 93.23,
+      "levels": 8.0,
+      "total_levels": 8.0,
+      "actions": 168,
+      "tokens": 70524
+    },
+    {
+      "game": "sc25-635fd71a",
+      "score": 19.6,
+      "levels": 2.8,
+      "total_levels": 6.0,
+      "actions": 283,
+      "tokens": 144991
+    },
+    {
+      "game": "sk48-d8078629",
+      "score": 0.0,
+      "levels": 0.0,
+      "total_levels": 8.0,
+      "actions": 68,
+      "tokens": 64415
+    },
+    {
+      "game": "sp80-589a99af",
+      "score": 13.1,
+      "levels": 1.8,
+      "total_levels": 6.0,
+      "actions": 89,
+      "tokens": 170548
+    },
+    {
+      "game": "su15-1944f8ab",
+      "score": 27.78,
+      "levels": 4.2,
+      "total_levels": 9.0,
+      "actions": 173,
+      "tokens": 206060
+    },
+    {
+      "game": "tn36-ef4dde99",
+      "score": 53.52,
+      "levels": 4.2,
+      "total_levels": 7.0,
+      "actions": 178,
+      "tokens": 161684
+    },
+    {
+      "game": "tr87-cd924810",
+      "score": 92.31,
+      "levels": 5.8,
+      "total_levels": 6.0,
+      "actions": 279,
+      "tokens": 132601
+    },
+    {
+      "game": "tu93-0768757b",
+      "score": 83.74,
+      "levels": 8.8,
+      "total_levels": 9.0,
+      "actions": 283,
+      "tokens": 338314
+    },
+    {
+      "game": "vc33-5430563c",
+      "score": 80.36,
+      "levels": 6.0,
+      "total_levels": 7.0,
+      "actions": 242,
+      "tokens": 183110
+    },
+    {
+      "game": "wa30-ee6fef47",
+      "score": 3.22,
+      "levels": 1.2,
+      "total_levels": 9.0,
+      "actions": 216,
+      "tokens": 141615
+    }
+  ],
+  "mean_score": 46.4932,
+  "total_levels": 104.2,
+  "total_actions": 5304,
+  "total_tokens": 4376186
+}
